@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #0f0f0f;
+  --color-surface: #1a1a1a;
+  --color-surface-hover: #242424;
+  --color-border: #333;
+  --color-text: #e5e5e5;
+  --color-text-muted: #888;
+  --color-primary: #0ea5e9;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+/* Custom utilities */
+@layer utilities {
+  .truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* Photo grid item */
+.photo-item {
+  @apply relative cursor-pointer overflow-hidden rounded-lg border border-transparent transition-all;
+}
+
+.photo-item:hover {
+  @apply border-primary-500;
+}
+
+.photo-item.selected {
+  @apply border-primary-500 ring-2 ring-primary-500 ring-opacity-50;
+}
+
+.photo-item.unlocated::after {
+  content: '';
+  @apply absolute inset-0 bg-orange-500 opacity-20 pointer-events-none;
+}
+
+/* Input styling */
+.input-field {
+  @apply w-full px-3 py-2 bg-[var(--color-surface)] border border-[var(--color-border)] rounded-lg text-[var(--color-text)] placeholder-[var(--color-text-muted)] focus:outline-none focus:border-primary-500 transition-colors;
+}
+
+/* Button styling */
+.btn {
+  @apply px-4 py-2 rounded-lg font-medium transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--color-bg)] disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-primary {
+  @apply btn bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+}
+
+.btn-secondary {
+  @apply btn bg-[var(--color-surface)] text-[var(--color-text)] border border-[var(--color-border)] hover:bg-[var(--color-surface-hover)];
+}
+
+.btn-ghost {
+  @apply btn bg-transparent text-[var(--color-text-muted)] hover:bg-[var(--color-surface)] hover:text-[var(--color-text)];
+}
+
+.btn-danger {
+  @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+}
+
+/* Keyboard shortcut badge */
+.kbd {
+  @apply inline-flex items-center justify-center px-1.5 py-0.5 text-xs font-mono bg-[var(--color-surface)] border border-[var(--color-border)] rounded;
+}
+
+/* Autocomplete dropdown */
+.autocomplete-dropdown {
+  @apply absolute z-50 w-full mt-1 bg-[var(--color-surface)] border border-[var(--color-border)] rounded-lg shadow-xl overflow-hidden;
+}
+
+.autocomplete-item {
+  @apply px-4 py-3 cursor-pointer transition-colors;
+}
+
+.autocomplete-item:hover,
+.autocomplete-item.highlighted {
+  @apply bg-[var(--color-surface-hover)];
+}
+
+/* Map container */
+.map-container {
+  @apply w-full h-full rounded-lg overflow-hidden;
+}
+
+/* Status badge */
+.badge {
+  @apply inline-flex items-center px-2 py-0.5 text-xs font-medium rounded-full;
+}
+
+.badge-success {
+  @apply badge bg-green-900/50 text-green-400;
+}
+
+.badge-warning {
+  @apply badge bg-orange-900/50 text-orange-400;
+}
+
+.badge-info {
+  @apply badge bg-blue-900/50 text-blue-400;
+}
+
+/* Panel styling */
+.panel {
+  @apply bg-[var(--color-surface)] border border-[var(--color-border)] rounded-lg;
+}
+
+.panel-header {
+  @apply flex items-center justify-between px-4 py-3 border-b border-[var(--color-border)];
+}
+
+.panel-body {
+  @apply p-4;
+}
+
+/* Loading spinner */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  @apply inline-block w-5 h-5 border-2 border-current border-t-transparent rounded-full;
+  animation: spin 0.6s linear infinite;
+}

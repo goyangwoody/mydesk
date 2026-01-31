@@ -1,0 +1,172 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PhotosData",
+  "description": "Root structure for photos.json - single source of truth for photo metadata",
+  "type": "object",
+  "required": ["version", "lastModified", "totalCount", "locatedCount", "photos"],
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "Schema version for future migrations",
+      "pattern": "^\\d+\\.\\d+$",
+      "examples": ["1.0"]
+    },
+    "lastModified": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Last modification timestamp (ISO 8601)"
+    },
+    "totalCount": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total number of photos"
+    },
+    "locatedCount": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of photos with location assigned"
+    },
+    "photos": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/Photo" }
+    }
+  },
+  "definitions": {
+    "Photo": {
+      "type": "object",
+      "required": ["id", "captureDate", "tags", "location", "assets"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier (file-based slug)",
+          "pattern": "^[a-z0-9-_]+$",
+          "examples": ["jeju-sunset-2026-01"]
+        },
+        "captureDate": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "Capture date (ISO 8601) or null if unknown"
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Tags for categorization"
+        },
+        "location": {
+          "oneOf": [
+            { "$ref": "#/definitions/Location" },
+            { "type": "null" }
+          ],
+          "description": "Location data or null if not assigned"
+        },
+        "assets": { "$ref": "#/definitions/PhotoAssets" },
+        "originalFilename": {
+          "type": "string",
+          "description": "Original filename for reference"
+        },
+        "exif": { "$ref": "#/definitions/ExifData" }
+      }
+    },
+    "Location": {
+      "type": "object",
+      "required": ["city", "publicPoint", "source", "updatedAt"],
+      "properties": {
+        "city": { "$ref": "#/definitions/City" },
+        "nearby": { "$ref": "#/definitions/NearbyPlace" },
+        "publicPoint": { "$ref": "#/definitions/GeoPoint" },
+        "source": {
+          "type": "string",
+          "enum": ["exif", "manual_places", "manual_text", "inherited"],
+          "description": "How this location was determined"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp"
+        }
+      }
+    },
+    "City": {
+      "type": "object",
+      "required": ["name", "region", "country", "placeId"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "City display name",
+          "examples": ["Seogwipo", "Seoul", "Tokyo"]
+        },
+        "region": {
+          "type": "string",
+          "description": "Region/State/Province",
+          "examples": ["Jeju", "Gyeonggi-do", "Tokyo"]
+        },
+        "country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "ISO 3166-1 alpha-2 country code",
+          "examples": ["KR", "JP", "US"]
+        },
+        "placeId": {
+          "type": "string",
+          "description": "Google Place ID"
+        }
+      }
+    },
+    "NearbyPlace": {
+      "type": "object",
+      "required": ["name", "placeId"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Place display name",
+          "examples": ["Oedolgae Rock", "N Seoul Tower"]
+        },
+        "placeId": {
+          "type": "string",
+          "description": "Google Place ID"
+        }
+      }
+    },
+    "GeoPoint": {
+      "type": "object",
+      "required": ["lat", "lon"],
+      "properties": {
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90,
+          "description": "Latitude (rounded to 2-3 decimal places)"
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180,
+          "description": "Longitude (rounded to 2-3 decimal places)"
+        }
+      }
+    },
+    "PhotoAssets": {
+      "type": "object",
+      "required": ["thumb", "small", "medium", "large", "webOriginal", "placeholder"],
+      "properties": {
+        "thumb": { "type": "string", "description": "Tiny thumbnail (150px)" },
+        "small": { "type": "string", "description": "Small preview (400px)" },
+        "medium": { "type": "string", "description": "Medium display (800px)" },
+        "large": { "type": "string", "description": "Large display (1600px)" },
+        "webOriginal": { "type": "string", "description": "Web original (3200-3840px)" },
+        "placeholder": { "type": "string", "description": "Blurhash or base64 placeholder" }
+      }
+    },
+    "ExifData": {
+      "type": "object",
+      "properties": {
+        "camera": { "type": "string" },
+        "lens": { "type": "string" },
+        "focalLength": { "type": "string" },
+        "aperture": { "type": "string" },
+        "shutterSpeed": { "type": "string" },
+        "iso": { "type": "integer" }
+      }
+    }
+  }
+}

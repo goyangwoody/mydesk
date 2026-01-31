@@ -1,0 +1,1394 @@
+{
+  "version": "1.0",
+  "lastModified": "2026-01-24T08:49:19.846Z",
+  "totalCount": 38,
+  "locatedCount": 38,
+  "photos": [
+    {
+      "id": "000001",
+      "captureDate": "2026-01-24T07:41:48.738Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000001.JPG",
+        "small": "/images/original/000001.JPG",
+        "medium": "/images/original/000001.JPG",
+        "large": "/images/original/000001.JPG",
+        "webOriginal": "/images/original/000001.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000001.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000007",
+      "captureDate": "2026-01-24T07:41:48.763Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000007.JPG",
+        "small": "/images/original/000007.JPG",
+        "medium": "/images/original/000007.JPG",
+        "large": "/images/original/000007.JPG",
+        "webOriginal": "/images/original/000007.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000007.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000008",
+      "captureDate": "2026-01-24T07:41:48.777Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000008.JPG",
+        "small": "/images/original/000008.JPG",
+        "medium": "/images/original/000008.JPG",
+        "large": "/images/original/000008.JPG",
+        "webOriginal": "/images/original/000008.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000008.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000009",
+      "captureDate": "2026-01-24T07:41:48.786Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000009.JPG",
+        "small": "/images/original/000009.JPG",
+        "medium": "/images/original/000009.JPG",
+        "large": "/images/original/000009.JPG",
+        "webOriginal": "/images/original/000009.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000009.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000010",
+      "captureDate": "2026-01-24T07:41:48.786Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000010.JPG",
+        "small": "/images/original/000010.JPG",
+        "medium": "/images/original/000010.JPG",
+        "large": "/images/original/000010.JPG",
+        "webOriginal": "/images/original/000010.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000010.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000011",
+      "captureDate": "2026-01-24T07:41:48.802Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000011.JPG",
+        "small": "/images/original/000011.JPG",
+        "medium": "/images/original/000011.JPG",
+        "large": "/images/original/000011.JPG",
+        "webOriginal": "/images/original/000011.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000011.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000012",
+      "captureDate": "2026-01-24T07:41:48.817Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000012.JPG",
+        "small": "/images/original/000012.JPG",
+        "medium": "/images/original/000012.JPG",
+        "large": "/images/original/000012.JPG",
+        "webOriginal": "/images/original/000012.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000012.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000013",
+      "captureDate": "2026-01-24T07:41:48.820Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000013.JPG",
+        "small": "/images/original/000013.JPG",
+        "medium": "/images/original/000013.JPG",
+        "large": "/images/original/000013.JPG",
+        "webOriginal": "/images/original/000013.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000013.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000014",
+      "captureDate": "2026-01-24T07:41:48.834Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000014.JPG",
+        "small": "/images/original/000014.JPG",
+        "medium": "/images/original/000014.JPG",
+        "large": "/images/original/000014.JPG",
+        "webOriginal": "/images/original/000014.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000014.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000015",
+      "captureDate": "2026-01-24T07:41:48.846Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000015.JPG",
+        "small": "/images/original/000015.JPG",
+        "medium": "/images/original/000015.JPG",
+        "large": "/images/original/000015.JPG",
+        "webOriginal": "/images/original/000015.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000015.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000016",
+      "captureDate": "2026-01-24T07:41:48.855Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.55,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:17.472Z",
+        "nearby": {
+          "name": "어뜨필라테스스튜디오",
+          "placeId": "ChIJAW93MlajfDURUBT75xOdafQ"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000016.JPG",
+        "small": "/images/original/000016.JPG",
+        "medium": "/images/original/000016.JPG",
+        "large": "/images/original/000016.JPG",
+        "webOriginal": "/images/original/000016.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000016.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000017",
+      "captureDate": "2026-01-24T07:41:48.865Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000017.JPG",
+        "small": "/images/original/000017.JPG",
+        "medium": "/images/original/000017.JPG",
+        "large": "/images/original/000017.JPG",
+        "webOriginal": "/images/original/000017.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000017.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000018",
+      "captureDate": "2026-01-24T07:41:48.872Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000018.JPG",
+        "small": "/images/original/000018.JPG",
+        "medium": "/images/original/000018.JPG",
+        "large": "/images/original/000018.JPG",
+        "webOriginal": "/images/original/000018.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000018.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000019",
+      "captureDate": "2026-01-24T07:41:48.885Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000019.JPG",
+        "small": "/images/original/000019.JPG",
+        "medium": "/images/original/000019.JPG",
+        "large": "/images/original/000019.JPG",
+        "webOriginal": "/images/original/000019.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000019.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000020",
+      "captureDate": "2026-01-24T07:41:48.893Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000020.JPG",
+        "small": "/images/original/000020.JPG",
+        "medium": "/images/original/000020.JPG",
+        "large": "/images/original/000020.JPG",
+        "webOriginal": "/images/original/000020.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000020.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000021",
+      "captureDate": "2026-01-24T07:41:48.897Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000021.JPG",
+        "small": "/images/original/000021.JPG",
+        "medium": "/images/original/000021.JPG",
+        "large": "/images/original/000021.JPG",
+        "webOriginal": "/images/original/000021.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000021.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000022",
+      "captureDate": "2026-01-24T07:41:48.897Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000022.JPG",
+        "small": "/images/original/000022.JPG",
+        "medium": "/images/original/000022.JPG",
+        "large": "/images/original/000022.JPG",
+        "webOriginal": "/images/original/000022.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000022.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000023",
+      "captureDate": "2026-01-24T07:41:48.916Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000023.JPG",
+        "small": "/images/original/000023.JPG",
+        "medium": "/images/original/000023.JPG",
+        "large": "/images/original/000023.JPG",
+        "webOriginal": "/images/original/000023.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000023.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000024",
+      "captureDate": "2026-01-24T07:41:48.928Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000024.JPG",
+        "small": "/images/original/000024.JPG",
+        "medium": "/images/original/000024.JPG",
+        "large": "/images/original/000024.JPG",
+        "webOriginal": "/images/original/000024.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000024.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000025",
+      "captureDate": "2026-01-24T07:41:48.933Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000025.JPG",
+        "small": "/images/original/000025.JPG",
+        "medium": "/images/original/000025.JPG",
+        "large": "/images/original/000025.JPG",
+        "webOriginal": "/images/original/000025.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000025.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000026",
+      "captureDate": "2026-01-24T07:41:48.944Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000026.JPG",
+        "small": "/images/original/000026.JPG",
+        "medium": "/images/original/000026.JPG",
+        "large": "/images/original/000026.JPG",
+        "webOriginal": "/images/original/000026.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000026.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000027",
+      "captureDate": "2026-01-24T07:41:48.944Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000027.JPG",
+        "small": "/images/original/000027.JPG",
+        "medium": "/images/original/000027.JPG",
+        "large": "/images/original/000027.JPG",
+        "webOriginal": "/images/original/000027.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000027.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000028",
+      "captureDate": "2026-01-24T07:41:48.966Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000028.JPG",
+        "small": "/images/original/000028.JPG",
+        "medium": "/images/original/000028.JPG",
+        "large": "/images/original/000028.JPG",
+        "webOriginal": "/images/original/000028.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000028.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000029",
+      "captureDate": "2026-01-24T07:41:48.977Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000029.JPG",
+        "small": "/images/original/000029.JPG",
+        "medium": "/images/original/000029.JPG",
+        "large": "/images/original/000029.JPG",
+        "webOriginal": "/images/original/000029.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000029.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000030",
+      "captureDate": "2026-01-24T07:41:48.985Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000030.JPG",
+        "small": "/images/original/000030.JPG",
+        "medium": "/images/original/000030.JPG",
+        "large": "/images/original/000030.JPG",
+        "webOriginal": "/images/original/000030.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000030.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000031",
+      "captureDate": "2026-01-24T07:41:48.994Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:59.525Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000031.JPG",
+        "small": "/images/original/000031.JPG",
+        "medium": "/images/original/000031.JPG",
+        "large": "/images/original/000031.JPG",
+        "webOriginal": "/images/original/000031.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000031.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000032",
+      "captureDate": "2026-01-24T07:41:49.005Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:46.331Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000032.JPG",
+        "small": "/images/original/000032.JPG",
+        "medium": "/images/original/000032.JPG",
+        "large": "/images/original/000032.JPG",
+        "webOriginal": "/images/original/000032.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000032.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000033",
+      "captureDate": "2026-01-24T07:41:49.015Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Paju-si",
+          "region": "Gyeonggi-do",
+          "country": "KR",
+          "placeId": "ChIJuQhD6D7sfDURB6J0Dx5TGW8"
+        },
+        "publicPoint": {
+          "lat": 37.78,
+          "lon": 126.93
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:20:46.331Z",
+        "nearby": {
+          "name": "마장호수",
+          "placeId": "ChIJbWhPkIaTfDURxY2dH3fm7Bk"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000033.JPG",
+        "small": "/images/original/000033.JPG",
+        "medium": "/images/original/000033.JPG",
+        "large": "/images/original/000033.JPG",
+        "webOriginal": "/images/original/000033.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000033.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000034",
+      "captureDate": "2026-01-24T07:41:49.023Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.57,
+          "lon": 126.98
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:22:22.581Z"
+      },
+      "assets": {
+        "thumb": "/images/original/000034.JPG",
+        "small": "/images/original/000034.JPG",
+        "medium": "/images/original/000034.JPG",
+        "large": "/images/original/000034.JPG",
+        "webOriginal": "/images/original/000034.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000034.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000035",
+      "captureDate": "2026-01-24T07:41:49.023Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.56,
+          "lon": 126.92
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:17:37.173Z",
+        "nearby": {
+          "name": "스페이스홍",
+          "placeId": "ChIJ-UM32dmZfDUR8XAErqkHQmU"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000035.JPG",
+        "small": "/images/original/000035.JPG",
+        "medium": "/images/original/000035.JPG",
+        "large": "/images/original/000035.JPG",
+        "webOriginal": "/images/original/000035.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000035.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000036",
+      "captureDate": "2026-01-24T07:41:49.038Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.56,
+          "lon": 126.92
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:17:32.474Z",
+        "nearby": {
+          "name": "스페이스홍",
+          "placeId": "ChIJ-UM32dmZfDUR8XAErqkHQmU"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000036.JPG",
+        "small": "/images/original/000036.JPG",
+        "medium": "/images/original/000036.JPG",
+        "large": "/images/original/000036.JPG",
+        "webOriginal": "/images/original/000036.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000036.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000037",
+      "captureDate": "2026-01-24T07:41:49.038Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.56,
+          "lon": 126.92
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:17:26.975Z",
+        "nearby": {
+          "name": "스페이스홍",
+          "placeId": "ChIJ-UM32dmZfDUR8XAErqkHQmU"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000037.JPG",
+        "small": "/images/original/000037.JPG",
+        "medium": "/images/original/000037.JPG",
+        "large": "/images/original/000037.JPG",
+        "webOriginal": "/images/original/000037.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000037.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000038",
+      "captureDate": "2026-01-24T07:41:49.056Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Seoul",
+          "region": "Seoul",
+          "country": "KR",
+          "placeId": "ChIJzWXFYYuifDUR64Pq5LTtioU"
+        },
+        "publicPoint": {
+          "lat": 37.56,
+          "lon": 126.92
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:11:19.424Z",
+        "nearby": {
+          "name": "스페이스홍",
+          "placeId": "ChIJ-UM32dmZfDUR8XAErqkHQmU"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000038.JPG",
+        "small": "/images/original/000038.JPG",
+        "medium": "/images/original/000038.JPG",
+        "large": "/images/original/000038.JPG",
+        "webOriginal": "/images/original/000038.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000038.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000039",
+      "captureDate": "2026-01-24T07:41:49.072Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Ann Arbor",
+          "region": "Michigan",
+          "country": "US",
+          "placeId": "ChIJMx9D1A2wPIgR4rXIhkb5Cds"
+        },
+        "publicPoint": {
+          "lat": 42.28,
+          "lon": -83.74
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:10:34.424Z"
+      },
+      "assets": {
+        "thumb": "/images/original/000039.JPG",
+        "small": "/images/original/000039.JPG",
+        "medium": "/images/original/000039.JPG",
+        "large": "/images/original/000039.JPG",
+        "webOriginal": "/images/original/000039.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000039.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000040",
+      "captureDate": "2026-01-24T07:41:49.086Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Ann Arbor",
+          "region": "Michigan",
+          "country": "US",
+          "placeId": "ChIJMx9D1A2wPIgR4rXIhkb5Cds"
+        },
+        "publicPoint": {
+          "lat": 42.28,
+          "lon": -83.74
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:10:06.078Z"
+      },
+      "assets": {
+        "thumb": "/images/original/000040.JPG",
+        "small": "/images/original/000040.JPG",
+        "medium": "/images/original/000040.JPG",
+        "large": "/images/original/000040.JPG",
+        "webOriginal": "/images/original/000040.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000040.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000041",
+      "captureDate": "2026-01-24T07:41:49.097Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Ann Arbor",
+          "region": "Michigan",
+          "country": "US",
+          "placeId": "ChIJMx9D1A2wPIgR4rXIhkb5Cds"
+        },
+        "publicPoint": {
+          "lat": 42.28,
+          "lon": -83.74
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:10:19.034Z"
+      },
+      "assets": {
+        "thumb": "/images/original/000041.JPG",
+        "small": "/images/original/000041.JPG",
+        "medium": "/images/original/000041.JPG",
+        "large": "/images/original/000041.JPG",
+        "webOriginal": "/images/original/000041.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000041.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000042",
+      "captureDate": "2026-01-24T07:41:49.108Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Ann Arbor",
+          "region": "Michigan",
+          "country": "US",
+          "placeId": "ChIJMx9D1A2wPIgR4rXIhkb5Cds"
+        },
+        "publicPoint": {
+          "lat": 42.28,
+          "lon": -83.74
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:09:53.588Z"
+      },
+      "assets": {
+        "thumb": "/images/original/000042.JPG",
+        "small": "/images/original/000042.JPG",
+        "medium": "/images/original/000042.JPG",
+        "large": "/images/original/000042.JPG",
+        "webOriginal": "/images/original/000042.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000042.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    },
+    {
+      "id": "000043",
+      "captureDate": "2026-01-24T07:41:49.119Z",
+      "tags": [],
+      "location": {
+        "city": {
+          "name": "Ann Arbor",
+          "region": "Michigan",
+          "country": "US",
+          "placeId": "ChIJMx9D1A2wPIgR4rXIhkb5Cds"
+        },
+        "publicPoint": {
+          "lat": 42.28,
+          "lon": -83.73
+        },
+        "source": "manual_places",
+        "updatedAt": "2026-01-24T08:00:53.452Z",
+        "nearby": {
+          "name": "Mosher-Jordan Dining Hall",
+          "placeId": "ChIJGb_Y5ZOvPIgR5_NOYwxdrfw"
+        }
+      },
+      "assets": {
+        "thumb": "/images/original/000043.JPG",
+        "small": "/images/original/000043.JPG",
+        "medium": "/images/original/000043.JPG",
+        "large": "/images/original/000043.JPG",
+        "webOriginal": "/images/original/000043.JPG",
+        "placeholder": ""
+      },
+      "originalFilename": "000043.JPG",
+      "width": 1818,
+      "height": 1228,
+      "exif": {
+        "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
+      }
+    }
+  ]
+}
