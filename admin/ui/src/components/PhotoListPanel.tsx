@@ -20,7 +20,7 @@ interface PhotoItemProps {
 function PhotoItem({ photo, isSelected, onClick }: PhotoItemProps) {
   const hasLocation = photo.location !== null;
   
-  // 이미지 URL 생성 (Admin Server에서 서빙)
+  // 이미지 URL 생성
   const imageUrl = `http://localhost:3001${photo.assets.thumb}`;
   
   return (
@@ -37,7 +37,7 @@ function PhotoItem({ photo, isSelected, onClick }: PhotoItemProps) {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundColor: '#333',
-          backgroundImage: `url(${imageUrl})`,
+          backgroundImage: `url("${imageUrl}")`,
         }}
       >
         {/* ID 표시 (이미지 로드 실패 시 보임) */}
@@ -122,7 +122,7 @@ function FilterBar() {
           <div>전체: {meta.total}장</div>
           <div>지정됨: {meta.located}장</div>
           <div className="text-orange-400">미지정: {meta.unlocated}장</div>
-          <div>필터됨: {meta.filtered}장</div>
+          <div>표시: {meta.returned}/{meta.filtered}장</div>
         </div>
       )}
     </div>
@@ -237,7 +237,7 @@ export function PhotoListPanel() {
             표시할 사진이 없습니다
           </div>
         ) : (
-          <div className="grid grid-cols-3 gap-2">
+          <div className="grid grid-cols-6 sm:grid-cols-8 md:grid-cols-10 lg:grid-cols-12 xl:grid-cols-14 gap-1">
             {photos.map(photo => (
               <PhotoItem
                 key={photo.id}

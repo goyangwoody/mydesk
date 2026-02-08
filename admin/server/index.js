@@ -36,10 +36,21 @@ app.use('/images', express.static(path.join(PUBLIC_DIR, 'images')));
 // Utility Functions
 // ============================================
 
+// Backup counter - creates backup every 100 saves
+let saveCount = 0;
+const BACKUP_INTERVAL = 100;
+
 /**
- * Create backup of photos.json
+ * Create backup of photos.json (called every BACKUP_INTERVAL saves)
  */
-async function createBackup() {
+async function createBackup(force = false) {
+  saveCount++;
+  
+  // Only backup every BACKUP_INTERVAL saves, unless forced
+  if (!force && saveCount % BACKUP_INTERVAL !== 0) {
+    return null;
+  }
+  
   if (!existsSync(BACKUPS_DIR)) {
     await mkdir(BACKUPS_DIR, { recursive: true });
   }
@@ -53,7 +64,7 @@ async function createBackup() {
   const backupPath = path.join(BACKUPS_DIR, `photos_${timestamp}.json`);
   await copyFile(PHOTOS_PATH, backupPath);
   
-  console.log(`[Backup] Created: ${backupPath}`);
+  console.log(`[Backup] Created: ${backupPath} (save #${saveCount})`);
   return backupPath;
 }
 
@@ -116,7 +127,7 @@ function apiResponse(success, data = null, error = null) {
 app.get('/api/photos', async (req, res) => {
   try {
     const data = await readPhotosData();
-    const { unlocatedOnly, search, sortBy } = req.query;
+    const { unlocatedOnly, search, sortBy, limit } = req.query;
     
     let photos = [...data.photos];
     
@@ -158,13 +169,23 @@ app.get('/api/photos', async (req, res) => {
         break;
     }
     
+    // Limit results
+    const totalFiltered = photos.length;
+    if (limit) {
+      const limitNum = parseInt(limit, 10);
+      if (!isNaN(limitNum) && limitNum > 0) {
+        photos = photos.slice(0, limitNum);
+      }
+    }
+    
     res.json(apiResponse(true, {
       photos,
       meta: {
         total: data.totalCount,
         located: data.locatedCount,
         unlocated: data.totalCount - data.locatedCount,
-        filtered: photos.length
+        filtered: totalFiltered,
+        returned: photos.length
       }
     }));
   } catch (error) {
@@ -375,27 +396,27 @@ app.get('/api/config/maps-key', (req, res) => {
 });
 
 /**
- * POST /api/places/autocomplete
- * Proxy for Google Places Autocomplete (New)
+ * POST /api/places/search
+ * Proxy for Google Places Text Search (New)
  */
-app.post('/api/places/autocomplete', async (req, res) => {
+app.post('/api/places/search', async (req, res) => {
   try {
     if (!GOOGLE_API_KEY || GOOGLE_API_KEY === 'your_api_key_here') {
       return res.status(500).json(apiResponse(false, null, 'Google API Key not configured'));
     }
     
-    const { input, sessionToken, types } = req.body;
+    const { query } = req.body;
     
-    const response = await fetch('https://places.googleapis.com/v1/places:autocomplete', {
+    const response = await fetch('https://places.googleapis.com/v1/places:searchText', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         'X-Goog-Api-Key': GOOGLE_API_KEY,
+        'X-Goog-FieldMask': 'places.id,places.displayName,places.formattedAddress,places.location,places.types,places.addressComponents',
       },
       body: JSON.stringify({
-        input,
-        sessionToken,
-        includedPrimaryTypes: types || ['locality', 'tourist_attraction', 'point_of_interest', 'natural_feature'],
+        textQuery: query,
+        maxResultCount: 20,
       })
     });
     
@@ -407,7 +428,7 @@ app.post('/api/places/autocomplete', async (req, res) => {
     
     res.json(apiResponse(true, data));
   } catch (error) {
-    console.error('[Error] POST /api/places/autocomplete:', error);
+    console.error('[Error] POST /api/places/search:', error);
     res.status(500).json(apiResponse(false, null, error.message));
   }
 });
@@ -481,7 +502,7 @@ app.listen(PORT, () => {
 ║  PUT    /api/photos/batch/location - Batch update        ║
 ║  DELETE /api/photos/:id/location - Remove location       ║
 ║  GET    /api/stats           - Get statistics            ║
-║  POST   /api/places/autocomplete - Places autocomplete   ║
+║  POST   /api/places/search   - Places text search        ║
 ║  GET    /api/places/:placeId - Place details             ║
 ╚══════════════════════════════════════════════════════════╝
   `);

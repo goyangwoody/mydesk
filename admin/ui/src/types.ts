@@ -91,6 +91,7 @@ export interface PhotosMeta {
   located: number;
   unlocated: number;
   filtered: number;
+  returned: number;
 }
 
 export interface PhotosResponse {
@@ -116,23 +117,23 @@ export interface StatsResponse {
 // Google Places Types
 // ============================================
 
-export interface PlacePrediction {
-  placePrediction: {
-    placeId: string;
-    text: {
-      text: string;
-      matches?: Array<{ startOffset: number; endOffset: number }>;
-    };
-    structuredFormat?: {
-      mainText: { text: string };
-      secondaryText?: { text: string };
-    };
-    types: string[];
+export interface PlaceSearchResult {
+  id: string;
+  displayName: {
+    text: string;
+    languageCode: string;
   };
+  formattedAddress?: string;
+  location: {
+    latitude: number;
+    longitude: number;
+  };
+  addressComponents?: AddressComponent[];
+  types: string[];
 }
 
-export interface AutocompleteResponse {
-  suggestions: PlacePrediction[];
+export interface TextSearchResponse {
+  places: PlaceSearchResult[];
 }
 
 export interface AddressComponent {

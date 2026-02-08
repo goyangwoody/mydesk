@@ -73,15 +73,17 @@ export interface Location {
  * Photo asset paths for different sizes
  */
 export interface PhotoAssets {
-  /** Tiny thumbnail for grid (150px) */
-  thumb: string;
-  /** Small preview (400px) */
+  /** (삭제됨, 호환성용) Tiny thumbnail */
+  thumb?: string;
+  /** Small (512px) - 그리드 1x, 모바일 */
   small: string;
-  /** Medium display (800px) */
+  /** Medium (1024px) - 그리드 2x, 디테일 1x */
   medium: string;
-  /** Large display (1600px) */
+  /** Large (1600px) - 디테일 2x */
   large: string;
-  /** Web original (3200-3840px, longest edge) */
+  /** XL (2400px) - 레티나 디테일 */
+  xl?: string;
+  /** Web original (비공개) */
   webOriginal: string;
   /** Blurhash or tiny base64 placeholder */
   placeholder: string;

@@ -4,7 +4,7 @@
  */
 
 import { useEffect, useState } from 'react';
-import { PhotoListPanel, MapPreviewPanel, MetaCardPanel } from './components';
+import { PhotoListPanel, MetaCardPanel } from './components';
 import { usePhotosStore } from './store';
 import * as api from './api';
 import type { StatsResponse } from './types';
@@ -123,20 +123,15 @@ function App() {
       {/* Header */}
       <Header />
       
-      {/* Main 3-panel layout */}
+      {/* Main 2-panel layout */}
       <main className="flex-1 flex overflow-hidden">
-        {/* Left: Photo List */}
-        <aside className="w-80 border-r border-[var(--color-border)] flex-shrink-0 overflow-hidden">
+        {/* Left: Photo List (expanded) */}
+        <section className="flex-1 min-w-0 border-r border-[var(--color-border)] overflow-hidden">
           <PhotoListPanel />
-        </aside>
-        
-        {/* Center: Map Preview */}
-        <section className="flex-1 min-w-0 overflow-hidden">
-          <MapPreviewPanel />
         </section>
         
-        {/* Right: Meta Card */}
-        <aside className="w-96 border-l border-[var(--color-border)] flex-shrink-0 overflow-hidden">
+        {/* Right: Meta Card with Map */}
+        <aside className="w-96 flex-shrink-0 overflow-hidden">
           <MetaCardPanel />
         </aside>
       </main>

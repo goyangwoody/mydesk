@@ -108,7 +108,7 @@ body {
 
 /* Autocomplete dropdown */
 .autocomplete-dropdown {
-  @apply absolute z-50 w-full mt-1 bg-[var(--color-surface)] border border-[var(--color-border)] rounded-lg shadow-xl overflow-hidden;
+  @apply absolute z-50 w-full mt-1 bg-[var(--color-surface)] border border-[var(--color-border)] rounded-lg shadow-xl;
 }
 
 .autocomplete-item {

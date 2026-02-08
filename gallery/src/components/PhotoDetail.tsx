@@ -69,6 +69,23 @@ export function PhotoDetail() {
     }
   }, [photoId, selectPhoto]);
 
+  // Preload adjacent photos for smooth navigation
+  useEffect(() => {
+    const preloadImage = (id: string | null) => {
+      if (!id) return;
+      const photo = getPhotoById(id);
+      if (photo?.assets.large) {
+        const img = new Image();
+        img.src = import.meta.env.DEV 
+          ? `http://localhost:3001${photo.assets.large}`
+          : photo.assets.large;
+      }
+    };
+    
+    preloadImage(prev);
+    preloadImage(next);
+  }, [prev, next, getPhotoById]);
+
   if (!photo) {
     return (
       <div className="fixed inset-0 z-50 flex items-center justify-center bg-white">
@@ -85,7 +102,13 @@ export function PhotoDetail() {
     return path;
   };
 
-  const imageUrl = getImageUrl(photo.assets.large || photo.assets.medium);
+  // srcset 구성: medium(1x), large(2x), xl(3x) - x-descriptor
+  const imageSrcSet = [
+    `${getImageUrl(photo.assets.medium)} 1x`,
+    `${getImageUrl(photo.assets.large)} 2x`,
+    photo.assets.xl ? `${getImageUrl(photo.assets.xl)} 3x` : null,
+  ].filter(Boolean).join(', ');
+  const imageSrc = getImageUrl(photo.assets.large || photo.assets.medium);
 
   // Animation variants
   const slideVariants = {
@@ -169,7 +192,9 @@ export function PhotoDetail() {
                 </div>
               )}
               <img
-                src={imageUrl}
+                src={imageSrc}
+                srcSet={imageSrcSet}
+                sizes="100vw"
                 alt={photo.id}
                 onLoad={() => setIsImageLoaded(true)}
                 className={`

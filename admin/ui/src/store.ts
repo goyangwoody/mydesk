@@ -34,6 +34,10 @@ interface PhotosState {
   fetchPhotos: () => Promise<void>;
   setFilter: <K extends keyof FilterOptions>(key: K, value: FilterOptions[K]) => void;
   refreshPhotos: () => Promise<void>;
+  updatePhotoLocal: (updatedPhoto: Photo) => void;
+  updatePhotosLocal: (updatedPhotos: Photo[]) => void;
+  updatePhotoLocationLocal: (photoIds: string[], location: Location) => void;
+  removePhotoLocationLocal: (photoId: string) => void;
 }
 
 export const usePhotosStore = create<PhotosState>((set, get) => ({
@@ -43,9 +47,9 @@ export const usePhotosStore = create<PhotosState>((set, get) => ({
   error: null,
   
   filters: {
-    showOnlyUnlocated: false,
+    showOnlyUnlocated: true,
     searchQuery: '',
-    sortBy: 'unlocated-first',
+    sortBy: 'date-oldest',
   },
   
   fetchPhotos: async () => {
@@ -89,6 +93,40 @@ export const usePhotosStore = create<PhotosState>((set, get) => ({
   
   refreshPhotos: async () => {
     await get().fetchPhotos();
+  },
+  
+  updatePhotoLocal: (updatedPhoto) => {
+    set((state) => ({
+      photos: state.photos.map((p) =>
+        p.id === updatedPhoto.id ? updatedPhoto : p
+      ),
+    }));
+  },
+  
+  updatePhotosLocal: (updatedPhotos) => {
+    const updatedMap = new Map(updatedPhotos.map(p => [p.id, p]));
+    set((state) => ({
+      photos: state.photos.map((p) =>
+        updatedMap.has(p.id) ? updatedMap.get(p.id)! : p
+      ),
+    }));
+  },
+  
+  updatePhotoLocationLocal: (photoIds, location) => {
+    const idSet = new Set(photoIds);
+    set((state) => ({
+      photos: state.photos.map((p) =>
+        idSet.has(p.id) ? { ...p, location } : p
+      ),
+    }));
+  },
+  
+  removePhotoLocationLocal: (photoId) => {
+    set((state) => ({
+      photos: state.photos.map((p) =>
+        p.id === photoId ? { ...p, location: null } : p
+      ),
+    }));
   },
 }));
 
@@ -338,15 +376,15 @@ export const useEditorStore = create<EditorState>((set, get) => ({
     try {
       const response = await api.updatePhotoLocation(photoId, location);
       
-      if (response.success) {
+      if (response.success && response.data) {
         set({
           isSaving: false,
           isDirty: false,
           lastSaved: new Date().toISOString(),
           previousLocation: location,
         });
-        // Refresh photos list
-        usePhotosStore.getState().refreshPhotos();
+        // Update photo locally instead of full refresh
+        usePhotosStore.getState().updatePhotoLocal(response.data);
         return true;
       } else {
         set({ isSaving: false, saveError: response.error || 'Save failed' });
@@ -380,7 +418,8 @@ export const useEditorStore = create<EditorState>((set, get) => ({
           lastSaved: new Date().toISOString(),
           previousLocation: location,
         });
-        usePhotosStore.getState().refreshPhotos();
+        // Update photos locally instead of full refresh
+        usePhotosStore.getState().updatePhotoLocationLocal(photoIds, location);
         return true;
       } else {
         set({ isSaving: false, saveError: response.error || 'Batch save failed' });
@@ -404,7 +443,8 @@ export const useEditorStore = create<EditorState>((set, get) => ({
       if (response.success) {
         set({ isSaving: false });
         get().reset();
-        usePhotosStore.getState().refreshPhotos();
+        // Update photo locally instead of full refresh
+        usePhotosStore.getState().removePhotoLocationLocal(photoId);
         return true;
       } else {
         set({ isSaving: false, saveError: response.error || 'Remove failed' });

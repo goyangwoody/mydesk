@@ -9,7 +9,7 @@ import type {
   Location,
   BatchUpdateResponse,
   StatsResponse,
-  AutocompleteResponse,
+  TextSearchResponse,
   PlaceDetails,
   SortOption,
 } from './types';
@@ -50,6 +50,7 @@ export async function fetchPhotos(params?: {
   unlocatedOnly?: boolean;
   search?: string;
   sortBy?: SortOption;
+  limit?: number;
 }): Promise<ApiResponse<PhotosResponse>> {
   const searchParams = new URLSearchParams();
   
@@ -61,6 +62,9 @@ export async function fetchPhotos(params?: {
   }
   if (params?.sortBy) {
     searchParams.set('sortBy', params.sortBy);
+  }
+  if (params?.limit) {
+    searchParams.set('limit', params.limit.toString());
   }
 
   const query = searchParams.toString();
@@ -108,15 +112,13 @@ export async function fetchStats(): Promise<ApiResponse<StatsResponse>> {
 // ============================================
 
 export async function searchPlaces(
-  input: string,
-  sessionToken: string,
+  query: string,
   types?: string[]
-): Promise<ApiResponse<AutocompleteResponse>> {
-  return fetchApi<AutocompleteResponse>('/places/autocomplete', {
+): Promise<ApiResponse<TextSearchResponse>> {
+  return fetchApi<TextSearchResponse>('/places/search', {
     method: 'POST',
     body: JSON.stringify({
-      input,
-      sessionToken,
+      query,
       types,
     }),
   });

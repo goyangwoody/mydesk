@@ -23,22 +23,32 @@ export function GridView() {
   const displayedPhotos = filteredPhotos.slice(0, displayCount);
   const hasMore = displayCount < filteredPhotos.length;
 
-  // react-photo-album 형식으로 변환
+  // react-photo-album 형식으로 변환 (srcSet 포함)
   const photos = useMemo(() => {
     return displayedPhotos.map((photo) => {
-      // 이미지 URL 생성
-      const src = import.meta.env.DEV 
-        ? `http://localhost:3001${photo.assets.thumb}`
-        : photo.assets.thumb;
+      // 이미지 URL 생성 헬퍼
+      const getUrl = (path: string) => 
+        import.meta.env.DEV ? `http://localhost:3001${path}` : path;
+      
+      // 기본 src (small 사용 - thumb 삭제됨)
+      const src = getUrl(photo.assets.small || photo.assets.medium);
       
       // 비율 정보가 없으면 기본값 사용 (3:2)
       const width = photo.width || 3;
       const height = photo.height || 2;
+      const aspectRatio = width / height;
+      
+      // srcSet 구성: small(1x), medium(2x) - x-descriptor 개념
+      const srcSet = [
+        { src: getUrl(photo.assets.small), width: 512, height: Math.round(512 / aspectRatio) },
+        { src: getUrl(photo.assets.medium), width: 1024, height: Math.round(1024 / aspectRatio) },
+      ];
       
       return {
         src,
         width,
         height,
+        srcSet,
         key: photo.id,
         photo, // 원본 데이터 보존
       };

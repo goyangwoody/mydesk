@@ -147,13 +147,14 @@
     },
     "PhotoAssets": {
       "type": "object",
-      "required": ["thumb", "small", "medium", "large", "webOriginal", "placeholder"],
+      "required": ["small", "medium", "large", "webOriginal", "placeholder"],
       "properties": {
-        "thumb": { "type": "string", "description": "Tiny thumbnail (150px)" },
-        "small": { "type": "string", "description": "Small preview (400px)" },
-        "medium": { "type": "string", "description": "Medium display (800px)" },
-        "large": { "type": "string", "description": "Large display (1600px)" },
-        "webOriginal": { "type": "string", "description": "Web original (3200-3840px)" },
+        "thumb": { "type": "string", "description": "(삭제됨, 호환성용)" },
+        "small": { "type": "string", "description": "Small (512px) - 그리드 1x" },
+        "medium": { "type": "string", "description": "Medium (1024px) - 그리드 2x" },
+        "large": { "type": "string", "description": "Large (1600px) - 디테일 2x" },
+        "xl": { "type": "string", "description": "XL (2400px) - 레티나 디테일" },
+        "webOriginal": { "type": "string", "description": "Web original (비공개)" },
         "placeholder": { "type": "string", "description": "Blurhash or base64 placeholder" }
       }
     },

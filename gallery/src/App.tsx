@@ -6,6 +6,7 @@ import { Routes, Route, Navigate } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { GridView } from './components/GridView';
 import { MapView } from './components/MapView';
+import { DestinationsView } from './components/DestinationsView';
 import { PhotoDetail } from './components/PhotoDetail';
 
 function App() {
@@ -18,7 +19,9 @@ function App() {
         {/* Archive views */}
         <Route path="archive" element={<GridView />} />
         <Route path="archive/map" element={<MapView />} />
-        <Route path="archive/calendar" element={<div className="p-8 text-center text-gray-500">Calendar view coming soon...</div>} />
+        
+        {/* Destinations view - Split-Flap Board */}
+        <Route path="destinations" element={<DestinationsView />} />
         
         {/* Photo detail (modal overlay) */}
         <Route path="photo/:photoId" element={<PhotoDetail />} />

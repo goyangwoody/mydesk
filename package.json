@@ -12,7 +12,7 @@
     "gallery:build": "cd gallery && npm run build",
     "setup": "npm install && cd admin/ui && npm install && cd ../.. && cd gallery && npm install",
     "scan": "node admin/scripts/scan-photos.js",
-    "resize": "node admin/scripts/resize-images.js",
+    "resize": "node admin/scripts/resize-images-v2.js",
     "update-meta": "node admin/scripts/update-metadata.js",
     "import": "npm run scan && npm run resize && npm run update-meta"
   },

@@ -1,13 +1,12 @@
 /**
- * Places Autocomplete Input Component
+ * Places Search Input Component
  * Searches Google Places and handles selection
  */
 
 import { useState, useEffect, useRef, useCallback } from 'react';
-import { searchPlaces, getPlaceDetails } from '../api';
-import { getSessionToken, resetSessionToken, createNewSessionToken } from '../utils/sessionToken';
-import { parseCityFromPlace, extractCoordinates } from '../utils/locationParser';
-import type { PlacePrediction, City, NearbyPlace, GeoPoint } from '../types';
+import { searchPlaces } from '../api';
+import { parseCityFromSearchResult } from '../utils/locationParser';
+import type { PlaceSearchResult, City, NearbyPlace, GeoPoint } from '../types';
 
 // ============================================
 // Types
@@ -41,7 +40,7 @@ export function PlacesAutocomplete({
   disabled = false,
 }: PlacesAutocompleteProps) {
   const [query, setQuery] = useState('');
-  const [suggestions, setSuggestions] = useState<PlacePrediction[]>([]);
+  const [suggestions, setSuggestions] = useState<PlaceSearchResult[]>([]);
   const [isOpen, setIsOpen] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [highlightedIndex, setHighlightedIndex] = useState(-1);
@@ -49,7 +48,7 @@ export function PlacesAutocomplete({
   
   const inputRef = useRef<HTMLInputElement>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
-  const debounceRef = useRef<NodeJS.Timeout>();
+  const debounceRef = useRef<ReturnType<typeof setTimeout>>();
   
   // Reset query when value changes externally
   useEffect(() => {
@@ -71,11 +70,10 @@ export function PlacesAutocomplete({
     setError(null);
     
     try {
-      const sessionToken = getSessionToken();
-      const response = await searchPlaces(input, sessionToken, searchTypes);
+      const response = await searchPlaces(input, searchTypes);
       
       if (response.success && response.data) {
-        setSuggestions(response.data.suggestions || []);
+        setSuggestions(response.data.places || []);
         setIsOpen(true);
       } else {
         setError(response.error || 'Search failed');
@@ -106,55 +104,35 @@ export function PlacesAutocomplete({
   };
   
   // Handle suggestion selection
-  const handleSelect = async (suggestion: PlacePrediction) => {
-    const placeId = suggestion.placePrediction.placeId;
-    const displayName = suggestion.placePrediction.structuredFormat?.mainText?.text 
-      || suggestion.placePrediction.text.text;
+  const handleSelect = (place: PlaceSearchResult) => {
+    const displayName = place.displayName.text;
+    const coordinates: GeoPoint = {
+      lat: place.location.latitude,
+      lon: place.location.longitude,
+    };
     
-    setIsLoading(true);
-    setError(null);
+    // Check if this is a city-type place
+    const cityTypes = ['locality', 'administrative_area_level_1', 'administrative_area_level_2', 'postal_town'];
+    const isCity = place.types.some(t => cityTypes.includes(t));
     
-    try {
-      const sessionToken = getSessionToken();
-      const response = await getPlaceDetails(placeId, sessionToken);
-      
-      // Reset session token after place details (billing optimization)
-      resetSessionToken();
-      
-      if (response.success && response.data) {
-        const place = response.data;
-        const coordinates = extractCoordinates(place);
-        
-        // Check if this is a city-type place
-        const cityTypes = ['locality', 'administrative_area_level_2', 'postal_town'];
-        const isCity = place.types.some(t => cityTypes.includes(t));
-        
-        if (isCity) {
-          const city = parseCityFromPlace(place);
-          if (city) {
-            onSelect(city, coordinates, true);
-            setQuery(city.name);
-          }
-        } else {
-          // It's a nearby place (POI, landmark, etc.)
-          const nearby: NearbyPlace = {
-            name: displayName,
-            placeId: place.id,
-          };
-          onSelect(nearby, coordinates, false);
-          setQuery(nearby.name);
-        }
-        
-        setSuggestions([]);
-        setIsOpen(false);
-      } else {
-        setError(response.error || 'Failed to get place details');
+    if (isCity) {
+      const city = parseCityFromSearchResult(place);
+      if (city) {
+        onSelect(city, coordinates, true);
+        setQuery(city.name);
       }
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Unknown error');
-    } finally {
-      setIsLoading(false);
+    } else {
+      // It's a nearby place (POI, landmark, etc.)
+      const nearby: NearbyPlace = {
+        name: displayName,
+        placeId: place.id,
+      };
+      onSelect(nearby, coordinates, false);
+      setQuery(nearby.name);
     }
+    
+    setSuggestions([]);
+    setIsOpen(false);
   };
   
   // Handle keyboard navigation
@@ -193,8 +171,6 @@ export function PlacesAutocomplete({
     setSuggestions([]);
     setIsOpen(false);
     onClear();
-    // Start new session for next search
-    createNewSessionToken();
   };
   
   // Close dropdown on outside click
@@ -260,16 +236,15 @@ export function PlacesAutocomplete({
       
       {/* Dropdown */}
       {isOpen && suggestions.length > 0 && (
-        <div ref={dropdownRef} className="autocomplete-dropdown max-h-64 overflow-auto">
-          {suggestions.map((suggestion, index) => {
-            const mainText = suggestion.placePrediction.structuredFormat?.mainText?.text 
-              || suggestion.placePrediction.text.text;
-            const secondaryText = suggestion.placePrediction.structuredFormat?.secondaryText?.text;
+        <div ref={dropdownRef} className="autocomplete-dropdown max-h-80 overflow-y-auto">
+          {suggestions.map((place, index) => {
+            const mainText = place.displayName.text;
+            const secondaryText = place.formattedAddress;
             
             return (
               <div
-                key={suggestion.placePrediction.placeId}
-                onClick={() => handleSelect(suggestion)}
+                key={place.id}
+                onClick={() => handleSelect(place)}
                 className={`autocomplete-item ${index === highlightedIndex ? 'highlighted' : ''}`}
               >
                 <div className="font-medium">{mainText}</div>

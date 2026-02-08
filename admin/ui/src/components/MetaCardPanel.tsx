@@ -6,6 +6,7 @@
 import { useEffect, useCallback } from 'react';
 import { useSelectionStore, useEditorStore, usePhotosStore } from '../store';
 import { PlacesAutocomplete } from './PlacesAutocomplete';
+import { MapPreviewPanel } from './MapPreviewPanel';
 import type { City, NearbyPlace, GeoPoint, CoordinateStrategy } from '../types';
 
 // ============================================
@@ -28,13 +29,13 @@ function SelectedPhotoPreview() {
   
   if (selectedPhotos.length === 1) {
     const photo = selectedPhotos[0];
-    const imageUrl = `http://localhost:3001${photo.assets.medium || photo.assets.thumb}`;
+    const imageUrl = `http://localhost:3001${photo.assets.small || photo.assets.thumb}`;
     
     return (
       <div className="space-y-2">
         <div 
           className="aspect-video bg-[var(--color-bg)] rounded-lg bg-cover bg-center"
-          style={{ backgroundImage: `url(${imageUrl})` }}
+          style={{ backgroundImage: `url("${imageUrl}")` }}
         >
           {/* 이미지 로드 실패 시 ID 표시 */}
         </div>
@@ -356,6 +357,11 @@ function LocationForm() {
 export function MetaCardPanel() {
   return (
     <div className="h-full flex flex-col">
+      {/* Map Preview (compact) */}
+      <div className="h-40 border-b border-[var(--color-border)]">
+        <MapPreviewPanel compact />
+      </div>
+      
       {/* Header */}
       <div className="panel-header">
         <h2 className="font-semibold">위치 편집</h2>

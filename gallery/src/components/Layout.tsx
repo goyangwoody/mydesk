@@ -19,7 +19,7 @@ export function Layout() {
   // Determine active tab based on path
   const isArchive = location.pathname.startsWith('/archive') || location.pathname === '/';
   const isMap = location.pathname === '/archive/map';
-  const isCalendar = location.pathname === '/archive/calendar';
+  const isDestinations = location.pathname === '/destinations';
 
   return (
     <div className="min-h-screen bg-white">
@@ -40,7 +40,7 @@ export function Layout() {
                     to="/archive"
                     end
                     className={({ isActive }) =>
-                      `text-sm ${isActive && !isMap && !isCalendar ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                      `text-sm ${isActive && !isMap ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
                     }
                   >
                     Grid
@@ -53,24 +53,24 @@ export function Layout() {
                   >
                     Map
                   </NavLink>
-                  <NavLink
-                    to="/archive/calendar"
-                    className={({ isActive }) =>
-                      `text-sm ${isActive ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
-                    }
-                  >
-                    Calendar
-                  </NavLink>
                   <span className="text-gray-300">|</span>
                 </>
               )}
               <NavLink
                 to="/archive"
                 className={({ isActive }) =>
-                  `text-sm ${isActive || isArchive ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                  `text-sm ${(isActive || isArchive) && !isDestinations ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
                 }
               >
                 Archive
+              </NavLink>
+              <NavLink
+                to="/destinations"
+                className={({ isActive }) =>
+                  `text-sm ${isActive ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Destinations
               </NavLink>
               <NavLink
                 to="/about"
