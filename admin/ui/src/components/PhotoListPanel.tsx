@@ -19,10 +19,10 @@ interface PhotoItemProps {
 
 function PhotoItem({ photo, isSelected, onClick }: PhotoItemProps) {
   const hasLocation = photo.location !== null;
-  
+
   // 이미지 URL 생성
   const imageUrl = `http://localhost:3001${photo.assets.thumb}`;
-  
+
   return (
     <div
       onClick={onClick}
@@ -45,7 +45,7 @@ function PhotoItem({ photo, isSelected, onClick }: PhotoItemProps) {
           {photo.id.slice(0, 8)}
         </div>
       </div>
-      
+
       {/* Status indicators */}
       <div className="absolute top-1 right-1 flex gap-1">
         {hasLocation ? (
@@ -54,7 +54,7 @@ function PhotoItem({ photo, isSelected, onClick }: PhotoItemProps) {
           <span className="badge-warning text-[10px]">?</span>
         )}
       </div>
-      
+
       {/* Selection indicator */}
       {isSelected && (
         <div className="absolute inset-0 border-2 border-primary-500 rounded-lg pointer-events-none" />
@@ -69,14 +69,14 @@ function PhotoItem({ photo, isSelected, onClick }: PhotoItemProps) {
 
 function FilterBar() {
   const { filters, setFilter, meta } = usePhotosStore();
-  
+
   const sortOptions: { value: SortOption; label: string }[] = [
     { value: 'unlocated-first', label: '미지정 우선' },
     { value: 'date-newest', label: '최신순' },
     { value: 'date-oldest', label: '오래된순' },
     { value: 'id', label: 'ID순' },
   ];
-  
+
   return (
     <div className="space-y-3">
       {/* Search */}
@@ -87,7 +87,7 @@ function FilterBar() {
         value={filters.searchQuery}
         onChange={(e) => setFilter('searchQuery', e.target.value)}
       />
-      
+
       {/* Filter toggles */}
       <div className="flex items-center gap-4">
         <label className="flex items-center gap-2 cursor-pointer">
@@ -102,7 +102,7 @@ function FilterBar() {
           </span>
         </label>
       </div>
-      
+
       {/* Sort */}
       <select
         value={filters.sortBy}
@@ -115,7 +115,7 @@ function FilterBar() {
           </option>
         ))}
       </select>
-      
+
       {/* Stats */}
       {meta && (
         <div className="text-xs text-[var(--color-text-muted)] space-y-1">
@@ -136,12 +136,12 @@ function FilterBar() {
 export function PhotoListPanel() {
   const { photos, isLoading, error, fetchPhotos } = usePhotosStore();
   const { selectedIds, selectPhoto, selectRange, clearSelection } = useSelectionStore();
-  
+
   // Initial load
   useEffect(() => {
     fetchPhotos();
   }, [fetchPhotos]);
-  
+
   // Handle photo click with keyboard modifiers
   const handlePhotoClick = useCallback((photo: Photo, e: React.MouseEvent) => {
     if (e.shiftKey) {
@@ -155,22 +155,22 @@ export function PhotoListPanel() {
       selectPhoto(photo.id);
     }
   }, [photos, selectPhoto, selectRange]);
-  
+
   // Keyboard navigation
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
         return;
       }
-      
+
       const currentId = selectedIds.size === 1 ? [...selectedIds][0] : null;
       if (!currentId) return;
-      
+
       const currentIndex = photos.findIndex(p => p.id === currentId);
       if (currentIndex === -1) return;
-      
+
       let nextIndex = currentIndex;
-      
+
       switch (e.key) {
         case 'ArrowLeft':
         case 'ArrowUp':
@@ -186,7 +186,7 @@ export function PhotoListPanel() {
         default:
           return;
       }
-      
+
       if (nextIndex !== currentIndex) {
         e.preventDefault();
         if (e.shiftKey) {
@@ -196,26 +196,39 @@ export function PhotoListPanel() {
         }
       }
     };
-    
+
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [photos, selectedIds, selectPhoto, selectRange, clearSelection]);
-  
+
   return (
     <div className="h-full flex flex-col">
       {/* Header */}
-      <div className="panel-header">
-        <h2 className="font-semibold">사진 목록</h2>
-        {selectedIds.size > 0 && (
-          <span className="badge-info">{selectedIds.size}개 선택</span>
-        )}
+      <div className="panel-header flex items-center justify-between">
+        <div className="flex items-center gap-2">
+          <h2 className="font-semibold">사진 목록</h2>
+          {selectedIds.size > 0 && (
+            <span className="badge-info">{selectedIds.size}개 선택</span>
+          )}
+        </div>
+        <div className="flex items-center gap-2">
+          {selectedIds.size === 1 && (
+            <button
+              onClick={() => useSelectionStore.getState().setFullscreenRating(true)}
+              className="px-3 py-1 text-xs font-medium bg-primary-500/10 text-primary-400 hover:bg-primary-500/20 hover:text-primary-300 rounded border border-primary-500/20 transition-colors"
+              title="풀스크린 평가 모드 (Space)"
+            >
+              전체화면 평가
+            </button>
+          )}
+        </div>
       </div>
-      
+
       {/* Filters */}
       <div className="p-3 border-b border-[var(--color-border)]">
         <FilterBar />
       </div>
-      
+
       {/* Photo Grid */}
       <div className="flex-1 overflow-auto p-3">
         {isLoading ? (
@@ -249,12 +262,17 @@ export function PhotoListPanel() {
           </div>
         )}
       </div>
-      
+
       {/* Keyboard hints */}
-      <div className="p-2 border-t border-[var(--color-border)] text-[10px] text-[var(--color-text-muted)]">
-        <span className="kbd">←→</span> 이동 &nbsp;
-        <span className="kbd">Shift</span> 범위선택 &nbsp;
-        <span className="kbd">Ctrl</span> 다중선택
+      <div className="p-2 border-t border-[var(--color-border)] text-[10px] text-[var(--color-text-muted)] flex items-center justify-between">
+        <div>
+          <span className="kbd">←→</span> 이동 &nbsp;
+          <span className="kbd">Shift</span> 범위선택 &nbsp;
+          <span className="kbd">Ctrl</span> 다중선택
+        </div>
+        <div>
+          <span className="kbd">Space</span> 전체화면 평가
+        </div>
       </div>
     </div>
   );

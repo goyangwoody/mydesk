@@ -111,8 +111,8 @@ export function PlacesAutocomplete({
       lon: place.location.longitude,
     };
     
-    // Check if this is a city-type place
-    const cityTypes = ['locality', 'administrative_area_level_1', 'administrative_area_level_2', 'postal_town'];
+    // Check if this is a city-type place (includes 'country' for city-states like Singapore, Monaco)
+    const cityTypes = ['locality', 'administrative_area_level_1', 'administrative_area_level_2', 'postal_town', 'sublocality_level_1', 'country'];
     const isCity = place.types.some(t => cityTypes.includes(t));
     
     if (isCity) {

@@ -13,6 +13,7 @@ const CITY_TYPES = [
   'administrative_area_level_2', // Some countries use this
   'postal_town',                 // UK specific
   'sublocality_level_1',         // Some Asian cities
+  'country',                     // City-states (Singapore, Monaco, Vatican City)
 ];
 
 const REGION_TYPES = [

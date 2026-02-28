@@ -23,7 +23,7 @@ export interface GeoPoint {
   lon: number;
 }
 
-export type LocationSource = 
+export type LocationSource =
   | 'exif'
   | 'manual_places'
   | 'manual_text'
@@ -65,6 +65,7 @@ export interface Photo {
     shutterSpeed?: string;
     iso?: number;
   };
+  rating?: number;
 }
 
 export interface PhotosData {
@@ -100,6 +101,12 @@ export interface PhotosResponse {
 }
 
 export interface BatchUpdateResponse {
+  updated: string[];
+  notFound: string[];
+  totalUpdated: number;
+}
+
+export interface BatchUpdateRatingResponse {
   updated: string[];
   notFound: string[];
   totalUpdated: number;
@@ -161,7 +168,7 @@ export interface PlaceDetails {
 // UI State Types
 // ============================================
 
-export type SortOption = 
+export type SortOption =
   | 'date-newest'
   | 'date-oldest'
   | 'unlocated-first'

@@ -4,7 +4,7 @@
  */
 
 import { useEffect, useState } from 'react';
-import { PhotoListPanel, MetaCardPanel } from './components';
+import { PhotoListPanel, MetaCardPanel, FullscreenRatingMode } from './components';
 import { usePhotosStore } from './store';
 import * as api from './api';
 import type { StatsResponse } from './types';
@@ -15,7 +15,7 @@ import type { StatsResponse } from './types';
 
 function Header() {
   const [stats, setStats] = useState<StatsResponse | null>(null);
-  
+
   useEffect(() => {
     const loadStats = async () => {
       const response = await api.fetchStats();
@@ -23,21 +23,21 @@ function Header() {
         setStats(response.data);
       }
     };
-    
+
     loadStats();
-    
+
     // Refresh stats every 30 seconds
     const interval = setInterval(loadStats, 30000);
     return () => clearInterval(interval);
   }, []);
-  
+
   return (
     <header className="h-14 bg-[var(--color-surface)] border-b border-[var(--color-border)] flex items-center justify-between px-4">
       <div className="flex items-center gap-3">
         <h1 className="text-lg font-bold">📸 Photo Admin</h1>
         <span className="text-sm text-[var(--color-text-muted)]">Location Manager</span>
       </div>
-      
+
       {stats && (
         <div className="flex items-center gap-4 text-sm">
           <div className="flex items-center gap-2">
@@ -52,10 +52,10 @@ function Header() {
             <span className="text-[var(--color-text-muted)]">미완료:</span>
             <span className="font-medium text-orange-400">{stats.unlocated}</span>
           </div>
-          
+
           {/* Progress bar */}
           <div className="w-32 h-2 bg-[var(--color-bg)] rounded-full overflow-hidden">
-            <div 
+            <div
               className="h-full bg-gradient-to-r from-green-500 to-green-400 transition-all duration-500"
               style={{ width: `${(stats.located / stats.total) * 100}%` }}
             />
@@ -75,10 +75,10 @@ function Header() {
 
 function App() {
   const { error } = usePhotosStore();
-  
+
   // Connection check
   const [isConnected, setIsConnected] = useState(true);
-  
+
   useEffect(() => {
     const checkConnection = async () => {
       try {
@@ -88,12 +88,12 @@ function App() {
         setIsConnected(false);
       }
     };
-    
+
     checkConnection();
     const interval = setInterval(checkConnection, 10000);
     return () => clearInterval(interval);
   }, []);
-  
+
   if (!isConnected) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-[var(--color-bg)]">
@@ -117,25 +117,25 @@ function App() {
       </div>
     );
   }
-  
+
   return (
     <div className="min-h-screen flex flex-col bg-[var(--color-bg)]">
       {/* Header */}
       <Header />
-      
+
       {/* Main 2-panel layout */}
       <main className="flex-1 flex overflow-hidden">
         {/* Left: Photo List (expanded) */}
         <section className="flex-1 min-w-0 border-r border-[var(--color-border)] overflow-hidden">
           <PhotoListPanel />
         </section>
-        
+
         {/* Right: Meta Card with Map */}
         <aside className="w-96 flex-shrink-0 overflow-hidden">
           <MetaCardPanel />
         </aside>
       </main>
-      
+
       {/* Footer */}
       <footer className="h-8 bg-[var(--color-surface)] border-t border-[var(--color-border)] flex items-center justify-between px-4 text-xs text-[var(--color-text-muted)]">
         <div>Local Admin v1.0</div>
@@ -151,7 +151,7 @@ function App() {
           </span>
         </div>
       </footer>
-      
+
       {/* Global error toast */}
       {error && (
         <div className="fixed bottom-4 right-4 p-4 bg-red-900/90 border border-red-500 rounded-lg shadow-xl max-w-sm">
@@ -159,6 +159,9 @@ function App() {
           <div className="text-sm text-red-200">{error}</div>
         </div>
       )}
+
+      {/* Fullscreen Rating Mode Modal */}
+      <FullscreenRatingMode />
     </div>
   );
 }
