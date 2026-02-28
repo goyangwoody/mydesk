@@ -45,7 +45,7 @@ function SplitFlapChar({ char, delay = 0 }: SplitFlapCharProps) {
 
     const startIndex = FLAP_CHARS.indexOf(displayChar);
     const endIndex = FLAP_CHARS.indexOf(targetChar);
-    
+
     if (endIndex === -1) {
       setDisplayChar(targetChar);
       return;
@@ -54,12 +54,12 @@ function SplitFlapChar({ char, delay = 0 }: SplitFlapCharProps) {
     // 순차적 플립 애니메이션
     const flipSequence = async () => {
       await new Promise(resolve => setTimeout(resolve, delay));
-      
+
       let current = startIndex === -1 ? 0 : startIndex;
-      const stepsToEnd = endIndex >= current 
-        ? endIndex - current 
+      const stepsToEnd = endIndex >= current
+        ? endIndex - current
         : (FLAP_CHARS.length - current) + endIndex;
-      
+
       for (let i = 0; i <= stepsToEnd; i++) {
         const charIndex = (current + i) % FLAP_CHARS.length;
         setIsFlipping(true);
@@ -77,9 +77,9 @@ function SplitFlapChar({ char, delay = 0 }: SplitFlapCharProps) {
     <div className="relative w-[1.1em] h-[1.6em] mx-[1px]">
       {/* 플랩 배경 */}
       <div className="absolute inset-0 bg-gray-300 rounded-sm shadow-inner" />
-      
+
       {/* 상단 플랩 */}
-      <div 
+      <div
         className={`absolute inset-x-0 top-0 h-1/2 bg-gray-200 rounded-t-sm overflow-hidden border-b border-gray-400
           ${isFlipping ? 'origin-bottom' : ''}`}
         style={{
@@ -93,7 +93,7 @@ function SplitFlapChar({ char, delay = 0 }: SplitFlapCharProps) {
           </span>
         </div>
       </div>
-      
+
       {/* 하단 플랩 */}
       <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gray-200 rounded-b-sm overflow-hidden">
         <div className="absolute inset-0 flex items-start justify-center pt-0">
@@ -102,7 +102,7 @@ function SplitFlapChar({ char, delay = 0 }: SplitFlapCharProps) {
           </span>
         </div>
       </div>
-      
+
       {/* 중앙 힌지 라인 */}
       <div className="absolute inset-x-0 top-1/2 h-[1px] bg-gray-400 z-10" />
     </div>
@@ -121,14 +121,14 @@ interface SplitFlapTextProps {
 
 function SplitFlapText({ text, length, baseDelay = 0, staggerDelay = 50 }: SplitFlapTextProps) {
   const paddedText = text.toUpperCase().padEnd(length, ' ').slice(0, length);
-  
+
   return (
     <div className="flex">
       {paddedText.split('').map((char, i) => (
-        <SplitFlapChar 
-          key={i} 
-          char={char} 
-          delay={baseDelay + (i * staggerDelay)} 
+        <SplitFlapChar
+          key={i}
+          char={char}
+          delay={baseDelay + (i * staggerDelay)}
         />
       ))}
     </div>
@@ -157,11 +157,10 @@ function SplitFlapRow({ city, index, isSelected, isCompact, onClick }: SplitFlap
     return (
       <motion.button
         onClick={onClick}
-        className={`flex items-center px-2 py-1 w-full transition-colors ${
-          isSelected 
-            ? 'bg-gray-200' 
-            : 'hover:bg-gray-100'
-        }`}
+        className={`flex items-center px-2 py-1 w-full transition-colors ${isSelected
+          ? 'bg-gray-200'
+          : 'hover:bg-gray-100'
+          }`}
         whileHover={{ x: 4 }}
       >
         <span className={`text-xs font-mono truncate ${isSelected ? 'text-gray-900 font-bold' : 'text-gray-600'}`}>
@@ -175,11 +174,10 @@ function SplitFlapRow({ city, index, isSelected, isCompact, onClick }: SplitFlap
   return (
     <motion.button
       onClick={onClick}
-      className={`flex items-center justify-center gap-4 px-6 py-3 transition-all ${
-        isSelected 
-          ? 'bg-gray-100' 
-          : 'hover:bg-gray-50'
-      }`}
+      className={`flex items-center justify-center gap-4 px-6 py-3 transition-all ${isSelected
+        ? 'bg-gray-100'
+        : 'hover:bg-gray-50'
+        }`}
       initial={{ opacity: 0, x: -20 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ delay: index * 0.05 }}
@@ -189,24 +187,24 @@ function SplitFlapRow({ city, index, isSelected, isCompact, onClick }: SplitFlap
       <div className="flex-shrink-0">
         <SplitFlapText text={city.city} length={12} baseDelay={baseDelay} staggerDelay={30} />
       </div>
-      
+
       {/* 국가 */}
       <div className="flex-shrink-0">
         <SplitFlapText text={city.country} length={8} baseDelay={baseDelay + 100} staggerDelay={30} />
       </div>
-      
+
       {/* 날짜 */}
       <div className="flex-shrink-0">
         <SplitFlapText text={dateStr} length={5} baseDelay={baseDelay + 200} staggerDelay={30} />
       </div>
-      
+
       {/* 사진 수 */}
       <div className="flex-shrink-0">
         <SplitFlapText text={photoCount} length={3} baseDelay={baseDelay + 300} staggerDelay={30} />
       </div>
-      
+
       {/* 화살표 */}
-      <motion.span 
+      <motion.span
         className="text-gray-400 ml-2"
         animate={{ x: [0, 4, 0] }}
         transition={{ repeat: Infinity, duration: 1.5 }}
@@ -369,7 +367,7 @@ function HorizontalCarousel({ city, onPhotoClick }: HorizontalCarouselProps) {
   // 사진 크기 계산 - 컨테이너 기반
   const maxPhotoWidth = containerSize.width > 0 ? Math.min(containerSize.width * 0.6, 800) : 600;
   const maxPhotoHeight = containerSize.height > 0 ? containerSize.height * 0.8 : 400;
-  
+
   // 3:2 비율 기준으로 최대 크기 계산
   const photoWidth = Math.min(maxPhotoWidth, maxPhotoHeight * 1.5);
   const photoHeight = photoWidth / 1.5;
@@ -379,7 +377,7 @@ function HorizontalCarousel({ city, onPhotoClick }: HorizontalCarouselProps) {
     const rect = e.currentTarget.getBoundingClientRect();
     const clickX = e.clientX - rect.left;
     const centerZone = rect.width * 0.3; // 중앙 30%는 사진 클릭 영역
-    
+
     if (clickX < (rect.width - centerZone) / 2) {
       // 왼쪽 클릭
       goPrev();
@@ -393,26 +391,26 @@ function HorizontalCarousel({ city, onPhotoClick }: HorizontalCarouselProps) {
   // 각 사진의 위치/스타일 계산
   const getPhotoStyle = (index: number) => {
     let diff = index - currentIndex;
-    
+
     // 순환 처리
     if (diff > totalPhotos / 2) diff -= totalPhotos;
     if (diff < -totalPhotos / 2) diff += totalPhotos;
-    
+
     const isCurrent = diff === 0;
     const isVisible = Math.abs(diff) <= 2;
-    
+
     // 위치: 중앙에서 좌우로 이동 - 사진 크기에 비례
     const offsetX = diff * (photoWidth * 0.6);
-    
+
     // 크기: 현재 = 1, 가까울수록 작게
     const scale = isCurrent ? 1 : Math.max(0.5, 1 - Math.abs(diff) * 0.25);
-    
+
     // 투명도
     const opacity = isCurrent ? 1 : Math.max(0.3, 1 - Math.abs(diff) * 0.35);
-    
+
     // z-index
     const zIndex = 100 - Math.abs(diff) * 10;
-    
+
     return {
       offsetX,
       scale,
@@ -424,70 +422,69 @@ function HorizontalCarousel({ city, onPhotoClick }: HorizontalCarouselProps) {
   };
 
   return (
-    <div 
-      ref={containerRef} 
+    <div
+      ref={containerRef}
       className="relative w-full h-full flex items-center justify-center overflow-hidden cursor-pointer"
       onClick={handleContainerClick}
     >
       {/* 좌우 클릭 힌트 영역 */}
       <div className="absolute left-0 top-0 bottom-0 w-1/3 z-40 hover:bg-black/5 transition-colors" />
       <div className="absolute right-0 top-0 bottom-0 w-1/3 z-40 hover:bg-black/5 transition-colors" />
-      
+
       {/* 캐러셀 컨테이너 */}
       <div className="relative w-full h-full flex items-center justify-center">
         {photos.map((photo, index) => {
-            const style = getPhotoStyle(index);
-            
-            if (!style.isVisible) return null;
-            
-            const src = import.meta.env.DEV
-              ? `http://localhost:3001${photo.assets.large}`
-              : photo.assets.large;
-            
-            // 실제 사진 크기 (스케일 적용)
-            const actualWidth = photoWidth * style.scale;
-            const actualHeight = photoHeight * style.scale;
-            
-            return (
-              <motion.div
-                key={photo.id}
-                className="absolute cursor-pointer"
-                style={{
-                  zIndex: style.zIndex,
-                }}
-                animate={{
-                  x: style.offsetX,
-                  opacity: style.opacity,
-                }}
-                transition={{
-                  type: 'spring',
-                  stiffness: 300,
-                  damping: 30,
-                }}
-                onClick={() => style.isCurrent && onPhotoClick(photo)}
-              >
-                <div 
-                  className={`relative overflow-hidden shadow-2xl ${
-                    style.isCurrent ? 'ring-4 ring-gray-900/10' : ''
+          const style = getPhotoStyle(index);
+
+          if (!style.isVisible) return null;
+
+          const src = import.meta.env.DEV
+            ? `http://localhost:3001${photo.assets.large}`
+            : photo.assets.large;
+
+          // 실제 사진 크기 (스케일 적용)
+          const actualWidth = photoWidth * style.scale;
+          const actualHeight = photoHeight * style.scale;
+
+          return (
+            <motion.div
+              key={photo.id}
+              className="absolute cursor-pointer"
+              style={{
+                zIndex: style.zIndex,
+              }}
+              animate={{
+                x: style.offsetX,
+                opacity: style.opacity,
+              }}
+              transition={{
+                type: 'spring',
+                stiffness: 300,
+                damping: 30,
+              }}
+              onClick={() => style.isCurrent && onPhotoClick(photo)}
+            >
+              <div
+                className={`relative overflow-hidden shadow-2xl ${style.isCurrent ? 'ring-4 ring-gray-900/10' : ''
                   }`}
+                style={{
+                  width: actualWidth,
+                  height: actualHeight,
+                }}
+              >
+                <img
+                  src={src}
+                  alt=""
+                  className="w-full h-full object-cover"
                   style={{
-                    width: actualWidth,
-                    height: actualHeight,
+                    filter: style.isCurrent ? 'none' : 'grayscale(40%) brightness(0.85)',
                   }}
-                >
-                  <img
-                    src={src}
-                    alt=""
-                    className="w-full h-full object-cover"
-                    style={{
-                      filter: style.isCurrent ? 'none' : 'grayscale(40%) brightness(0.85)',
-                    }}
-                  />
-                </div>
-              </motion.div>
-            );
-          })}
-        </div>
+                />
+              </div>
+            </motion.div>
+          );
+        })}
+      </div>
 
       {/* 인디케이터 */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-2 z-50">
@@ -512,34 +509,35 @@ export function DestinationsView() {
   // 도시별로 사진 그룹화 + 최근 방문순 정렬
   const cityGroups = useMemo(() => {
     const groups: Map<string, CityGroup> = new Map();
-    
+
     photos.forEach((photo) => {
-      if (photo.location?.city && photo.location.publicPoint) {
+      // Allow grouping even if publicPoint is missing, use 0,0 as fallback
+      if (photo.location?.city) {
         const key = `${photo.location.city.name}-${photo.location.city.country}`;
-        
+
         if (!groups.has(key)) {
           groups.set(key, {
             city: photo.location.city.name,
             country: photo.location.city.country,
-            lat: photo.location.publicPoint.lat,
-            lon: photo.location.publicPoint.lon,
+            lat: photo.location.publicPoint?.lat || (photo.location as any).lat || 0,
+            lon: photo.location.publicPoint?.lon || (photo.location as any).lon || 0,
             photos: [],
             lastVisitDate: photo.captureDate,
           });
         }
-        
+
         const group = groups.get(key)!;
         group.photos.push(photo);
-        
+
         // 가장 최근 방문일 업데이트
         if (photo.captureDate > group.lastVisitDate) {
           group.lastVisitDate = photo.captureDate;
         }
       }
     });
-    
+
     // 최근 방문순 정렬
-    return Array.from(groups.values()).sort((a, b) => 
+    return Array.from(groups.values()).sort((a, b) =>
       new Date(b.lastVisitDate).getTime() - new Date(a.lastVisitDate).getTime()
     );
   }, [photos]);
@@ -615,7 +613,7 @@ export function DestinationsView() {
             </button>
           )}
           <span className="text-gray-400 text-xl">✈</span>
-          <motion.h1 
+          <motion.h1
             className="text-xl font-bold text-gray-900 font-mono tracking-wider"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
