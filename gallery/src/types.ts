@@ -67,6 +67,8 @@ export interface Photo {
   originalFilename?: string;
   width?: number;   // 원본 이미지 너비
   height?: number;  // 원본 이미지 높이
+  colorTheme?: string; // HSL 테마 문자열 (예: "Blue", "Red")
+  rating?: number; // 0-5 별점
 }
 
 // ============================================
@@ -96,6 +98,8 @@ export interface FilterState {
   city?: string;
   searchQuery: string;
   sortBy: SortOption;
+  selectedColorTheme?: string | null;
+  minRating: number;
 }
 
 // ============================================

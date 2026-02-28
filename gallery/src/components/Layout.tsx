@@ -10,7 +10,7 @@ import { usePhotosStore } from '../store';
 export function Layout() {
   const location = useLocation();
   const fetchPhotos = usePhotosStore((state) => state.fetchPhotos);
-  
+
   // Fetch photos on mount
   useEffect(() => {
     fetchPhotos();
@@ -20,6 +20,10 @@ export function Layout() {
   const isArchive = location.pathname.startsWith('/archive') || location.pathname === '/';
   const isMap = location.pathname === '/archive/map';
   const isDestinations = location.pathname === '/destinations';
+  const isClusters = location.pathname === '/clusters';
+  const isGalleryCluster = location.pathname === '/gallery3d-clusters';
+  const isJourney = location.pathname === '/journey';
+  const isSmartGrid = location.pathname === '/smart-grid';
 
   return (
     <div className="min-h-screen bg-white">
@@ -71,6 +75,46 @@ export function Layout() {
                 }
               >
                 Destinations
+              </NavLink>
+              <NavLink
+                to="/clusters"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isClusters ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Clusters
+              </NavLink>
+              <NavLink
+                to="/gallery3d"
+                className={({ isActive }) =>
+                  `text-sm ${isActive ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                3D Gallery
+              </NavLink>
+              <NavLink
+                to="/gallery3d-clusters"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isGalleryCluster ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                3D Clusters
+              </NavLink>
+              <NavLink
+                to="/journey"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isJourney ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Journey
+              </NavLink>
+              <NavLink
+                to="/smart-grid"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isSmartGrid ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Smart Grid
               </NavLink>
               <NavLink
                 to="/about"
