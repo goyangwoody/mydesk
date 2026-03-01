@@ -1,0 +1,8 @@
+# Cloudflare Pages 설정
+name = "mydesk"
+compatibility_date = "2024-01-01"
+
+# R2 바인딩 — Pages Functions에서 env.PHOTOS로 접근
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "mydesk-photos"

@@ -14,7 +14,13 @@
     "scan": "node admin/scripts/scan-photos.js",
     "resize": "node admin/scripts/resize-images-v2.js",
     "update-meta": "node admin/scripts/update-metadata.js",
-    "import": "npm run scan && npm run resize && npm run update-meta"
+    "import": "npm run scan && npm run resize && npm run update-meta",
+    "deploy:prepare": "node admin/scripts/deploy.js",
+    "deploy:prepare:json": "node admin/scripts/deploy.js --json-only",
+    "deploy:build": "cd gallery && npm run build",
+    "deploy:push": "cd gallery && npx wrangler pages deploy dist --project-name=mydesk",
+    "deploy": "npm run deploy:prepare && npm run deploy:build && npm run deploy:push",
+    "deploy:quick": "npm run deploy:prepare:json && npm run deploy:build && npm run deploy:push"
   },
   "dependencies": {
     "cors": "^2.8.5",
