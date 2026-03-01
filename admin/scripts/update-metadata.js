@@ -124,8 +124,12 @@ async function extractExif(filePath) {
 // ============================================
 
 async function main() {
+  const args = process.argv.slice(2);
+  const forceDimensions = args.includes('--force-dimensions');
+
   console.log('\n📸 Update Photos Metadata');
   console.log('=========================');
+  if (forceDimensions) console.log('⚠️  강제 크기 재계산 모드 (EXIF orientation 반영)');
 
   // photos.json 읽기
   if (!existsSync(PHOTOS_PATH)) {
@@ -151,13 +155,24 @@ async function main() {
 
     let needsUpdate = false;
 
-    // width/height 없으면 추가
-    if (!photo.width || !photo.height) {
+    // width/height 추가/갱신 (--force-dimensions 시 전부 다시 읽기)
+    if (forceDimensions || !photo.width || !photo.height) {
       try {
-        const metadata = await sharp(imagePath).metadata();
-        photo.width = metadata.width;
-        photo.height = metadata.height;
-        needsUpdate = true;
+        // 원본 이미지에서 읽기 (EXIF orientation 반영)
+        const origPath = path.join(PUBLIC_DIR, 'images', 'original', photo.originalFilename || '');
+        const srcPath = existsSync(origPath) ? origPath : imagePath;
+        const metadata = await sharp(srcPath).metadata();
+        let w = metadata.width;
+        let h = metadata.height;
+        // EXIF orientation 5-8은 90° 회전이므로 가로세로 교체
+        if (metadata.orientation && metadata.orientation >= 5 && metadata.orientation <= 8) {
+          [w, h] = [h, w];
+        }
+        if (photo.width !== w || photo.height !== h) {
+          photo.width = w;
+          photo.height = h;
+          needsUpdate = true;
+        }
       } catch (err) {
         console.log(`  ⚠️ 크기 읽기 실패: ${photo.id}`);
       }

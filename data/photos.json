@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "lastModified": "2026-02-28T08:15:55.622Z",
+  "lastModified": "2026-03-01T15:02:20.659Z",
   "totalCount": 1543,
-  "locatedCount": 1543,
+  "locatedCount": 1542,
   "photos": [
     {
       "id": "000001",
@@ -36,8 +36,8 @@
         "xl": "/images/v20260208/xl/000001.webp"
       },
       "originalFilename": "000001.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -140,8 +140,8 @@
         "xl": "/images/v20260208/xl/000007.webp"
       },
       "originalFilename": "000007.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -244,8 +244,8 @@
         "xl": "/images/v20260208/xl/000008.webp"
       },
       "originalFilename": "000008.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -348,8 +348,8 @@
         "xl": "/images/v20260208/xl/000009.webp"
       },
       "originalFilename": "000009.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -662,8 +662,8 @@
         "xl": "/images/v20260208/xl/000012.webp"
       },
       "originalFilename": "000012.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -767,8 +767,8 @@
         "xl": "/images/v20260208/xl/000013.webp"
       },
       "originalFilename": "000013.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -2480,8 +2480,8 @@
         "xl": "/images/v20260208/xl/000034.webp"
       },
       "originalFilename": "000034.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -2929,8 +2929,8 @@
         "xl": "/images/v20260208/xl/000039.webp"
       },
       "originalFilename": "000039.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -3029,8 +3029,8 @@
         "xl": "/images/v20260208/xl/000040.webp"
       },
       "originalFilename": "000040.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -3229,8 +3229,8 @@
         "xl": "/images/v20260208/xl/000042.webp"
       },
       "originalFilename": "000042.JPG",
-      "width": 1818,
-      "height": 1228,
+      "width": 1228,
+      "height": 1818,
       "exif": {
         "camera": "FUJI PHOTO FILM CO., LTD. SP-3000"
       },
@@ -3546,8 +3546,8 @@
         "xl": "/images/v20260208/xl/DSC00002.webp"
       },
       "originalFilename": "DSC00002.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -3655,8 +3655,8 @@
         "xl": "/images/v20260208/xl/DSC00134.webp"
       },
       "originalFilename": "DSC00134.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -3764,8 +3764,8 @@
         "xl": "/images/v20260208/xl/DSC00135.webp"
       },
       "originalFilename": "DSC00135.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -3873,8 +3873,8 @@
         "xl": "/images/v20260208/xl/DSC00136.webp"
       },
       "originalFilename": "DSC00136.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -3982,8 +3982,8 @@
         "xl": "/images/v20260208/xl/DSC00137.webp"
       },
       "originalFilename": "DSC00137.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -4091,8 +4091,8 @@
         "xl": "/images/v20260208/xl/DSC00138.webp"
       },
       "originalFilename": "DSC00138.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -4636,8 +4636,8 @@
         "xl": "/images/v20260208/xl/DSC00144.webp"
       },
       "originalFilename": "DSC00144.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -4745,8 +4745,8 @@
         "xl": "/images/v20260208/xl/DSC00146.webp"
       },
       "originalFilename": "DSC00146.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -5290,8 +5290,8 @@
         "xl": "/images/v20260208/xl/DSC00160.webp"
       },
       "originalFilename": "DSC00160.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -5399,8 +5399,8 @@
         "xl": "/images/v20260208/xl/DSC00161.webp"
       },
       "originalFilename": "DSC00161.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -5508,8 +5508,8 @@
         "xl": "/images/v20260208/xl/DSC00162.webp"
       },
       "originalFilename": "DSC00162.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -5617,8 +5617,8 @@
         "xl": "/images/v20260208/xl/DSC00163.webp"
       },
       "originalFilename": "DSC00163.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -5726,8 +5726,8 @@
         "xl": "/images/v20260208/xl/DSC00164.webp"
       },
       "originalFilename": "DSC00164.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -5835,8 +5835,8 @@
         "xl": "/images/v20260208/xl/DSC00165.webp"
       },
       "originalFilename": "DSC00165.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -5944,8 +5944,8 @@
         "xl": "/images/v20260208/xl/DSC00166.webp"
       },
       "originalFilename": "DSC00166.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -6053,8 +6053,8 @@
         "xl": "/images/v20260208/xl/DSC00167.webp"
       },
       "originalFilename": "DSC00167.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -6380,8 +6380,8 @@
         "xl": "/images/v20260208/xl/DSC00170.webp"
       },
       "originalFilename": "DSC00170.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -6599,8 +6599,8 @@
         "xl": "/images/v20260208/xl/DSC00177.webp"
       },
       "originalFilename": "DSC00177.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -6708,8 +6708,8 @@
         "xl": "/images/v20260208/xl/DSC00178.webp"
       },
       "originalFilename": "DSC00178.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -7580,8 +7580,8 @@
         "xl": "/images/v20260208/xl/DSC00186.webp"
       },
       "originalFilename": "DSC00186.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -7689,8 +7689,8 @@
         "xl": "/images/v20260208/xl/DSC00187.webp"
       },
       "originalFilename": "DSC00187.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -8125,8 +8125,8 @@
         "xl": "/images/v20260208/xl/DSC00229.webp"
       },
       "originalFilename": "DSC00229.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -8344,8 +8344,8 @@
         "xl": "/images/v20260208/xl/DSC00238.webp"
       },
       "originalFilename": "DSC00238.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -8453,8 +8453,8 @@
         "xl": "/images/v20260208/xl/DSC00241.webp"
       },
       "originalFilename": "DSC00241.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -8562,8 +8562,8 @@
         "xl": "/images/v20260208/xl/DSC00242.webp"
       },
       "originalFilename": "DSC00242.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -8671,8 +8671,8 @@
         "xl": "/images/v20260208/xl/DSC00248.webp"
       },
       "originalFilename": "DSC00248.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -8889,8 +8889,8 @@
         "xl": "/images/v20260208/xl/DSC00251.webp"
       },
       "originalFilename": "DSC00251.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -9107,8 +9107,8 @@
         "xl": "/images/v20260208/xl/DSC00255.webp"
       },
       "originalFilename": "DSC00255.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -9216,8 +9216,8 @@
         "xl": "/images/v20260208/xl/DSC00256.webp"
       },
       "originalFilename": "DSC00256.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -9648,8 +9648,8 @@
         "xl": "/images/v20260208/xl/DSC00288.webp"
       },
       "originalFilename": "DSC00288.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -9753,8 +9753,8 @@
         "xl": "/images/v20260208/xl/DSC00289.webp"
       },
       "originalFilename": "DSC00289.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -10736,8 +10736,8 @@
         "xl": "/images/v20260208/xl/DSC00937.webp"
       },
       "originalFilename": "DSC00937.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -11610,8 +11610,8 @@
         "xl": "/images/v20260208/xl/DSC01172.webp"
       },
       "originalFilename": "DSC01172.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -11719,8 +11719,8 @@
         "xl": "/images/v20260208/xl/DSC01173.webp"
       },
       "originalFilename": "DSC01173.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -14354,8 +14354,8 @@
         "xl": "/images/v20260208/xl/DSC02942.webp"
       },
       "originalFilename": "DSC02942.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -14564,8 +14564,8 @@
         "xl": "/images/v20260208/xl/DSC05651.webp"
       },
       "originalFilename": "DSC05651.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -14879,8 +14879,8 @@
         "xl": "/images/v20260208/xl/DSC05782.webp"
       },
       "originalFilename": "DSC05782.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -14984,8 +14984,8 @@
         "xl": "/images/v20260208/xl/DSC05784.webp"
       },
       "originalFilename": "DSC05784.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -15194,8 +15194,8 @@
         "xl": "/images/v20260208/xl/DSC05814.webp"
       },
       "originalFilename": "DSC05814.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -15299,8 +15299,8 @@
         "xl": "/images/v20260208/xl/DSC05857.webp"
       },
       "originalFilename": "DSC05857.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -15614,8 +15614,8 @@
         "xl": "/images/v20260208/xl/DSC05890.webp"
       },
       "originalFilename": "DSC05890.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -15719,8 +15719,8 @@
         "xl": "/images/v20260208/xl/DSC05900.webp"
       },
       "originalFilename": "DSC05900.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -16771,8 +16771,8 @@
         "xl": "/images/v20260208/xl/DSC05983.webp"
       },
       "originalFilename": "DSC05983.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -16876,8 +16876,8 @@
         "xl": "/images/v20260208/xl/DSC05991.webp"
       },
       "originalFilename": "DSC05991.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -17192,8 +17192,8 @@
         "xl": "/images/v20260208/xl/DSC06011.webp"
       },
       "originalFilename": "DSC06011.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -17297,8 +17297,8 @@
         "xl": "/images/v20260208/xl/DSC06013.webp"
       },
       "originalFilename": "DSC06013.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -17583,7 +17583,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "dsc06040",
@@ -17794,7 +17794,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "dsc07880",
@@ -18246,8 +18246,8 @@
         "xl": "/images/v20260208/xl/DSC07894.webp"
       },
       "originalFilename": "DSC07894.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -18668,8 +18668,8 @@
         "xl": "/images/v20260208/xl/DSC07936.webp"
       },
       "originalFilename": "DSC07936.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -18773,8 +18773,8 @@
         "xl": "/images/v20260208/xl/DSC07944.webp"
       },
       "originalFilename": "DSC07944.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -19905,7 +19905,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_0009",
@@ -21197,8 +21197,8 @@
         "xl": "/images/v20260208/xl/IMG_0021.webp"
       },
       "originalFilename": "IMG_0021.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -21378,7 +21378,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_00261",
@@ -25664,8 +25664,8 @@
         "xl": "/images/v20260208/xl/IMG_0797.webp"
       },
       "originalFilename": "IMG_0797.JPG",
-      "width": 1620,
-      "height": 1080,
+      "width": 1080,
+      "height": 1620,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -28450,7 +28450,7 @@
           "lon": 126.74
         },
         "source": "manual_places",
-        "updatedAt": "2026-02-08T14:57:36.290Z",
+        "updatedAt": "2026-03-01T12:13:36.373Z",
         "nearby": {
           "name": "운정고등학교",
           "placeId": "ChIJR_Mh7oqNfDURZEl9n1JPiFs"
@@ -28542,7 +28542,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_1005",
@@ -29105,8 +29105,8 @@
         "xl": "/images/v20260208/xl/IMG_1052.webp"
       },
       "originalFilename": "IMG_1052.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -29210,8 +29210,8 @@
         "xl": "/images/v20260208/xl/IMG_1053.webp"
       },
       "originalFilename": "IMG_1053.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -29630,8 +29630,8 @@
         "xl": "/images/v20260208/xl/IMG_1080.webp"
       },
       "originalFilename": "IMG_1080.JPG",
-      "width": 1620,
-      "height": 1080,
+      "width": 1080,
+      "height": 1620,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -31551,8 +31551,8 @@
         "xl": "/images/v20260208/xl/IMG_1121.webp"
       },
       "originalFilename": "IMG_1121.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -31866,8 +31866,8 @@
         "xl": "/images/v20260208/xl/IMG_1124.webp"
       },
       "originalFilename": "IMG_1124.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -32077,8 +32077,8 @@
         "xl": "/images/v20260208/xl/IMG_1126.webp"
       },
       "originalFilename": "IMG_1126.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -33104,7 +33104,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_1267",
@@ -35281,8 +35281,8 @@
         "xl": "/images/v20260208/xl/IMG_1339.webp"
       },
       "originalFilename": "IMG_1339.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -35600,8 +35600,8 @@
         "xl": "/images/v20260208/xl/IMG_1341.webp"
       },
       "originalFilename": "IMG_1341.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -36678,8 +36678,8 @@
         "xl": "/images/v20260208/xl/IMG_1426.webp"
       },
       "originalFilename": "IMG_1426.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "TTARTISAN 75mm F2.0",
@@ -38297,8 +38297,8 @@
         "xl": "/images/v20260208/xl/IMG_1476.webp"
       },
       "originalFilename": "IMG_1476.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -38482,7 +38482,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_1480",
@@ -40048,8 +40048,8 @@
         "xl": "/images/v20260208/xl/IMG_1509.webp"
       },
       "originalFilename": "IMG_1509.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -40699,8 +40699,8 @@
         "xl": "/images/v20260208/xl/IMG_1548.webp"
       },
       "originalFilename": "IMG_1548.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -41026,8 +41026,8 @@
         "xl": "/images/v20260208/xl/IMG_1907.webp"
       },
       "originalFilename": "IMG_1907.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -41679,8 +41679,8 @@
         "xl": "/images/v20260208/xl/IMG_1918.webp"
       },
       "originalFilename": "IMG_1918.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -41784,8 +41784,8 @@
         "xl": "/images/v20260208/xl/IMG_1919.webp"
       },
       "originalFilename": "IMG_1919.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -41889,8 +41889,8 @@
         "xl": "/images/v20260208/xl/IMG_1920.webp"
       },
       "originalFilename": "IMG_1920.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -43475,8 +43475,8 @@
         "xl": "/images/v20260208/xl/IMG_2081.webp"
       },
       "originalFilename": "IMG_2081.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -43799,8 +43799,8 @@
         "xl": "/images/v20260208/xl/IMG_2087.webp"
       },
       "originalFilename": "IMG_2087.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -44127,8 +44127,8 @@
         "xl": "/images/v20260208/xl/IMG_2090.webp"
       },
       "originalFilename": "IMG_2090.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -44672,8 +44672,8 @@
         "xl": "/images/v20260208/xl/IMG_2105.webp"
       },
       "originalFilename": "IMG_2105.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -47509,8 +47509,8 @@
         "xl": "/images/v20260208/xl/IMG_2149.webp"
       },
       "originalFilename": "IMG_2149.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -48708,8 +48708,8 @@
         "xl": "/images/v20260208/xl/IMG_2160.webp"
       },
       "originalFilename": "IMG_2160.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -49471,8 +49471,8 @@
         "xl": "/images/v20260208/xl/IMG_2174.webp"
       },
       "originalFilename": "IMG_2174.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -49580,8 +49580,8 @@
         "xl": "/images/v20260208/xl/IMG_2175.webp"
       },
       "originalFilename": "IMG_2175.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -49689,8 +49689,8 @@
         "xl": "/images/v20260208/xl/IMG_2181.webp"
       },
       "originalFilename": "IMG_2181.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -50012,8 +50012,8 @@
         "xl": "/images/v20260208/xl/IMG_2185.webp"
       },
       "originalFilename": "IMG_2185.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -50121,8 +50121,8 @@
         "xl": "/images/v20260208/xl/IMG_2216.webp"
       },
       "originalFilename": "IMG_2216.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -50339,8 +50339,8 @@
         "xl": "/images/v20260208/xl/IMG_2233.webp"
       },
       "originalFilename": "IMG_2233.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -50982,8 +50982,8 @@
         "xl": "/images/v20260208/xl/IMG_2251.webp"
       },
       "originalFilename": "IMG_2251.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -52020,24 +52020,7 @@
       "id": "img_2303",
       "captureDate": "2022-08-31T08:23:14.000Z",
       "tags": [],
-      "location": {
-        "city": {
-          "name": "Goyang-si",
-          "region": "Gyeonggi-do",
-          "country": "KR",
-          "placeId": "ChIJCVrQCYOQfDURf-8WPBrXoNA"
-        },
-        "publicPoint": {
-          "lat": 37.65,
-          "lon": 126.76
-        },
-        "source": "manual_places",
-        "updatedAt": "2026-02-08T15:14:33.385Z",
-        "nearby": {
-          "name": "Janghang-dong",
-          "placeId": "ChIJk5yUbRaFfDURK4MzOzsqBos"
-        }
-      },
+      "location": null,
       "assets": {
         "thumb": "/images/v20260208/small/IMG_2303.webp",
         "small": "/images/v20260208/small/IMG_2303.webp",
@@ -52123,8 +52106,7 @@
             "population": 214
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2326",
@@ -52486,8 +52468,8 @@
         "xl": "/images/v20260208/xl/IMG_2332.webp"
       },
       "originalFilename": "IMG_2332.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -52595,8 +52577,8 @@
         "xl": "/images/v20260208/xl/IMG_2333.webp"
       },
       "originalFilename": "IMG_2333.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -52704,8 +52686,8 @@
         "xl": "/images/v20260208/xl/IMG_2334.webp"
       },
       "originalFilename": "IMG_2334.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -52813,8 +52795,8 @@
         "xl": "/images/v20260208/xl/IMG_2335.webp"
       },
       "originalFilename": "IMG_2335.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -52922,8 +52904,8 @@
         "xl": "/images/v20260208/xl/IMG_2340.webp"
       },
       "originalFilename": "IMG_2340.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -53031,8 +53013,8 @@
         "xl": "/images/v20260208/xl/IMG_2341.webp"
       },
       "originalFilename": "IMG_2341.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -53140,8 +53122,8 @@
         "xl": "/images/v20260208/xl/IMG_2343.webp"
       },
       "originalFilename": "IMG_2343.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -53249,8 +53231,8 @@
         "xl": "/images/v20260208/xl/IMG_2344.webp"
       },
       "originalFilename": "IMG_2344.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -53467,8 +53449,8 @@
         "xl": "/images/v20260208/xl/IMG_2346.webp"
       },
       "originalFilename": "IMG_2346.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -53576,8 +53558,8 @@
         "xl": "/images/v20260208/xl/IMG_2347.webp"
       },
       "originalFilename": "IMG_2347.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -53685,8 +53667,8 @@
         "xl": "/images/v20260208/xl/IMG_2348.webp"
       },
       "originalFilename": "IMG_2348.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -53794,8 +53776,8 @@
         "xl": "/images/v20260208/xl/IMG_2355.webp"
       },
       "originalFilename": "IMG_2355.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -53903,8 +53885,8 @@
         "xl": "/images/v20260208/xl/IMG_2357.webp"
       },
       "originalFilename": "IMG_2357.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -54012,8 +53994,8 @@
         "xl": "/images/v20260208/xl/IMG_2358.webp"
       },
       "originalFilename": "IMG_2358.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -54121,8 +54103,8 @@
         "xl": "/images/v20260208/xl/IMG_2359.webp"
       },
       "originalFilename": "IMG_2359.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -54230,8 +54212,8 @@
         "xl": "/images/v20260208/xl/IMG_2362.webp"
       },
       "originalFilename": "IMG_2362.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -54339,8 +54321,8 @@
         "xl": "/images/v20260208/xl/IMG_2363.webp"
       },
       "originalFilename": "IMG_2363.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -54448,8 +54430,8 @@
         "xl": "/images/v20260208/xl/IMG_2364.webp"
       },
       "originalFilename": "IMG_2364.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -54557,8 +54539,8 @@
         "xl": "/images/v20260208/xl/IMG_2365.webp"
       },
       "originalFilename": "IMG_2365.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -54666,8 +54648,8 @@
         "xl": "/images/v20260208/xl/IMG_2366.webp"
       },
       "originalFilename": "IMG_2366.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -55203,8 +55185,8 @@
         "xl": "/images/v20260208/xl/IMG_2414.webp"
       },
       "originalFilename": "IMG_2414.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -56358,8 +56340,8 @@
         "xl": "/images/v20260208/xl/IMG_2425.webp"
       },
       "originalFilename": "IMG_2425.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -56463,8 +56445,8 @@
         "xl": "/images/v20260208/xl/IMG_2426.webp"
       },
       "originalFilename": "IMG_2426.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -56568,8 +56550,8 @@
         "xl": "/images/v20260208/xl/IMG_2427.webp"
       },
       "originalFilename": "IMG_2427.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -56673,8 +56655,8 @@
         "xl": "/images/v20260208/xl/IMG_2428.webp"
       },
       "originalFilename": "IMG_2428.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -57421,8 +57403,8 @@
         "xl": "/images/v20260208/xl/IMG_2456.webp"
       },
       "originalFilename": "IMG_2456.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -58160,8 +58142,8 @@
         "xl": "/images/v20260208/xl/IMG_2522.webp"
       },
       "originalFilename": "IMG_2522.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -58379,8 +58361,8 @@
         "xl": "/images/v20260208/xl/IMG_2525.webp"
       },
       "originalFilename": "IMG_2525.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -59686,8 +59668,8 @@
         "xl": "/images/v20260208/xl/IMG_2604.webp"
       },
       "originalFilename": "IMG_2604.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -59871,7 +59853,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_2606",
@@ -60235,8 +60217,8 @@
         "xl": "/images/v20260208/xl/IMG_2609.webp"
       },
       "originalFilename": "IMG_2609.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -60454,8 +60436,8 @@
         "xl": "/images/v20260208/xl/IMG_2611.webp"
       },
       "originalFilename": "IMG_2611.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -61329,8 +61311,8 @@
         "xl": "/images/v20260208/xl/IMG_2619.webp"
       },
       "originalFilename": "IMG_2619.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -61548,8 +61530,8 @@
         "xl": "/images/v20260208/xl/IMG_2621.webp"
       },
       "originalFilename": "IMG_2621.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -61658,8 +61640,8 @@
         "xl": "/images/v20260208/xl/IMG_2622.webp"
       },
       "originalFilename": "IMG_2622.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -63400,8 +63382,8 @@
         "xl": "/images/v20260208/xl/IMG_2676.webp"
       },
       "originalFilename": "IMG_2676.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -64490,8 +64472,8 @@
         "xl": "/images/v20260208/xl/IMG_2748.webp"
       },
       "originalFilename": "IMG_2748.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -64675,8 +64657,7 @@
             "population": 312
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2750",
@@ -64895,8 +64876,7 @@
             "population": 0
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2752",
@@ -65040,8 +65020,8 @@
         "xl": "/images/v20260208/xl/IMG_2754.webp"
       },
       "originalFilename": "IMG_2754.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -65149,8 +65129,8 @@
         "xl": "/images/v20260208/xl/IMG_2755.webp"
       },
       "originalFilename": "IMG_2755.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -65258,8 +65238,8 @@
         "xl": "/images/v20260208/xl/IMG_2756.webp"
       },
       "originalFilename": "IMG_2756.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -65333,8 +65313,7 @@
             "population": 64
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2757",
@@ -65368,8 +65347,8 @@
         "xl": "/images/v20260208/xl/IMG_2757.webp"
       },
       "originalFilename": "IMG_2757.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -65662,8 +65641,7 @@
             "population": 48
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2760",
@@ -65772,8 +65750,7 @@
             "population": 470
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2761",
@@ -65992,8 +65969,7 @@
             "population": 1
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2763",
@@ -66027,8 +66003,8 @@
         "xl": "/images/v20260208/xl/IMG_2763.webp"
       },
       "originalFilename": "IMG_2763.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -66136,8 +66112,8 @@
         "xl": "/images/v20260208/xl/IMG_2764.webp"
       },
       "originalFilename": "IMG_2764.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -66245,8 +66221,8 @@
         "xl": "/images/v20260208/xl/IMG_2765.webp"
       },
       "originalFilename": "IMG_2765.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -66354,8 +66330,8 @@
         "xl": "/images/v20260208/xl/IMG_2766.webp"
       },
       "originalFilename": "IMG_2766.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -66464,8 +66440,8 @@
         "xl": "/images/v20260208/xl/IMG_2767.webp"
       },
       "originalFilename": "IMG_2767.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -66757,8 +66733,7 @@
             "population": 243
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2771",
@@ -66977,8 +66952,7 @@
             "population": 1
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2773",
@@ -67087,8 +67061,7 @@
             "population": 69
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2774",
@@ -67197,8 +67170,7 @@
             "population": 0
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2775",
@@ -67307,8 +67279,7 @@
             "population": 85
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2777",
@@ -67417,8 +67388,7 @@
             "population": 0
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2778",
@@ -67527,8 +67497,7 @@
             "population": 119
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2779",
@@ -67637,8 +67606,7 @@
             "population": 0
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2780",
@@ -67782,8 +67750,8 @@
         "xl": "/images/v20260208/xl/IMG_2781.webp"
       },
       "originalFilename": "IMG_2781.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -67967,8 +67935,7 @@
             "population": 41
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2783",
@@ -68330,8 +68297,8 @@
         "xl": "/images/v20260208/xl/IMG_2786.webp"
       },
       "originalFilename": "IMG_2786.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -68768,8 +68735,8 @@
         "xl": "/images/v20260208/xl/IMG_2791.webp"
       },
       "originalFilename": "IMG_2791.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -69062,8 +69029,7 @@
             "population": 31
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_2804",
@@ -69097,8 +69063,8 @@
         "xl": "/images/v20260208/xl/IMG_2804.webp"
       },
       "originalFilename": "IMG_2804.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -69206,8 +69172,8 @@
         "xl": "/images/v20260208/xl/IMG_2805.webp"
       },
       "originalFilename": "IMG_2805.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -69315,8 +69281,8 @@
         "xl": "/images/v20260208/xl/IMG_2806.webp"
       },
       "originalFilename": "IMG_2806.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -69424,8 +69390,8 @@
         "xl": "/images/v20260208/xl/IMG_2807.webp"
       },
       "originalFilename": "IMG_2807.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -69533,8 +69499,8 @@
         "xl": "/images/v20260208/xl/IMG_2808.webp"
       },
       "originalFilename": "IMG_2808.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -69642,8 +69608,8 @@
         "xl": "/images/v20260208/xl/IMG_2809.webp"
       },
       "originalFilename": "IMG_2809.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -69717,7 +69683,8 @@
             "population": 23
           }
         }
-      }
+      },
+      "rating": 5
     },
     {
       "id": "img_2810",
@@ -69751,8 +69718,8 @@
         "xl": "/images/v20260208/xl/IMG_2810.webp"
       },
       "originalFilename": "IMG_2810.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -69861,8 +69828,8 @@
         "xl": "/images/v20260208/xl/IMG_2811.webp"
       },
       "originalFilename": "IMG_2811.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -70601,8 +70568,8 @@
         "xl": "/images/v20260208/xl/IMG_3021.webp"
       },
       "originalFilename": "IMG_3021.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -70706,8 +70673,8 @@
         "xl": "/images/v20260208/xl/IMG_3022.webp"
       },
       "originalFilename": "IMG_3022.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -70811,8 +70778,8 @@
         "xl": "/images/v20260208/xl/IMG_3023.webp"
       },
       "originalFilename": "IMG_3023.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -70916,8 +70883,8 @@
         "xl": "/images/v20260208/xl/IMG_3024.webp"
       },
       "originalFilename": "IMG_3024.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -70991,7 +70958,8 @@
             "population": 134
           }
         }
-      }
+      },
+      "rating": 5
     },
     {
       "id": "img_3025",
@@ -71232,8 +71200,8 @@
         "xl": "/images/v20260208/xl/IMG_3050.webp"
       },
       "originalFilename": "IMG_3050.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -71972,8 +71940,8 @@
         "xl": "/images/v20260208/xl/IMG_3175.webp"
       },
       "originalFilename": "IMG_3175.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -72077,8 +72045,8 @@
         "xl": "/images/v20260208/xl/IMG_3178.webp"
       },
       "originalFilename": "IMG_3178.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -72392,8 +72360,8 @@
         "xl": "/images/v20260208/xl/IMG_3205.webp"
       },
       "originalFilename": "IMG_3205.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -72497,8 +72465,8 @@
         "xl": "/images/v20260208/xl/IMG_3206.webp"
       },
       "originalFilename": "IMG_3206.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -72602,8 +72570,8 @@
         "xl": "/images/v20260208/xl/IMG_3207.webp"
       },
       "originalFilename": "IMG_3207.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -72708,8 +72676,8 @@
         "xl": "/images/v20260208/xl/IMG_3208.webp"
       },
       "originalFilename": "IMG_3208.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -72922,8 +72890,8 @@
         "xl": "/images/v20260208/xl/IMG_3210.webp"
       },
       "originalFilename": "IMG_3210.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -73141,8 +73109,8 @@
         "xl": "/images/v20260208/xl/IMG_3212.webp"
       },
       "originalFilename": "IMG_3212.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -73469,8 +73437,8 @@
         "xl": "/images/v20260208/xl/IMG_3215.webp"
       },
       "originalFilename": "IMG_3215.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -73688,8 +73656,8 @@
         "xl": "/images/v20260208/xl/IMG_3217.webp"
       },
       "originalFilename": "IMG_3217.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -74016,8 +73984,8 @@
         "xl": "/images/v20260208/xl/IMG_3220.webp"
       },
       "originalFilename": "IMG_3220.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -74235,8 +74203,8 @@
         "xl": "/images/v20260208/xl/IMG_3222.webp"
       },
       "originalFilename": "IMG_3222.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -74453,8 +74421,8 @@
         "xl": "/images/v20260208/xl/IMG_3224.webp"
       },
       "originalFilename": "IMG_3224.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -74780,8 +74748,8 @@
         "xl": "/images/v20260208/xl/IMG_3227.webp"
       },
       "originalFilename": "IMG_3227.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -74998,8 +74966,8 @@
         "xl": "/images/v20260208/xl/IMG_3229.webp"
       },
       "originalFilename": "IMG_3229.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -75431,8 +75399,8 @@
         "xl": "/images/v20260208/xl/IMG_3233.webp"
       },
       "originalFilename": "IMG_3233.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -75537,8 +75505,8 @@
         "xl": "/images/v20260208/xl/IMG_3234.webp"
       },
       "originalFilename": "IMG_3234.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -75642,8 +75610,8 @@
         "xl": "/images/v20260208/xl/IMG_3235.webp"
       },
       "originalFilename": "IMG_3235.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -75748,8 +75716,8 @@
         "xl": "/images/v20260208/xl/IMG_3236.webp"
       },
       "originalFilename": "IMG_3236.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -76063,8 +76031,8 @@
         "xl": "/images/v20260208/xl/IMG_3240.webp"
       },
       "originalFilename": "IMG_3240.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -76168,8 +76136,8 @@
         "xl": "/images/v20260208/xl/IMG_3241.webp"
       },
       "originalFilename": "IMG_3241.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -76273,8 +76241,8 @@
         "xl": "/images/v20260208/xl/IMG_3242.webp"
       },
       "originalFilename": "IMG_3242.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -76588,8 +76556,8 @@
         "xl": "/images/v20260208/xl/IMG_3245.webp"
       },
       "originalFilename": "IMG_3245.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -76798,8 +76766,8 @@
         "xl": "/images/v20260208/xl/IMG_3247.webp"
       },
       "originalFilename": "IMG_3247.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -77008,8 +76976,8 @@
         "xl": "/images/v20260208/xl/IMG_3254.webp"
       },
       "originalFilename": "IMG_3254.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -77113,8 +77081,8 @@
         "xl": "/images/v20260208/xl/IMG_3255.webp"
       },
       "originalFilename": "IMG_3255.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -77218,8 +77186,8 @@
         "xl": "/images/v20260208/xl/IMG_3256.webp"
       },
       "originalFilename": "IMG_3256.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -77323,8 +77291,8 @@
         "xl": "/images/v20260208/xl/IMG_3257.webp"
       },
       "originalFilename": "IMG_3257.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -77428,8 +77396,8 @@
         "xl": "/images/v20260208/xl/IMG_3258.webp"
       },
       "originalFilename": "IMG_3258.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -77533,8 +77501,8 @@
         "xl": "/images/v20260208/xl/IMG_3259.webp"
       },
       "originalFilename": "IMG_3259.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -77638,8 +77606,8 @@
         "xl": "/images/v20260208/xl/IMG_3260.webp"
       },
       "originalFilename": "IMG_3260.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -77743,8 +77711,8 @@
         "xl": "/images/v20260208/xl/IMG_3373.webp"
       },
       "originalFilename": "IMG_3373.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -77954,8 +77922,8 @@
         "xl": "/images/v20260208/xl/IMG_3375.webp"
       },
       "originalFilename": "IMG_3375.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -78060,8 +78028,8 @@
         "xl": "/images/v20260208/xl/IMG_3376.webp"
       },
       "originalFilename": "IMG_3376.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -78165,8 +78133,8 @@
         "xl": "/images/v20260208/xl/IMG_3377.webp"
       },
       "originalFilename": "IMG_3377.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -78270,8 +78238,8 @@
         "xl": "/images/v20260208/xl/IMG_3378.webp"
       },
       "originalFilename": "IMG_3378.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -78375,8 +78343,8 @@
         "xl": "/images/v20260208/xl/IMG_3379.webp"
       },
       "originalFilename": "IMG_3379.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -78480,8 +78448,8 @@
         "xl": "/images/v20260208/xl/IMG_3380.webp"
       },
       "originalFilename": "IMG_3380.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -78585,8 +78553,8 @@
         "xl": "/images/v20260208/xl/IMG_3381.webp"
       },
       "originalFilename": "IMG_3381.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -78690,8 +78658,8 @@
         "xl": "/images/v20260208/xl/IMG_3382.webp"
       },
       "originalFilename": "IMG_3382.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -78795,8 +78763,8 @@
         "xl": "/images/v20260208/xl/IMG_3383.webp"
       },
       "originalFilename": "IMG_3383.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -79936,7 +79904,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_3589",
@@ -79970,8 +79938,8 @@
         "xl": "/images/v20260208/xl/IMG_3589.webp"
       },
       "originalFilename": "IMG_3589.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -80190,8 +80158,8 @@
         "xl": "/images/v20260208/xl/IMG_3591.webp"
       },
       "originalFilename": "IMG_3591.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -80595,7 +80563,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_4245",
@@ -80738,8 +80706,8 @@
         "xl": "/images/v20260208/xl/IMG_4246.webp"
       },
       "originalFilename": "IMG_4246.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -80847,8 +80815,8 @@
         "xl": "/images/v20260208/xl/IMG_4247.webp"
       },
       "originalFilename": "IMG_4247.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -80956,8 +80924,8 @@
         "xl": "/images/v20260208/xl/IMG_4248.webp"
       },
       "originalFilename": "IMG_4248.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -81065,8 +81033,8 @@
         "xl": "/images/v20260208/xl/IMG_4249.webp"
       },
       "originalFilename": "IMG_4249.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -81284,8 +81252,8 @@
         "xl": "/images/v20260208/xl/IMG_4251.webp"
       },
       "originalFilename": "IMG_4251.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -81469,7 +81437,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_4253",
@@ -81503,8 +81471,8 @@
         "xl": "/images/v20260208/xl/IMG_4253.webp"
       },
       "originalFilename": "IMG_4253.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -81612,8 +81580,8 @@
         "xl": "/images/v20260208/xl/IMG_4254.webp"
       },
       "originalFilename": "IMG_4254.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -81721,8 +81689,8 @@
         "xl": "/images/v20260208/xl/IMG_4255.webp"
       },
       "originalFilename": "IMG_4255.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -81939,8 +81907,8 @@
         "xl": "/images/v20260208/xl/IMG_4257.webp"
       },
       "originalFilename": "IMG_4257.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -82268,8 +82236,8 @@
         "xl": "/images/v20260208/xl/IMG_4261.webp"
       },
       "originalFilename": "IMG_4261.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -82486,8 +82454,8 @@
         "xl": "/images/v20260208/xl/IMG_4263.webp"
       },
       "originalFilename": "IMG_4263.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -82705,8 +82673,8 @@
         "xl": "/images/v20260208/xl/IMG_4265.webp"
       },
       "originalFilename": "IMG_4265.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -82923,8 +82891,8 @@
         "xl": "/images/v20260208/xl/IMG_4267.webp"
       },
       "originalFilename": "IMG_4267.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -83033,8 +83001,8 @@
         "xl": "/images/v20260208/xl/IMG_4268.webp"
       },
       "originalFilename": "IMG_4268.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -83251,8 +83219,8 @@
         "xl": "/images/v20260208/xl/IMG_4270.webp"
       },
       "originalFilename": "IMG_4270.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -83471,8 +83439,8 @@
         "xl": "/images/v20260208/xl/IMG_4272.webp"
       },
       "originalFilename": "IMG_4272.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -83580,8 +83548,8 @@
         "xl": "/images/v20260208/xl/IMG_4273.webp"
       },
       "originalFilename": "IMG_4273.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -83903,8 +83871,8 @@
         "xl": "/images/v20260208/xl/IMG_4276.webp"
       },
       "originalFilename": "IMG_4276.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -84122,8 +84090,8 @@
         "xl": "/images/v20260208/xl/IMG_4278.webp"
       },
       "originalFilename": "IMG_4278.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -84991,8 +84959,8 @@
         "xl": "/images/v20260208/xl/IMG_4286.webp"
       },
       "originalFilename": "IMG_4286.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -85417,8 +85385,8 @@
         "xl": "/images/v20260208/xl/IMG_4290.webp"
       },
       "originalFilename": "IMG_4290.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -85929,7 +85897,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_4295",
@@ -85963,8 +85931,8 @@
         "xl": "/images/v20260208/xl/IMG_4295.webp"
       },
       "originalFilename": "IMG_4295.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -86072,8 +86040,8 @@
         "xl": "/images/v20260208/xl/IMG_4296.webp"
       },
       "originalFilename": "IMG_4296.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -86181,8 +86149,8 @@
         "xl": "/images/v20260208/xl/IMG_4297.webp"
       },
       "originalFilename": "IMG_4297.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -86290,8 +86258,8 @@
         "xl": "/images/v20260208/xl/IMG_4298.webp"
       },
       "originalFilename": "IMG_4298.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -86500,8 +86468,8 @@
         "xl": "/images/v20260208/xl/IMG_4300.webp"
       },
       "originalFilename": "IMG_4300.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -86606,8 +86574,8 @@
         "xl": "/images/v20260208/xl/IMG_4301.webp"
       },
       "originalFilename": "IMG_4301.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -86711,8 +86679,8 @@
         "xl": "/images/v20260208/xl/IMG_4302.webp"
       },
       "originalFilename": "IMG_4302.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -86816,8 +86784,8 @@
         "xl": "/images/v20260208/xl/IMG_4303.webp"
       },
       "originalFilename": "IMG_4303.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -86921,8 +86889,8 @@
         "xl": "/images/v20260208/xl/IMG_4304.webp"
       },
       "originalFilename": "IMG_4304.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -88368,7 +88336,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_4318",
@@ -88949,8 +88917,8 @@
         "xl": "/images/v20260208/xl/IMG_4324.webp"
       },
       "originalFilename": "IMG_4324.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -89278,8 +89246,8 @@
         "xl": "/images/v20260208/xl/IMG_4327.webp"
       },
       "originalFilename": "IMG_4327.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -89605,8 +89573,8 @@
         "xl": "/images/v20260208/xl/IMG_4330.webp"
       },
       "originalFilename": "IMG_4330.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -89715,8 +89683,8 @@
         "xl": "/images/v20260208/xl/IMG_4331.webp"
       },
       "originalFilename": "IMG_4331.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -90361,8 +90329,8 @@
         "xl": "/images/v20260208/xl/IMG_4337.webp"
       },
       "originalFilename": "IMG_4337.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -90470,8 +90438,8 @@
         "xl": "/images/v20260208/xl/IMG_4338.webp"
       },
       "originalFilename": "IMG_4338.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -90579,8 +90547,8 @@
         "xl": "/images/v20260208/xl/IMG_4339.webp"
       },
       "originalFilename": "IMG_4339.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -90688,8 +90656,8 @@
         "xl": "/images/v20260208/xl/IMG_4340.webp"
       },
       "originalFilename": "IMG_4340.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -90797,8 +90765,8 @@
         "xl": "/images/v20260208/xl/IMG_4341.webp"
       },
       "originalFilename": "IMG_4341.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -90983,7 +90951,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_4343",
@@ -91017,8 +90985,8 @@
         "xl": "/images/v20260208/xl/IMG_4343.webp"
       },
       "originalFilename": "IMG_4343.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -91345,8 +91313,8 @@
         "xl": "/images/v20260208/xl/IMG_4346.webp"
       },
       "originalFilename": "IMG_4346.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -91563,8 +91531,8 @@
         "xl": "/images/v20260208/xl/IMG_4352.webp"
       },
       "originalFilename": "IMG_4352.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -91673,8 +91641,8 @@
         "xl": "/images/v20260208/xl/IMG_4353.webp"
       },
       "originalFilename": "IMG_4353.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -92000,8 +91968,8 @@
         "xl": "/images/v20260208/xl/IMG_4370.webp"
       },
       "originalFilename": "IMG_4370.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -92438,8 +92406,8 @@
         "xl": "/images/v20260208/xl/IMG_4374.webp"
       },
       "originalFilename": "IMG_4374.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -93069,8 +93037,8 @@
         "xl": "/images/v20260208/xl/IMG_4473.webp"
       },
       "originalFilename": "IMG_4473.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -93174,8 +93142,8 @@
         "xl": "/images/v20260208/xl/IMG_4506.webp"
       },
       "originalFilename": "IMG_4506.JPG",
-      "width": 1620,
-      "height": 1080,
+      "width": 1080,
+      "height": 1620,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -93279,8 +93247,8 @@
         "xl": "/images/v20260208/xl/IMG_4528.webp"
       },
       "originalFilename": "IMG_4528.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -93384,8 +93352,8 @@
         "xl": "/images/v20260208/xl/IMG_4556.webp"
       },
       "originalFilename": "IMG_4556.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -93805,8 +93773,8 @@
         "xl": "/images/v20260208/xl/IMG_4581.webp"
       },
       "originalFilename": "IMG_4581.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -93910,8 +93878,8 @@
         "xl": "/images/v20260208/xl/IMG_4627.webp"
       },
       "originalFilename": "IMG_4627.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -94239,8 +94207,8 @@
         "xl": "/images/v20260208/xl/IMG_4716.webp"
       },
       "originalFilename": "IMG_4716.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -94458,8 +94426,8 @@
         "xl": "/images/v20260208/xl/IMG_4718.webp"
       },
       "originalFilename": "IMG_4718.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -97131,8 +97099,8 @@
         "xl": "/images/v20260208/xl/IMG_5119.webp"
       },
       "originalFilename": "IMG_5119.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -97567,8 +97535,8 @@
         "xl": "/images/v20260208/xl/IMG_5123.webp"
       },
       "originalFilename": "IMG_5123.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -97785,8 +97753,8 @@
         "xl": "/images/v20260208/xl/IMG_5125.webp"
       },
       "originalFilename": "IMG_5125.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -97894,8 +97862,8 @@
         "xl": "/images/v20260208/xl/IMG_5126.webp"
       },
       "originalFilename": "IMG_5126.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -97969,8 +97937,7 @@
             "population": 1090
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_5127",
@@ -98004,8 +97971,8 @@
         "xl": "/images/v20260208/xl/IMG_5127.webp"
       },
       "originalFilename": "IMG_5127.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -98222,8 +98189,8 @@
         "xl": "/images/v20260208/xl/IMG_5129.webp"
       },
       "originalFilename": "IMG_5129.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -98515,8 +98482,7 @@
             "population": 116
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_5132",
@@ -98659,8 +98625,8 @@
         "xl": "/images/v20260208/xl/IMG_5133.webp"
       },
       "originalFilename": "IMG_5133.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -98768,8 +98734,8 @@
         "xl": "/images/v20260208/xl/IMG_5138.webp"
       },
       "originalFilename": "IMG_5138.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -98877,8 +98843,8 @@
         "xl": "/images/v20260208/xl/IMG_5139.webp"
       },
       "originalFilename": "IMG_5139.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -99204,8 +99170,8 @@
         "xl": "/images/v20260208/xl/IMG_5142.webp"
       },
       "originalFilename": "IMG_5142.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -99279,8 +99245,7 @@
             "population": 384
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_5143",
@@ -99314,8 +99279,8 @@
         "xl": "/images/v20260208/xl/IMG_5143.webp"
       },
       "originalFilename": "IMG_5143.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF-S18-55mm f/4-5.6 IS STM",
@@ -99716,8 +99681,7 @@
             "population": 987
           }
         }
-      },
-      "rating": 2
+      }
     },
     {
       "id": "img_5160",
@@ -100181,8 +100145,8 @@
         "xl": "/images/v20260208/xl/IMG_5458.webp"
       },
       "originalFilename": "IMG_5458.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -100400,8 +100364,8 @@
         "xl": "/images/v20260208/xl/IMG_6106.webp"
       },
       "originalFilename": "IMG_6106.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -103347,8 +103311,8 @@
         "xl": "/images/v20260208/xl/IMG_6146.webp"
       },
       "originalFilename": "IMG_6146.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -103675,8 +103639,8 @@
         "xl": "/images/v20260208/xl/IMG_6461.webp"
       },
       "originalFilename": "IMG_6461.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -103893,8 +103857,8 @@
         "xl": "/images/v20260208/xl/IMG_6492.webp"
       },
       "originalFilename": "IMG_6492.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -104221,8 +104185,8 @@
         "xl": "/images/v20260208/xl/IMG_6516.webp"
       },
       "originalFilename": "IMG_6516.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -104440,8 +104404,8 @@
         "xl": "/images/v20260208/xl/IMG_6530.webp"
       },
       "originalFilename": "IMG_6530.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -104549,8 +104513,8 @@
         "xl": "/images/v20260208/xl/IMG_6531.webp"
       },
       "originalFilename": "IMG_6531.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -104658,8 +104622,8 @@
         "xl": "/images/v20260208/xl/IMG_6534 (2).webp"
       },
       "originalFilename": "IMG_6534 (2).JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -106076,8 +106040,8 @@
         "xl": "/images/v20260208/xl/IMG_6554.webp"
       },
       "originalFilename": "IMG_6554.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -106185,8 +106149,8 @@
         "xl": "/images/v20260208/xl/IMG_6557.webp"
       },
       "originalFilename": "IMG_6557.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -106294,8 +106258,8 @@
         "xl": "/images/v20260208/xl/IMG_6558.webp"
       },
       "originalFilename": "IMG_6558.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Canon EOS 200D II",
         "lens": "EF50mm f/1.8 STM",
@@ -106836,8 +106800,8 @@
         "xl": "/images/v20260208/xl/IMG_6676.webp"
       },
       "originalFilename": "IMG_6676.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -107046,8 +107010,8 @@
         "xl": "/images/v20260208/xl/IMG_6678.webp"
       },
       "originalFilename": "IMG_6678.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -107151,8 +107115,8 @@
         "xl": "/images/v20260208/xl/IMG_6679.webp"
       },
       "originalFilename": "IMG_6679.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -107256,8 +107220,8 @@
         "xl": "/images/v20260208/xl/IMG_6680.webp"
       },
       "originalFilename": "IMG_6680.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -107361,8 +107325,8 @@
         "xl": "/images/v20260208/xl/IMG_6681.webp"
       },
       "originalFilename": "IMG_6681.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -107571,8 +107535,8 @@
         "xl": "/images/v20260208/xl/IMG_6691.webp"
       },
       "originalFilename": "IMG_6691.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -107781,8 +107745,8 @@
         "xl": "/images/v20260208/xl/IMG_6693.webp"
       },
       "originalFilename": "IMG_6693.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -107886,8 +107850,8 @@
         "xl": "/images/v20260208/xl/IMG_6694.webp"
       },
       "originalFilename": "IMG_6694.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -108097,8 +108061,8 @@
         "xl": "/images/v20260208/xl/IMG_6696.webp"
       },
       "originalFilename": "IMG_6696.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -108202,8 +108166,8 @@
         "xl": "/images/v20260208/xl/IMG_6697.webp"
       },
       "originalFilename": "IMG_6697.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -108517,8 +108481,8 @@
         "xl": "/images/v20260208/xl/IMG_6700.webp"
       },
       "originalFilename": "IMG_6700.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -108832,8 +108796,8 @@
         "xl": "/images/v20260208/xl/IMG_6708.webp"
       },
       "originalFilename": "IMG_6708.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -108937,8 +108901,8 @@
         "xl": "/images/v20260208/xl/IMG_6709.webp"
       },
       "originalFilename": "IMG_6709.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -109147,8 +109111,8 @@
         "xl": "/images/v20260208/xl/IMG_6711.webp"
       },
       "originalFilename": "IMG_6711.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -109252,8 +109216,8 @@
         "xl": "/images/v20260208/xl/IMG_6712.webp"
       },
       "originalFilename": "IMG_6712.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -109357,8 +109321,8 @@
         "xl": "/images/v20260208/xl/IMG_6713.webp"
       },
       "originalFilename": "IMG_6713.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -109462,8 +109426,8 @@
         "xl": "/images/v20260208/xl/IMG_6714.webp"
       },
       "originalFilename": "IMG_6714.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -109567,8 +109531,8 @@
         "xl": "/images/v20260208/xl/IMG_6715.webp"
       },
       "originalFilename": "IMG_6715.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -109672,8 +109636,8 @@
         "xl": "/images/v20260208/xl/IMG_6716.webp"
       },
       "originalFilename": "IMG_6716.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -109883,8 +109847,8 @@
         "xl": "/images/v20260208/xl/IMG_6718.webp"
       },
       "originalFilename": "IMG_6718.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -109988,8 +109952,8 @@
         "xl": "/images/v20260208/xl/IMG_6719.webp"
       },
       "originalFilename": "IMG_6719.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -110093,8 +110057,8 @@
         "xl": "/images/v20260208/xl/IMG_6720.webp"
       },
       "originalFilename": "IMG_6720.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -110303,8 +110267,8 @@
         "xl": "/images/v20260208/xl/IMG_6722.webp"
       },
       "originalFilename": "IMG_6722.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -110408,8 +110372,8 @@
         "xl": "/images/v20260208/xl/IMG_6724.webp"
       },
       "originalFilename": "IMG_6724.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -110513,8 +110477,8 @@
         "xl": "/images/v20260208/xl/IMG_6725.webp"
       },
       "originalFilename": "IMG_6725.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -110618,8 +110582,8 @@
         "xl": "/images/v20260208/xl/IMG_6727.webp"
       },
       "originalFilename": "IMG_6727.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -110933,8 +110897,8 @@
         "xl": "/images/v20260208/xl/IMG_6730.webp"
       },
       "originalFilename": "IMG_6730.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -111143,8 +111107,8 @@
         "xl": "/images/v20260208/xl/IMG_6732.webp"
       },
       "originalFilename": "IMG_6732.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -111458,8 +111422,8 @@
         "xl": "/images/v20260208/xl/IMG_6741.webp"
       },
       "originalFilename": "IMG_6741.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -111564,8 +111528,8 @@
         "xl": "/images/v20260208/xl/IMG_6742.webp"
       },
       "originalFilename": "IMG_6742.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -111669,8 +111633,8 @@
         "xl": "/images/v20260208/xl/IMG_6743.webp"
       },
       "originalFilename": "IMG_6743.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -112090,8 +112054,8 @@
         "xl": "/images/v20260208/xl/IMG_6747.webp"
       },
       "originalFilename": "IMG_6747.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -112300,8 +112264,8 @@
         "xl": "/images/v20260208/xl/IMG_6749.webp"
       },
       "originalFilename": "IMG_6749.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -112405,8 +112369,8 @@
         "xl": "/images/v20260208/xl/IMG_6750.webp"
       },
       "originalFilename": "IMG_6750.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -112615,8 +112579,8 @@
         "xl": "/images/v20260208/xl/IMG_6752.webp"
       },
       "originalFilename": "IMG_6752.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -112720,8 +112684,8 @@
         "xl": "/images/v20260208/xl/IMG_6753.webp"
       },
       "originalFilename": "IMG_6753.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -112825,8 +112789,8 @@
         "xl": "/images/v20260208/xl/IMG_6754.webp"
       },
       "originalFilename": "IMG_6754.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -114191,8 +114155,8 @@
         "xl": "/images/v20260208/xl/IMG_6766.webp"
       },
       "originalFilename": "IMG_6766.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -114297,8 +114261,8 @@
         "xl": "/images/v20260208/xl/IMG_6767.webp"
       },
       "originalFilename": "IMG_6767.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -114373,7 +114337,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_6768",
@@ -114403,8 +114367,8 @@
         "xl": "/images/v20260208/xl/IMG_6768.webp"
       },
       "originalFilename": "IMG_6768.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -114508,8 +114472,8 @@
         "xl": "/images/v20260208/xl/IMG_6769.webp"
       },
       "originalFilename": "IMG_6769.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -114613,8 +114577,8 @@
         "xl": "/images/v20260208/xl/IMG_6770.webp"
       },
       "originalFilename": "IMG_6770.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -114718,8 +114682,8 @@
         "xl": "/images/v20260208/xl/IMG_6771.webp"
       },
       "originalFilename": "IMG_6771.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -114823,8 +114787,8 @@
         "xl": "/images/v20260208/xl/IMG_6772.webp"
       },
       "originalFilename": "IMG_6772.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -114928,8 +114892,8 @@
         "xl": "/images/v20260208/xl/IMG_6773.webp"
       },
       "originalFilename": "IMG_6773.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -116643,7 +116607,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_7445",
@@ -116677,8 +116641,8 @@
         "xl": "/images/v20260208/xl/IMG_7445.webp"
       },
       "originalFilename": "IMG_7445.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -117005,8 +116969,8 @@
         "xl": "/images/v20260208/xl/IMG_7448.webp"
       },
       "originalFilename": "IMG_7448.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -118538,8 +118502,8 @@
         "xl": "/images/v20260208/xl/IMG_7464.webp"
       },
       "originalFilename": "IMG_7464.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -119194,8 +119158,8 @@
         "xl": "/images/v20260208/xl/IMG_7470.webp"
       },
       "originalFilename": "IMG_7470.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -119413,8 +119377,8 @@
         "xl": "/images/v20260208/xl/IMG_7472.webp"
       },
       "originalFilename": "IMG_7472.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -119631,8 +119595,8 @@
         "xl": "/images/v20260208/xl/IMG_7474.webp"
       },
       "originalFilename": "IMG_7474.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -119740,8 +119704,8 @@
         "xl": "/images/v20260208/xl/IMG_7475.webp"
       },
       "originalFilename": "IMG_7475.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -119849,8 +119813,8 @@
         "xl": "/images/v20260208/xl/IMG_7476.webp"
       },
       "originalFilename": "IMG_7476.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -120176,8 +120140,8 @@
         "xl": "/images/v20260208/xl/IMG_7479.webp"
       },
       "originalFilename": "IMG_7479.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -120722,8 +120686,8 @@
         "xl": "/images/v20260208/xl/IMG_7484.webp"
       },
       "originalFilename": "IMG_7484.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -120831,8 +120795,8 @@
         "xl": "/images/v20260208/xl/IMG_7485.webp"
       },
       "originalFilename": "IMG_7485.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -121158,8 +121122,8 @@
         "xl": "/images/v20260208/xl/IMG_7489.webp"
       },
       "originalFilename": "IMG_7489.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -121267,8 +121231,8 @@
         "xl": "/images/v20260208/xl/IMG_7491.webp"
       },
       "originalFilename": "IMG_7491.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -121485,8 +121449,8 @@
         "xl": "/images/v20260208/xl/IMG_7492.webp"
       },
       "originalFilename": "IMG_7492.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -121813,8 +121777,8 @@
         "xl": "/images/v20260208/xl/IMG_7494.webp"
       },
       "originalFilename": "IMG_7494.JPG",
-      "width": 3936,
-      "height": 2624,
+      "width": 2624,
+      "height": 3936,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -122576,8 +122540,8 @@
         "xl": "/images/v20260208/xl/IMG_7498(1).webp"
       },
       "originalFilename": "IMG_7498(1).JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -122685,8 +122649,8 @@
         "xl": "/images/v20260208/xl/IMG_7498.webp"
       },
       "originalFilename": "IMG_7498.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -122794,8 +122758,8 @@
         "xl": "/images/v20260208/xl/IMG_7499(1).webp"
       },
       "originalFilename": "IMG_7499(1).JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -122899,8 +122863,8 @@
         "xl": "/images/v20260208/xl/IMG_7499.webp"
       },
       "originalFilename": "IMG_7499.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -123008,8 +122972,8 @@
         "xl": "/images/v20260208/xl/IMG_7500(1).webp"
       },
       "originalFilename": "IMG_7500(1).JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -123332,8 +123296,8 @@
         "xl": "/images/v20260208/xl/IMG_7501.webp"
       },
       "originalFilename": "IMG_7501.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -123550,8 +123514,8 @@
         "xl": "/images/v20260208/xl/IMG_7502.webp"
       },
       "originalFilename": "IMG_7502.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -123768,8 +123732,8 @@
         "xl": "/images/v20260208/xl/IMG_7504(1).webp"
       },
       "originalFilename": "IMG_7504(1).JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -123877,8 +123841,8 @@
         "xl": "/images/v20260208/xl/IMG_7504.webp"
       },
       "originalFilename": "IMG_7504.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -123986,8 +123950,8 @@
         "xl": "/images/v20260208/xl/IMG_7505(1).webp"
       },
       "originalFilename": "IMG_7505(1).JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -124204,8 +124168,8 @@
         "xl": "/images/v20260208/xl/IMG_7506(1).webp"
       },
       "originalFilename": "IMG_7506(1).JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -124826,7 +124790,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_75091",
@@ -125296,8 +125260,8 @@
         "xl": "/images/v20260208/xl/IMG_7512.webp"
       },
       "originalFilename": "IMG_7512.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -125405,8 +125369,8 @@
         "xl": "/images/v20260208/xl/IMG_7513.webp"
       },
       "originalFilename": "IMG_7513.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -126277,8 +126241,8 @@
         "xl": "/images/v20260208/xl/IMG_7520.webp"
       },
       "originalFilename": "IMG_7520.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -126386,8 +126350,8 @@
         "xl": "/images/v20260208/xl/IMG_7521.webp"
       },
       "originalFilename": "IMG_7521.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -126713,8 +126677,8 @@
         "xl": "/images/v20260208/xl/IMG_7524.webp"
       },
       "originalFilename": "IMG_7524.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -127770,7 +127734,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_7545",
@@ -127804,8 +127768,8 @@
         "xl": "/images/v20260208/xl/IMG_7545.webp"
       },
       "originalFilename": "IMG_7545.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -127913,8 +127877,8 @@
         "xl": "/images/v20260208/xl/IMG_7546.webp"
       },
       "originalFilename": "IMG_7546.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -128232,8 +128196,8 @@
         "xl": "/images/v20260208/xl/IMG_7657.webp"
       },
       "originalFilename": "IMG_7657.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -128450,8 +128414,8 @@
         "xl": "/images/v20260208/xl/IMG_7660.webp"
       },
       "originalFilename": "IMG_7660.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -128669,8 +128633,8 @@
         "xl": "/images/v20260208/xl/IMG_7662.webp"
       },
       "originalFilename": "IMG_7662.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -128778,8 +128742,8 @@
         "xl": "/images/v20260208/xl/IMG_7663.webp"
       },
       "originalFilename": "IMG_7663.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -128887,8 +128851,8 @@
         "xl": "/images/v20260208/xl/IMG_7664.webp"
       },
       "originalFilename": "IMG_7664.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -128996,8 +128960,8 @@
         "xl": "/images/v20260208/xl/IMG_7665.webp"
       },
       "originalFilename": "IMG_7665.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -129105,8 +129069,8 @@
         "xl": "/images/v20260208/xl/IMG_7666.webp"
       },
       "originalFilename": "IMG_7666.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -129542,8 +129506,8 @@
         "xl": "/images/v20260208/xl/IMG_7671.webp"
       },
       "originalFilename": "IMG_7671.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -129651,8 +129615,8 @@
         "xl": "/images/v20260208/xl/IMG_7672.webp"
       },
       "originalFilename": "IMG_7672.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -129869,8 +129833,8 @@
         "xl": "/images/v20260208/xl/IMG_7675.webp"
       },
       "originalFilename": "IMG_7675.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -130087,8 +130051,8 @@
         "xl": "/images/v20260208/xl/IMG_7679.webp"
       },
       "originalFilename": "IMG_7679.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -130962,8 +130926,8 @@
         "xl": "/images/v20260208/xl/IMG_7693.webp"
       },
       "originalFilename": "IMG_7693.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -131725,8 +131689,8 @@
         "xl": "/images/v20260208/xl/IMG_7700.webp"
       },
       "originalFilename": "IMG_7700.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -131834,8 +131798,8 @@
         "xl": "/images/v20260208/xl/IMG_7702.webp"
       },
       "originalFilename": "IMG_7702.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -131944,8 +131908,8 @@
         "xl": "/images/v20260208/xl/IMG_7703.webp"
       },
       "originalFilename": "IMG_7703.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -132162,8 +132126,8 @@
         "xl": "/images/v20260208/xl/IMG_7705.webp"
       },
       "originalFilename": "IMG_7705.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -132709,8 +132673,8 @@
         "xl": "/images/v20260208/xl/IMG_7710.webp"
       },
       "originalFilename": "IMG_7710.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -132818,8 +132782,8 @@
         "xl": "/images/v20260208/xl/IMG_7711.webp"
       },
       "originalFilename": "IMG_7711.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -132927,8 +132891,8 @@
         "xl": "/images/v20260208/xl/IMG_7712.webp"
       },
       "originalFilename": "IMG_7712.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -133146,8 +133110,8 @@
         "xl": "/images/v20260208/xl/IMG_7714.webp"
       },
       "originalFilename": "IMG_7714.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -133255,8 +133219,8 @@
         "xl": "/images/v20260208/xl/IMG_7716.webp"
       },
       "originalFilename": "IMG_7716.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -133364,8 +133328,8 @@
         "xl": "/images/v20260208/xl/IMG_7717.webp"
       },
       "originalFilename": "IMG_7717.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -133473,8 +133437,8 @@
         "xl": "/images/v20260208/xl/IMG_7718.webp"
       },
       "originalFilename": "IMG_7718.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -133582,8 +133546,8 @@
         "xl": "/images/v20260208/xl/IMG_7719.webp"
       },
       "originalFilename": "IMG_7719.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -133691,8 +133655,8 @@
         "xl": "/images/v20260208/xl/IMG_7720.webp"
       },
       "originalFilename": "IMG_7720.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -133800,8 +133764,8 @@
         "xl": "/images/v20260208/xl/IMG_7721.webp"
       },
       "originalFilename": "IMG_7721.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -133986,7 +133950,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_7723",
@@ -134020,8 +133984,8 @@
         "xl": "/images/v20260208/xl/IMG_7723.webp"
       },
       "originalFilename": "IMG_7723.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -134129,8 +134093,8 @@
         "xl": "/images/v20260208/xl/IMG_7725.webp"
       },
       "originalFilename": "IMG_7725.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -134238,8 +134202,8 @@
         "xl": "/images/v20260208/xl/IMG_7726.webp"
       },
       "originalFilename": "IMG_7726.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -134675,8 +134639,8 @@
         "xl": "/images/v20260208/xl/IMG_7730.webp"
       },
       "originalFilename": "IMG_7730.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -134784,8 +134748,8 @@
         "xl": "/images/v20260208/xl/IMG_7731.webp"
       },
       "originalFilename": "IMG_7731.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -134893,8 +134857,8 @@
         "xl": "/images/v20260208/xl/IMG_7732.webp"
       },
       "originalFilename": "IMG_7732.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -135002,8 +134966,8 @@
         "xl": "/images/v20260208/xl/IMG_7733.webp"
       },
       "originalFilename": "IMG_7733.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -135111,8 +135075,8 @@
         "xl": "/images/v20260208/xl/IMG_7734.webp"
       },
       "originalFilename": "IMG_7734.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -135329,8 +135293,8 @@
         "xl": "/images/v20260208/xl/IMG_7736.webp"
       },
       "originalFilename": "IMG_7736.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -135514,7 +135478,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_7738",
@@ -135767,8 +135731,8 @@
         "xl": "/images/v20260208/xl/IMG_7740.webp"
       },
       "originalFilename": "IMG_7740.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -136205,8 +136169,8 @@
         "xl": "/images/v20260208/xl/IMG_7744.webp"
       },
       "originalFilename": "IMG_7744.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -136424,8 +136388,8 @@
         "xl": "/images/v20260208/xl/IMG_7748.webp"
       },
       "originalFilename": "IMG_7748.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -136753,8 +136717,8 @@
         "xl": "/images/v20260208/xl/IMG_7751.webp"
       },
       "originalFilename": "IMG_7751.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -138064,8 +138028,8 @@
         "xl": "/images/v20260208/xl/IMG_7786.webp"
       },
       "originalFilename": "IMG_7786.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -138283,8 +138247,8 @@
         "xl": "/images/v20260208/xl/IMG_7788.webp"
       },
       "originalFilename": "IMG_7788.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -139267,8 +139231,8 @@
         "xl": "/images/v20260208/xl/IMG_7798.webp"
       },
       "originalFilename": "IMG_7798.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -139704,8 +139668,8 @@
         "xl": "/images/v20260208/xl/IMG_7802.webp"
       },
       "originalFilename": "IMG_7802.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -139813,8 +139777,8 @@
         "xl": "/images/v20260208/xl/IMG_7803.webp"
       },
       "originalFilename": "IMG_7803.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -140141,8 +140105,8 @@
         "xl": "/images/v20260208/xl/IMG_7807.webp"
       },
       "originalFilename": "IMG_7807.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -141013,8 +140977,8 @@
         "xl": "/images/v20260208/xl/IMG_7815.webp"
       },
       "originalFilename": "IMG_7815.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -141227,8 +141191,8 @@
         "xl": "/images/v20260208/xl/IMG_7988.webp"
       },
       "originalFilename": "IMG_7988.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -141543,8 +141507,8 @@
         "xl": "/images/v20260208/xl/IMG_7991.webp"
       },
       "originalFilename": "IMG_7991.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -142279,8 +142243,8 @@
         "xl": "/images/v20260208/xl/IMG_7998.webp"
       },
       "originalFilename": "IMG_7998.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -142805,8 +142769,8 @@
         "xl": "/images/v20260208/xl/IMG_8004.webp"
       },
       "originalFilename": "IMG_8004.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -142910,8 +142874,8 @@
         "xl": "/images/v20260208/xl/IMG_8005.webp"
       },
       "originalFilename": "IMG_8005.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -143120,8 +143084,8 @@
         "xl": "/images/v20260208/xl/IMG_8007.webp"
       },
       "originalFilename": "IMG_8007.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -143436,8 +143400,8 @@
         "xl": "/images/v20260208/xl/IMG_8010.webp"
       },
       "originalFilename": "IMG_8010.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -143753,8 +143717,8 @@
         "xl": "/images/v20260208/xl/IMG_8013.webp"
       },
       "originalFilename": "IMG_8013.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -143858,8 +143822,8 @@
         "xl": "/images/v20260208/xl/IMG_8014.webp"
       },
       "originalFilename": "IMG_8014.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -144384,8 +144348,8 @@
         "xl": "/images/v20260208/xl/IMG_8019.webp"
       },
       "originalFilename": "IMG_8019.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -144805,8 +144769,8 @@
         "xl": "/images/v20260208/xl/IMG_8023.webp"
       },
       "originalFilename": "IMG_8023.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -144881,7 +144845,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_8024",
@@ -145962,8 +145926,8 @@
         "xl": "/images/v20260208/xl/IMG_8085.webp"
       },
       "originalFilename": "IMG_8085.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -146068,8 +146032,8 @@
         "xl": "/images/v20260208/xl/IMG_8086.webp"
       },
       "originalFilename": "IMG_8086.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -146279,8 +146243,8 @@
         "xl": "/images/v20260208/xl/IMG_8088.webp"
       },
       "originalFilename": "IMG_8088.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -146384,8 +146348,8 @@
         "xl": "/images/v20260208/xl/IMG_8089.webp"
       },
       "originalFilename": "IMG_8089.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -146489,8 +146453,8 @@
         "xl": "/images/v20260208/xl/IMG_8090.webp"
       },
       "originalFilename": "IMG_8090.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -147434,8 +147398,8 @@
         "xl": "/images/v20260208/xl/IMG_8099.webp"
       },
       "originalFilename": "IMG_8099.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "E 28-75mm F2.8 A063",
@@ -148825,8 +148789,8 @@
         "xl": "/images/v20260208/xl/IMG_8426.webp"
       },
       "originalFilename": "IMG_8426.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -149036,8 +149000,8 @@
         "xl": "/images/v20260208/xl/IMG_8428.webp"
       },
       "originalFilename": "IMG_8428.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -149141,8 +149105,8 @@
         "xl": "/images/v20260208/xl/IMG_8429.webp"
       },
       "originalFilename": "IMG_8429.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -149351,8 +149315,8 @@
         "xl": "/images/v20260208/xl/IMG_8431.webp"
       },
       "originalFilename": "IMG_8431.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -149456,8 +149420,8 @@
         "xl": "/images/v20260208/xl/IMG_8432.webp"
       },
       "originalFilename": "IMG_8432.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -149562,8 +149526,8 @@
         "xl": "/images/v20260208/xl/IMG_8433.webp"
       },
       "originalFilename": "IMG_8433.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -149667,8 +149631,8 @@
         "xl": "/images/v20260208/xl/IMG_8434.webp"
       },
       "originalFilename": "IMG_8434.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -149772,8 +149736,8 @@
         "xl": "/images/v20260208/xl/IMG_8435.webp"
       },
       "originalFilename": "IMG_8435.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -149877,8 +149841,8 @@
         "xl": "/images/v20260208/xl/IMG_8436.webp"
       },
       "originalFilename": "IMG_8436.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -149982,8 +149946,8 @@
         "xl": "/images/v20260208/xl/IMG_8437.webp"
       },
       "originalFilename": "IMG_8437.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -150087,8 +150051,8 @@
         "xl": "/images/v20260208/xl/IMG_8439.webp"
       },
       "originalFilename": "IMG_8439.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -150192,8 +150156,8 @@
         "xl": "/images/v20260208/xl/IMG_8440.webp"
       },
       "originalFilename": "IMG_8440.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -150297,8 +150261,8 @@
         "xl": "/images/v20260208/xl/IMG_8441.webp"
       },
       "originalFilename": "IMG_8441.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -150824,8 +150788,8 @@
         "xl": "/images/v20260208/xl/IMG_8448.webp"
       },
       "originalFilename": "IMG_8448.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -150929,8 +150893,8 @@
         "xl": "/images/v20260208/xl/IMG_8449.webp"
       },
       "originalFilename": "IMG_8449.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -151034,8 +150998,8 @@
         "xl": "/images/v20260208/xl/IMG_8450.webp"
       },
       "originalFilename": "IMG_8450.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -152192,8 +152156,8 @@
         "xl": "/images/v20260208/xl/IMG_8473.webp"
       },
       "originalFilename": "IMG_8473.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -152297,8 +152261,8 @@
         "xl": "/images/v20260208/xl/IMG_8474.webp"
       },
       "originalFilename": "IMG_8474.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -152402,8 +152366,8 @@
         "xl": "/images/v20260208/xl/IMG_8475.webp"
       },
       "originalFilename": "IMG_8475.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -152612,8 +152576,8 @@
         "xl": "/images/v20260208/xl/IMG_8526.webp"
       },
       "originalFilename": "IMG_8526.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -152717,8 +152681,8 @@
         "xl": "/images/v20260208/xl/IMG_8530.webp"
       },
       "originalFilename": "IMG_8530.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -153348,8 +153312,8 @@
         "xl": "/images/v20260208/xl/IMG_8537.webp"
       },
       "originalFilename": "IMG_8537.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -153453,8 +153417,8 @@
         "xl": "/images/v20260208/xl/IMG_8538.webp"
       },
       "originalFilename": "IMG_8538.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -153558,8 +153522,8 @@
         "xl": "/images/v20260208/xl/IMG_8539.webp"
       },
       "originalFilename": "IMG_8539.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -153663,8 +153627,8 @@
         "xl": "/images/v20260208/xl/IMG_8540.webp"
       },
       "originalFilename": "IMG_8540.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -153978,8 +153942,8 @@
         "xl": "/images/v20260208/xl/IMG_8548.webp"
       },
       "originalFilename": "IMG_8548.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -154083,8 +154047,8 @@
         "xl": "/images/v20260208/xl/IMG_8554.webp"
       },
       "originalFilename": "IMG_8554.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -154188,8 +154152,8 @@
         "xl": "/images/v20260208/xl/IMG_8561.webp"
       },
       "originalFilename": "IMG_8561.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -154293,8 +154257,8 @@
         "xl": "/images/v20260208/xl/IMG_8562.webp"
       },
       "originalFilename": "IMG_8562.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -154684,7 +154648,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_8566",
@@ -154924,8 +154888,8 @@
         "xl": "/images/v20260208/xl/IMG_8568.webp"
       },
       "originalFilename": "IMG_8568.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -155029,8 +154993,8 @@
         "xl": "/images/v20260208/xl/IMG_8569.webp"
       },
       "originalFilename": "IMG_8569.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -155134,8 +155098,8 @@
         "xl": "/images/v20260208/xl/IMG_8570.webp"
       },
       "originalFilename": "IMG_8570.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -155449,8 +155413,8 @@
         "xl": "/images/v20260208/xl/IMG_8574.webp"
       },
       "originalFilename": "IMG_8574.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -155554,8 +155518,8 @@
         "xl": "/images/v20260208/xl/IMG_8575.webp"
       },
       "originalFilename": "IMG_8575.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -155659,8 +155623,8 @@
         "xl": "/images/v20260208/xl/IMG_8576.webp"
       },
       "originalFilename": "IMG_8576.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -156641,8 +156605,8 @@
         "xl": "/images/v20260208/xl/IMG_8952.webp"
       },
       "originalFilename": "IMG_8952.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -156958,8 +156922,8 @@
         "xl": "/images/v20260208/xl/IMG_8957.webp"
       },
       "originalFilename": "IMG_8957.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -157170,8 +157134,8 @@
         "xl": "/images/v20260208/xl/IMG_8959.webp"
       },
       "originalFilename": "IMG_8959.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -157382,8 +157346,8 @@
         "xl": "/images/v20260208/xl/IMG_8966.webp"
       },
       "originalFilename": "IMG_8966.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -157488,8 +157452,8 @@
         "xl": "/images/v20260208/xl/IMG_8974.webp"
       },
       "originalFilename": "IMG_8974.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -157698,8 +157662,8 @@
         "xl": "/images/v20260208/xl/IMG_9586.webp"
       },
       "originalFilename": "IMG_9586.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -157773,7 +157737,8 @@
             "population": 20
           }
         }
-      }
+      },
+      "rating": 3
     },
     {
       "id": "img_96411",
@@ -157882,7 +157847,8 @@
             "population": 401
           }
         }
-      }
+      },
+      "rating": 5
     },
     {
       "id": "img_9641",
@@ -158135,8 +158101,8 @@
         "xl": "/images/v20260208/xl/IMG_9643.webp"
       },
       "originalFilename": "IMG_9643.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -158244,8 +158210,8 @@
         "xl": "/images/v20260208/xl/IMG_9644.webp"
       },
       "originalFilename": "IMG_9644.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -158430,7 +158396,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_9647",
@@ -158574,8 +158540,8 @@
         "xl": "/images/v20260208/xl/IMG_9648.webp"
       },
       "originalFilename": "IMG_9648.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -158902,8 +158868,8 @@
         "xl": "/images/v20260208/xl/IMG_9650.webp"
       },
       "originalFilename": "IMG_9650.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -159011,8 +158977,8 @@
         "xl": "/images/v20260208/xl/IMG_9651.webp"
       },
       "originalFilename": "IMG_9651.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -159192,7 +159158,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     },
     {
       "id": "img_9857",
@@ -160275,8 +160241,8 @@
         "xl": "/images/v20260208/xl/IMG_9868.webp"
       },
       "originalFilename": "IMG_9868.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -160380,8 +160346,8 @@
         "xl": "/images/v20260208/xl/IMG_9869.webp"
       },
       "originalFilename": "IMG_9869.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -160485,8 +160451,8 @@
         "xl": "/images/v20260208/xl/IMG_9873.webp"
       },
       "originalFilename": "IMG_9873.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -160800,8 +160766,8 @@
         "xl": "/images/v20260208/xl/IMG_9876.webp"
       },
       "originalFilename": "IMG_9876.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -161640,8 +161606,8 @@
         "xl": "/images/v20260208/xl/IMG_9887.webp"
       },
       "originalFilename": "IMG_9887.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -161745,8 +161711,8 @@
         "xl": "/images/v20260208/xl/IMG_9888.webp"
       },
       "originalFilename": "IMG_9888.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -162061,8 +162027,8 @@
         "xl": "/images/v20260208/xl/IMG_9891.webp"
       },
       "originalFilename": "IMG_9891.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -162271,8 +162237,8 @@
         "xl": "/images/v20260208/xl/IMG_9893.webp"
       },
       "originalFilename": "IMG_9893.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -162377,8 +162343,8 @@
         "xl": "/images/v20260208/xl/IMG_9894.webp"
       },
       "originalFilename": "IMG_9894.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -162588,8 +162554,8 @@
         "xl": "/images/v20260208/xl/IMG_9897.webp"
       },
       "originalFilename": "IMG_9897.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -162798,8 +162764,8 @@
         "xl": "/images/v20260208/xl/IMG_9901.webp"
       },
       "originalFilename": "IMG_9901.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -162903,8 +162869,8 @@
         "xl": "/images/v20260208/xl/IMG_9902.webp"
       },
       "originalFilename": "IMG_9902.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -163009,8 +162975,8 @@
         "xl": "/images/v20260208/xl/IMG_9903.webp"
       },
       "originalFilename": "IMG_9903.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -163114,8 +163080,8 @@
         "xl": "/images/v20260208/xl/IMG_9904.webp"
       },
       "originalFilename": "IMG_9904.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -163219,8 +163185,8 @@
         "xl": "/images/v20260208/xl/IMG_9976.webp"
       },
       "originalFilename": "IMG_9976.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -163429,8 +163395,8 @@
         "xl": "/images/v20260208/xl/IMG_9978.webp"
       },
       "originalFilename": "IMG_9978.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -163534,8 +163500,8 @@
         "xl": "/images/v20260208/xl/IMG_9979.webp"
       },
       "originalFilename": "IMG_9979.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -163955,8 +163921,8 @@
         "xl": "/images/v20260208/xl/IMG_9988.webp"
       },
       "originalFilename": "IMG_9988.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -164060,8 +164026,8 @@
         "xl": "/images/v20260208/xl/IMG_9989.webp"
       },
       "originalFilename": "IMG_9989.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -164165,8 +164131,8 @@
         "xl": "/images/v20260208/xl/IMG_9990.webp"
       },
       "originalFilename": "IMG_9990.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -164240,8 +164206,7 @@
             "population": 0
           }
         }
-      },
-      "rating": 3
+      }
     },
     {
       "id": "img_9991",
@@ -164346,7 +164311,8 @@
             "population": 0
           }
         }
-      }
+      },
+      "rating": 5
     },
     {
       "id": "img_9996",
@@ -164376,8 +164342,8 @@
         "xl": "/images/v20260208/xl/IMG_9996.webp"
       },
       "originalFilename": "IMG_9996.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -164481,8 +164447,8 @@
         "xl": "/images/v20260208/xl/IMG_9997.webp"
       },
       "originalFilename": "IMG_9997.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -164586,8 +164552,8 @@
         "xl": "/images/v20260208/xl/IMG_9998.webp"
       },
       "originalFilename": "IMG_9998.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -164691,8 +164657,8 @@
         "xl": "/images/v20260208/xl/IMG_9999.webp"
       },
       "originalFilename": "IMG_9999.JPG",
-      "width": 6000,
-      "height": 4000,
+      "width": 4000,
+      "height": 6000,
       "exif": {
         "camera": "Sony A7C",
         "lens": "FE 28-60mm F4-5.6",
@@ -165204,7 +165170,7 @@
           }
         }
       },
-      "rating": 3
+      "rating": 5
     }
   ]
 }

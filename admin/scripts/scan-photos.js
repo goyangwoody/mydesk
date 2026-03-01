@@ -383,13 +383,17 @@ async function createPhotoEntry(imageFile, webPath) {
   // 촬영일: EXIF 우선, 없으면 파일 날짜
   const captureDate = exifDate || await getFileDate(imageFile.fullPath);
 
-  // 이미지 크기 추출
+  // 이미지 크기 추출 (EXIF orientation 반영)
   let width = null;
   let height = null;
   try {
     const metadata = await sharp(imageFile.fullPath).metadata();
     width = metadata.width;
     height = metadata.height;
+    // EXIF orientation 5-8은 90° 회전이므로 가로세로 교체
+    if (metadata.orientation && metadata.orientation >= 5 && metadata.orientation <= 8) {
+      [width, height] = [height, width];
+    }
   } catch (err) {
     console.log(`  ⚠️ 이미지 크기 읽기 실패: ${imageFile.filename}`);
   }
