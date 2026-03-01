@@ -32,19 +32,6 @@ const useMeasure = <T extends HTMLElement>() => {
     return [ref, size] as const;
 };
 
-const preloadImages = async (urls: string[]): Promise<void> => {
-    await Promise.all(
-        urls.map(
-            src =>
-                new Promise<void>(resolve => {
-                    const img = new Image();
-                    img.src = src;
-                    img.onload = img.onerror = () => resolve();
-                })
-        )
-    );
-};
-
 export interface MasonryItem {
     id: string;
     img: string;
@@ -60,11 +47,62 @@ interface GridItem extends MasonryItem {
     h: number;
 }
 
+/**
+ * Individual masonry image with lazy loading + fade-in.
+ * Uses IntersectionObserver to defer loading off-screen images,
+ * and fades in smoothly once loaded.
+ */
+const MasonryImage = React.memo(({ src }: { src: string }) => {
+    const [loaded, setLoaded] = useState(false);
+    const [shouldLoad, setShouldLoad] = useState(false);
+    const containerRef = useRef<HTMLDivElement>(null);
+
+    // Lazy: only start loading when close to viewport
+    useEffect(() => {
+        const el = containerRef.current;
+        if (!el) return;
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setShouldLoad(true);
+                    observer.disconnect();
+                }
+            },
+            { rootMargin: '600px' } // start loading 600px before visible
+        );
+        observer.observe(el);
+        return () => observer.disconnect();
+    }, []);
+
+    return (
+        <div ref={containerRef} className="relative w-full h-full rounded-[10px] overflow-hidden">
+            {/* Placeholder background */}
+            <div className="absolute inset-0 bg-gray-200 rounded-[10px]" />
+            {shouldLoad && (
+                <img
+                    src={src}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    onLoad={() => setLoaded(true)}
+                    className="absolute inset-0 w-full h-full object-cover rounded-[10px]"
+                    style={{
+                        opacity: loaded ? 1 : 0,
+                        transition: 'opacity 0.35s ease',
+                    }}
+                />
+            )}
+        </div>
+    );
+});
+
 interface MasonryProps {
     items: MasonryItem[];
     ease?: string;
     duration?: number;
     stagger?: number;
+    gap?: number;
+    columnOverride?: number;
     animateFrom?: 'bottom' | 'top' | 'left' | 'right' | 'center' | 'random';
     scaleOnHover?: boolean;
     hoverScale?: number;
@@ -78,6 +116,8 @@ const Masonry: React.FC<MasonryProps> = ({
     ease = 'power3.out',
     duration = 0.6,
     stagger = 0.05,
+    gap: gapProp,
+    columnOverride,
     animateFrom = 'bottom',
     scaleOnHover = true,
     hoverScale = 0.95,
@@ -85,14 +125,14 @@ const Masonry: React.FC<MasonryProps> = ({
     colorShiftOnHover = false,
     onItemClick
 }) => {
-    const columns = useMedia(
-        ['(min-width:1500px)', '(min-width:1000px)', '(min-width:600px)', '(min-width:400px)'],
-        [5, 4, 3, 2],
-        1
+    const mediaColumns = useMedia(
+        ['(min-width:2000px)', '(min-width:1500px)', '(min-width:1200px)', '(min-width:900px)', '(min-width:600px)', '(min-width:380px)'],
+        [8, 7, 6, 5, 3, 3],
+        2
     );
+    const columns = columnOverride ?? mediaColumns;
 
     const [containerRef, { width }] = useMeasure<HTMLDivElement>();
-    const [imagesReady, setImagesReady] = useState(false);
 
     const getInitialPosition = (item: GridItem) => {
         const containerRect = containerRef.current?.getBoundingClientRect();
@@ -123,14 +163,10 @@ const Masonry: React.FC<MasonryProps> = ({
         }
     };
 
-    useEffect(() => {
-        preloadImages(items.map(i => i.img)).then(() => setImagesReady(true));
-    }, [items]);
-
     const grid = useMemo<GridItem[]>(() => {
         if (!width) return [];
         const colHeights = new Array(columns).fill(0);
-        const gap = 16;
+        const gap = gapProp ?? 16;
         const totalGaps = (columns - 1) * gap;
         const columnWidth = (width - totalGaps) / columns;
 
@@ -143,14 +179,31 @@ const Masonry: React.FC<MasonryProps> = ({
             colHeights[col] += height + gap;
             return { ...child, x, y, w: columnWidth, h: height };
         });
-    }, [columns, items, width]);
+    }, [columns, items, width, gapProp]);
 
     const animatedIds = useRef(new Set<string>());
+    const prevItemIdsRef = useRef<string>('');
+
+    // Clear animatedIds when items change (sort, filter, etc.)
+    // so re-appearing items get proper entrance animations
+    const currentItemIds = items.map(i => i.id).join(',');
+    if (currentItemIds !== prevItemIdsRef.current) {
+        // Keep only IDs that are in the current items
+        const currentIdSet = new Set(items.map(i => i.id));
+        for (const id of animatedIds.current) {
+            if (!currentIdSet.has(id)) {
+                animatedIds.current.delete(id);
+            }
+        }
+        prevItemIdsRef.current = currentItemIds;
+    }
 
     useLayoutEffect(() => {
-        if (!imagesReady) return;
+        // Animate items immediately — no preload gate.
+        // New items get staggered relative to each other (not total index).
+        let newCount = 0;
 
-        grid.forEach((item, index) => {
+        grid.forEach((item) => {
             const selector = `[data-key="${item.id}"]`;
             const animProps = { x: item.x, y: item.y, width: item.w, height: item.h };
 
@@ -172,12 +225,14 @@ const Masonry: React.FC<MasonryProps> = ({
                         ...(blurToFocus && { filter: 'blur(0px)' }),
                         duration: 0.8,
                         ease: 'power3.out',
-                        delay: index * stagger
+                        delay: newCount * stagger
                     }
                 );
                 animatedIds.current.add(item.id);
+                newCount++;
             } else {
                 gsap.to(selector, {
+                    opacity: 1,
                     ...animProps,
                     duration,
                     ease,
@@ -185,7 +240,7 @@ const Masonry: React.FC<MasonryProps> = ({
                 });
             }
         });
-    }, [grid, imagesReady, stagger, animateFrom, blurToFocus, duration, ease]);
+    }, [grid, stagger, animateFrom, blurToFocus, duration, ease]);
 
     const handleMouseEnter = (id: string, element: HTMLElement) => {
         if (scaleOnHover) {
@@ -217,8 +272,10 @@ const Masonry: React.FC<MasonryProps> = ({
 
     const containerHeight = useMemo(() => {
         if (grid.length === 0) return 0;
-        return Math.max(...grid.map(item => item.y + item.h));
-    }, [grid]);
+        // Max column bottom minus trailing gap
+        const gap = gapProp ?? 16;
+        return Math.max(...grid.map(item => item.y + item.h)) + gap;
+    }, [grid, gapProp]);
 
     return (
         <div ref={containerRef} className="relative w-full" style={{ height: containerHeight > 0 ? containerHeight : '100vh' }}>
@@ -239,9 +296,9 @@ const Masonry: React.FC<MasonryProps> = ({
                     onMouseLeave={e => handleMouseLeave(item.id, e.currentTarget)}
                 >
                     <div
-                        className="relative w-full h-full bg-cover bg-center rounded-[10px] shadow-[0px_10px_50px_-10px_rgba(0,0,0,0.2)] uppercase text-[10px] leading-[10px]"
-                        style={{ backgroundImage: `url(${item.img})` }}
+                        className="relative w-full h-full shadow-[0px_10px_50px_-10px_rgba(0,0,0,0.2)]"
                     >
+                        <MasonryImage src={item.img} />
                         {colorShiftOnHover && (
                             <div className="color-overlay absolute inset-0 rounded-[10px] bg-gradient-to-tr from-pink-500/50 to-sky-500/50 opacity-0 pointer-events-none" />
                         )}

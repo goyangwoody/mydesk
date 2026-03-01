@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
+import { useState, useEffect, useMemo, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { usePhotosStore } from '../store';
 import { ColorFilterBar } from './ColorFilterBar';
@@ -29,7 +29,7 @@ const LazyImage = ({
                     observer.disconnect(); // Only need to load once
                 }
             },
-            { rootMargin: '200px' } // Pre-load slightly before it enters screen
+            { rootMargin: '600px' } // Pre-load well before it enters screen
         );
 
         if (imgRef.current) {
@@ -40,14 +40,10 @@ const LazyImage = ({
     }, []);
 
     // Accurately calculate aspect ratio to prevent cropping and layout shifts
-    let aspectRatio = 4 / 3; // Fallback
+    // photo.width and photo.height are populated from database backend
+    let aspectRatio = 1; // Default 1:1 fallback
     if (photo.width && photo.height) {
         aspectRatio = photo.width / photo.height;
-    } else {
-        const arStr = photo.assets.small?.match(/_(\d+)x(\d+)\./) || [];
-        if (arStr.length === 3) {
-            aspectRatio = parseInt(arStr[1]) / parseInt(arStr[2]);
-        }
     }
 
     const src = import.meta.env.DEV ? `http://localhost:3001${photo.assets.small}` : photo.assets.small;
@@ -92,7 +88,7 @@ const ExpandedPhoto = ({
     const largeSrc = import.meta.env.DEV ? `http://localhost:3001${photo.assets.large}` : photo.assets.large;
 
     // Pull-to-close gesture logic
-    const handleDragEnd = (event: any, info: any) => {
+    const handleDragEnd = (_event: any, info: any) => {
         if (info.offset.y > 100 || info.velocity.y > 500) {
             onClose();
         }
@@ -170,24 +166,40 @@ const ExpandedPhoto = ({
 // ==========================================
 // 3. Main SmartGridView Component
 // ==========================================
+const SMART_GRID_PAGE_SIZE = 40;
+
 export function SmartGridView() {
     const { getFilteredPhotos, isLoading } = usePhotosStore();
-    const photos = getFilteredPhotos();
+    const allPhotos = getFilteredPhotos();
 
     // Selected photo state for the Hero Expansion
     const [selectedId, setSelectedId] = useState<string | null>(null);
+    const [displayCount, setDisplayCount] = useState(SMART_GRID_PAGE_SIZE);
 
-    // CSS Multi-column Masonry (Fastest & Lightest approach for React)
-    // We split the 1D array into 2 columns
-    const columns = useMemo(() => {
-        const col1: Photo[] = [];
-        const col2: Photo[] = [];
-        photos.forEach((photo, i) => {
-            if (i % 2 === 0) col1.push(photo);
-            else col2.push(photo);
-        });
-        return [col1, col2];
-    }, [photos]);
+    // Reset display count when photos change (e.g. filter)
+    useEffect(() => {
+        setDisplayCount(SMART_GRID_PAGE_SIZE);
+    }, [allPhotos.length]);
+
+    const photos = useMemo(() => allPhotos.slice(0, displayCount), [allPhotos, displayCount]);
+    const hasMore = displayCount < allPhotos.length;
+
+    // Infinite scroll trigger
+    const loadMoreRef = useRef<HTMLDivElement>(null);
+    useEffect(() => {
+        const target = loadMoreRef.current;
+        if (!target) return;
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting && hasMore) {
+                    setDisplayCount(prev => prev + SMART_GRID_PAGE_SIZE);
+                }
+            },
+            { threshold: 0.1, rootMargin: '1200px' }
+        );
+        observer.observe(target);
+        return () => observer.disconnect();
+    }, [hasMore]);
 
     // Prevent body scroll when modal is open
     useEffect(() => {
@@ -205,7 +217,7 @@ export function SmartGridView() {
         </div>;
     }
 
-    const selectedPhoto = photos.find(p => p.id === selectedId);
+    const selectedPhoto = allPhotos.find(p => p.id === selectedId);
 
     return (
         <div className="min-h-[100dvh] bg-white pt-[5rem] px-4 font-pretendard">
@@ -267,6 +279,13 @@ export function SmartGridView() {
                     </div>
                 ))}
             </div>
+
+            {/* Infinite scroll trigger */}
+            {hasMore && (
+                <div ref={loadMoreRef} className="flex justify-center py-8">
+                    <div className="w-6 h-6 border-2 border-gray-200 border-t-gray-800 rounded-full animate-spin" />
+                </div>
+            )}
 
             {/* SHARED LAYOUT MODAL */}
             <AnimatePresence>

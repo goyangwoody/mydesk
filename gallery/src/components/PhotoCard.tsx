@@ -33,7 +33,7 @@ export function PhotoCard({ photo, onClick }: PhotoCardProps) {
     setIsLoaded(true);
   }, []);
 
-  const thumbUrl = getImageUrl(photo.assets.thumb);
+  const thumbUrl = getImageUrl(photo.assets.thumb || photo.assets.small);
 
   return (
     <div

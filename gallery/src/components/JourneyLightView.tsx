@@ -1,23 +1,21 @@
-import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { motion, AnimatePresence, useMotionValue, useTransform } from 'framer-motion';
+import { useState, useEffect, useRef } from 'react';
+import { motion, AnimatePresence, useMotionValue } from 'framer-motion';
 // @ts-ignore
 import Globe from 'react-globe.gl';
 import { usePhotosStore } from '../store';
 import type { Photo } from '../types';
 
 export function JourneyLightView() {
-    const navigate = useNavigate();
     const { getFilteredPhotos, isLoading, error } = usePhotosStore();
     const [photosWithLocation, setPhotosWithLocation] = useState<Photo[]>([]);
 
     // Carousel State
     const [activeIndex, setActiveIndex] = useState(0);
     const containerRef = useRef<HTMLDivElement>(null);
-    const [containerWidth, setContainerWidth] = useState(0);
+    const [, setContainerWidth] = useState(0);
 
     // Globe State
-    const globeRef = useRef<any>();
+    const globeRef = useRef<any>(null);
 
     // Extract photos with valid coordinates and sort by date descending
     useEffect(() => {
@@ -58,7 +56,7 @@ export function JourneyLightView() {
     // Framer Motion Drag Handling
     const x = useMotionValue(0);
     // Optional: Add drag limits based on index
-    const handleDragEnd = (e: any, { offset, velocity }: any) => {
+    const handleDragEnd = (_e: any, { offset }: any) => {
         const swipeThreshold = 50;
         if (offset.x < -swipeThreshold && activeIndex < photosWithLocation.length - 1) {
             setActiveIndex(prev => prev + 1);
