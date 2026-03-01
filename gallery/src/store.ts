@@ -3,7 +3,7 @@
  */
 
 import { create } from 'zustand';
-import type { Photo, PhotosManifest, FilterState, SortOption, ViewMode } from './types';
+import type { Photo, PhotosManifest, FilterState, ViewMode } from './types';
 
 // ============================================
 // Photos Store
@@ -34,6 +34,7 @@ interface PhotosState {
   getFilteredPhotos: () => Photo[];
   getPhotoById: (id: string) => Photo | undefined;
   getAdjacentPhotoIds: (id: string) => { prev: string | null; next: string | null };
+  getCitiesWithRepresentative: () => { name: string; country: string; photoCount: number; representativePhoto: Photo }[];
 }
 
 const defaultFilters: FilterState = {
@@ -44,13 +45,7 @@ const defaultFilters: FilterState = {
   minRating: 3, // 기본적으로 3점 이상인 사진만 표시
 };
 
-// 개발 환경에서는 로컬 서버, 프로덕션에서는 정적 파일
-const getPhotosUrl = () => {
-  if (import.meta.env.DEV) {
-    return '/data/photos.json';
-  }
-  return '/photos.json';
-};
+
 
 export const usePhotosStore = create<PhotosState>((set, get) => ({
   photos: [],
@@ -196,6 +191,36 @@ export const usePhotosStore = create<PhotosState>((set, get) => ({
       prev: index > 0 ? filtered[index - 1].id : null,
       next: index < filtered.length - 1 ? filtered[index + 1].id : null,
     };
+  },
+
+  getCitiesWithRepresentative: () => {
+    const { photos } = get();
+    const cityMap = new Map<string, { city: { name: string; country: string }; photos: Photo[] }>();
+
+    for (const photo of photos) {
+      if (!photo.location?.city) continue;
+      const key = photo.location.city.name;
+      if (!cityMap.has(key)) {
+        cityMap.set(key, { city: { name: photo.location.city.name, country: photo.location.city.country }, photos: [] });
+      }
+      cityMap.get(key)!.photos.push(photo);
+    }
+
+    return Array.from(cityMap.values())
+      .map(({ city, photos: cityPhotos }) => {
+        // Find representative: rating=5, prefer landscape (width > height)
+        const rating5 = cityPhotos.filter((p) => p.rating === 5);
+        const landscapes = rating5.filter((p) => (p.width || 0) > (p.height || 0));
+        const representative = landscapes[0] || rating5[0] || cityPhotos[0];
+
+        return {
+          name: city.name,
+          country: city.country,
+          photoCount: cityPhotos.length,
+          representativePhoto: representative,
+        };
+      })
+      .sort((a, b) => b.photoCount - a.photoCount);
   },
 }));
 

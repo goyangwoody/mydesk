@@ -4,6 +4,7 @@
 
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { Layout } from './components/Layout';
+import { MobileLayout } from './components/MobileLayout';
 import { GridView } from './components/GridView';
 import { MapView } from './components/MapView';
 import { DestinationsView } from './components/DestinationsView';
@@ -13,13 +14,25 @@ import { Gallery3DClusterView } from './components/Gallery3DClusterView';
 import { PhotoDetail } from './components/PhotoDetail';
 import { JourneyLightView } from './components/JourneyLightView';
 import { SmartGridView } from './components/SmartGridView';
+import { MobileGridView } from './components/MobileGridView';
+import { MobileMainView } from './components/MobileMainView';
+import { MobileCityDetailView } from './components/MobileCityDetailView';
 
 function App() {
   return (
     <Routes>
+      {/* ── Mobile routes ── */}
+      <Route path="/m" element={<MobileLayout />}>
+        <Route index element={<MobileMainView />} />
+        <Route path="city/:cityName" element={<MobileCityDetailView />} />
+        {/* Remaining mobile routes:
+            /m/map, /m/grid, /m/photo/:photoId, /m/about */}
+      </Route>
+
+      {/* ── Desktop routes ── */}
       <Route path="/" element={<Layout />}>
-        {/* Default redirect to archive/grid */}
-        <Route index element={<Navigate to="/archive" replace />} />
+        {/* 프로덕션: 모바일로 리다이렉트 / 개발: archive */}
+        <Route index element={<Navigate to="/m" replace />} />
 
         {/* Archive views */}
         <Route path="archive" element={<GridView />} />
@@ -39,6 +52,9 @@ function App() {
 
         {/* Smart Grid View (Premium Mobile) */}
         <Route path="smart-grid" element={<SmartGridView />} />
+
+        {/* Mobile Grid View */}
+        <Route path="mobile" element={<MobileGridView />} />
 
         {/* Clustered view */}
         <Route path="clusters" element={<ClusterView />} />

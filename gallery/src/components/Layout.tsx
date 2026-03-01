@@ -24,6 +24,7 @@ export function Layout() {
   const isGalleryCluster = location.pathname === '/gallery3d-clusters';
   const isJourney = location.pathname === '/journey';
   const isSmartGrid = location.pathname === '/smart-grid';
+  const isMobile = location.pathname === '/mobile';
 
   return (
     <div className="min-h-screen bg-white">
@@ -117,6 +118,14 @@ export function Layout() {
                 Smart Grid
               </NavLink>
               <NavLink
+                to="/mobile"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isMobile ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Mobile
+              </NavLink>
+              <NavLink
                 to="/about"
                 className={({ isActive }) =>
                   `text-sm ${isActive ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
@@ -133,6 +142,11 @@ export function Layout() {
       <main style={{ paddingTop: '4rem' }}>
         <Outlet />
       </main>
+
+      {/* Footer */}
+      <footer className="py-6 text-center text-xs text-gray-400">
+        © {new Date().getFullYear()} Seungjae. All rights reserved.
+      </footer>
     </div>
   );
 }
