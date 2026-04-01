@@ -48,11 +48,12 @@ export interface EXIF {
 // ============================================
 
 export interface PhotoAssets {
-  thumb: string;       // ~400px
-  small: string;       // ~800px
-  medium: string;      // ~1600px
-  large: string;       // ~2400px
-  webOriginal: string; // ~3200px
+  thumb?: string;      // 삭제됨 (호환성용)
+  small: string;       // 512px (그리드 1x)
+  medium: string;      // 1024px (그리드 2x, 디테일 1x)
+  large: string;       // 1600px (디테일 2x)
+  xl?: string;         // 2400px (레티나 디테일)
+  webOriginal: string; // 원본 (비공개)
   placeholder: string; // blur placeholder (base64)
 }
 
@@ -66,6 +67,8 @@ export interface Photo {
   originalFilename?: string;
   width?: number;   // 원본 이미지 너비
   height?: number;  // 원본 이미지 높이
+  colorTheme?: string; // HSL 테마 문자열 (예: "Blue", "Red")
+  rating?: number; // 0-5 별점
 }
 
 // ============================================
@@ -95,6 +98,8 @@ export interface FilterState {
   city?: string;
   searchQuery: string;
   sortBy: SortOption;
+  selectedColorTheme?: string | null;
+  minRating: number;
 }
 
 // ============================================

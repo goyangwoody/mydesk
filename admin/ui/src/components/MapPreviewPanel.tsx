@@ -296,10 +296,10 @@ function MapInfoPanel() {
 // No Selection View
 // ============================================
 
-function NoSelectionView() {
+function NoSelectionView({ compact }: { compact?: boolean }) {
   return (
-    <div className="h-full flex items-center justify-center text-[var(--color-text-muted)]">
-      사진을 선택하면 지도 미리보기가 표시됩니다
+    <div className="h-full flex items-center justify-center text-[var(--color-text-muted)] text-sm">
+      {compact ? '도시 선택 시 지도 표시' : '사진을 선택하면 지도 미리보기가 표시됩니다'}
     </div>
   );
 }
@@ -308,9 +308,25 @@ function NoSelectionView() {
 // Map Preview Panel
 // ============================================
 
-export function MapPreviewPanel() {
+interface MapPreviewPanelProps {
+  compact?: boolean;
+}
+
+export function MapPreviewPanel({ compact = false }: MapPreviewPanelProps) {
   const { selectedIds } = useSelectionStore();
   const hasSelection = selectedIds.size > 0;
+  
+  if (compact) {
+    return (
+      <div className="h-full relative overflow-hidden">
+        {hasSelection ? (
+          <GoogleMapView />
+        ) : (
+          <NoSelectionView compact />
+        )}
+      </div>
+    );
+  }
   
   return (
     <div className="h-full flex flex-col">

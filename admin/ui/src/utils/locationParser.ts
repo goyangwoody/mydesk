@@ -3,7 +3,7 @@
  * Extracts city/region/country from Google Places addressComponents
  */
 
-import type { AddressComponent, City, GeoPoint, PlaceDetails } from './types';
+import type { AddressComponent, City, GeoPoint, PlaceDetails, PlaceSearchResult } from '../types';
 
 /**
  * Address component type priorities for city extraction
@@ -13,6 +13,7 @@ const CITY_TYPES = [
   'administrative_area_level_2', // Some countries use this
   'postal_town',                 // UK specific
   'sublocality_level_1',         // Some Asian cities
+  'country',                     // City-states (Singapore, Monaco, Vatican City)
 ];
 
 const REGION_TYPES = [
@@ -41,6 +42,43 @@ function findComponent(
  * Parse Place Details into City object
  */
 export function parseCityFromPlace(place: PlaceDetails): City | null {
+  const { addressComponents, displayName, id } = place;
+  
+  if (!addressComponents || addressComponents.length === 0) {
+    // Fallback to display name if no address components
+    return {
+      name: displayName.text,
+      region: '',
+      country: '',
+      placeId: id,
+    };
+  }
+
+  const cityComponent = findComponent(addressComponents, CITY_TYPES);
+  const regionComponent = findComponent(addressComponents, REGION_TYPES);
+  const countryComponent = findComponent(addressComponents, COUNTRY_TYPES);
+
+  // City name: prefer locality, fallback to display name
+  const cityName = cityComponent?.longText || displayName.text;
+  
+  // Region: use long text for full name
+  const region = regionComponent?.longText || '';
+  
+  // Country: use short text for ISO code (e.g., "KR" instead of "South Korea")
+  const country = countryComponent?.shortText || '';
+
+  return {
+    name: cityName,
+    region,
+    country,
+    placeId: id,
+  };
+}
+
+/**
+ * Parse Text Search result into City object
+ */
+export function parseCityFromSearchResult(place: PlaceSearchResult): City | null {
   const { addressComponents, displayName, id } = place;
   
   if (!addressComponents || addressComponents.length === 0) {

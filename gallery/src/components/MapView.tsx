@@ -28,7 +28,7 @@ export function MapView() {
   const navigate = useNavigate();
   const { getFilteredPhotos, selectPhoto } = usePhotosStore();
   const svgRef = useRef<SVGSVGElement>(null);
-  
+
   const [worldData, setWorldData] = useState<any>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [selectedCity, setSelectedCity] = useState<CityGroup | null>(null);
@@ -40,25 +40,26 @@ export function MapView() {
   // 도시별로 사진 그룹화
   const cityGroups = useMemo(() => {
     const groups: Map<string, CityGroup> = new Map();
-    
+
     photos.forEach((photo) => {
-      if (photo.location?.city && photo.location.publicPoint) {
+      // Allow grouping even if publicPoint is missing, use 0,0 as fallback
+      if (photo.location?.city) {
         const key = `${photo.location.city.name}-${photo.location.city.country}`;
-        
+
         if (!groups.has(key)) {
           groups.set(key, {
             city: photo.location.city.name,
             country: photo.location.city.country,
-            lat: photo.location.publicPoint.lat,
-            lon: photo.location.publicPoint.lon,
+            lat: photo.location.publicPoint?.lat || (photo.location as any).lat || 0,
+            lon: photo.location.publicPoint?.lon || (photo.location as any).lon || 0,
             photos: [],
           });
         }
-        
+
         groups.get(key)!.photos.push(photo);
       }
     });
-    
+
     return Array.from(groups.values());
   }, [photos]);
 
@@ -87,7 +88,7 @@ export function MapView() {
         height: window.innerHeight - 64, // 헤더 높이 제외
       });
     };
-    
+
     updateDimensions();
     window.addEventListener('resize', updateDimensions);
     return () => window.removeEventListener('resize', updateDimensions);
@@ -113,7 +114,7 @@ export function MapView() {
   // 슬라이드 회전
   const rotateSlide = useCallback((direction: 'next' | 'prev') => {
     if (!selectedCity) return;
-    
+
     setCurrentPhotoIndex((prev) => {
       const total = selectedCity.photos.length;
       if (direction === 'next') {
@@ -128,7 +129,7 @@ export function MapView() {
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (!selectedCity) return;
-      
+
       if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
         rotateSlide('next');
       } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
@@ -137,7 +138,7 @@ export function MapView() {
         handleBackToMap();
       }
     };
-    
+
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [selectedCity, rotateSlide, handleBackToMap]);
@@ -146,7 +147,7 @@ export function MapView() {
     return (
       <div className="flex flex-col items-center justify-center h-screen gap-4">
         <p className="text-red-500">Failed to load map: {loadError}</p>
-        <button 
+        <button
           onClick={() => window.location.reload()}
           className="px-4 py-2 bg-gray-900 text-white rounded"
         >
@@ -254,9 +255,9 @@ function DotWorldMap({ svgRef, worldData, cityGroups, dimensions, onCityClick }:
   // 줌 핸들러
   useEffect(() => {
     if (!svgRef.current) return;
-    
+
     const svg = d3.select(svgRef.current);
-    
+
     const zoom = d3.zoom<SVGSVGElement, unknown>()
       .scaleExtent([1, 8])
       .on('start', () => {
@@ -274,14 +275,14 @@ function DotWorldMap({ svgRef, worldData, cityGroups, dimensions, onCityClick }:
           setIsMoving(false);
         }, 500);
       });
-    
+
     svg.call(zoom);
-    
+
     // 지도 영역에서 브라우저 확대 방지
     svg.on('wheel', (event: WheelEvent) => {
       event.preventDefault();
     }, { passive: false });
-    
+
     return () => {
       svg.on('.zoom', null);
       svg.on('wheel', null);
@@ -300,10 +301,10 @@ function DotWorldMap({ svgRef, worldData, cityGroups, dimensions, onCityClick }:
     >
       {/* 도트 패턴 정의 - 줌에 따라 크기 조절 */}
       <defs>
-        <pattern 
-          id="dotPattern" 
-          width={6 / transform.k} 
-          height={6 / transform.k} 
+        <pattern
+          id="dotPattern"
+          width={6 / transform.k}
+          height={6 / transform.k}
           patternUnits="userSpaceOnUse"
           patternTransform={`translate(${transform.x},${transform.y})`}
         >
@@ -327,16 +328,16 @@ function DotWorldMap({ svgRef, worldData, cityGroups, dimensions, onCityClick }:
         {cityPoints.map((city, index) => {
           const isHovered = hoveredCity === `${city.city}-${city.country}`;
           const markerSize = 6; // 고정 크기
-          
+
           // 레이블 위치 오프셋 (겹침 방지를 위해 방향 분산)
           const angle = (index * 137.5) % 360; // 황금각도로 분산
           const labelDistance = 40 / transform.k;
           const labelOffsetX = Math.cos((angle * Math.PI) / 180) * labelDistance;
           const labelOffsetY = Math.sin((angle * Math.PI) / 180) * labelDistance;
-          
+
           // 둥둥 떠다니는 효과를 위한 고유 딜레이
           const floatDelay = index * 0.3;
-          
+
           return (
             <g key={`${city.city}-${city.country}`}>
               {/* 도트와 레이블을 연결하는 선 */}
@@ -351,7 +352,7 @@ function DotWorldMap({ svgRef, worldData, cityGroups, dimensions, onCityClick }:
                 animate={{ opacity: 0.6 }}
                 transition={{ delay: floatDelay * 0.1 }}
               />
-              
+
               {/* 도시 마커 */}
               <motion.circle
                 cx={city.x}
@@ -365,7 +366,7 @@ function DotWorldMap({ svgRef, worldData, cityGroups, dimensions, onCityClick }:
                 onMouseLeave={() => setHoveredCity(null)}
                 onClick={() => onCityClick(city)}
               />
-              
+
               {/* 도시 레이블 (움직일 때만 둥둥 떠다니는 모션) */}
               <motion.g
                 className="cursor-pointer"
@@ -374,7 +375,7 @@ function DotWorldMap({ svgRef, worldData, cityGroups, dimensions, onCityClick }:
                 onMouseLeave={() => setHoveredCity(null)}
                 animate={{
                   x: labelOffsetX,
-                  y: isMoving 
+                  y: isMoving
                     ? labelOffsetY + Math.sin((index * 0.5) + Date.now() / 500) * (4 / transform.k)
                     : labelOffsetY,
                 }}
@@ -438,13 +439,13 @@ function CircularSlideshow({
 }: CircularSlideshowProps) {
   const photos = city.photos;
   const totalPhotos = photos.length;
-  
+
   // 원형 궤도 설정
   // 원의 중심이 화면 오른쪽 바깥에 위치 → 왼쪽 호만 보임
   const circleRadius = Math.min(dimensions.width, dimensions.height) * 0.8;
   const circleCenterX = dimensions.width + circleRadius * 0.3; // 오른쪽으로 30% 밀림
   const circleCenterY = dimensions.height / 2;
-  
+
   // 각 사진의 각도 계산 (현재 인덱스가 왼쪽 중앙에 오도록)
   const angleStep = (2 * Math.PI) / Math.max(totalPhotos, 8); // 최소 8등분
   const startAngle = Math.PI; // 왼쪽 = π
@@ -453,33 +454,33 @@ function CircularSlideshow({
   const getPhotoStyle = (index: number) => {
     // 현재 인덱스로부터의 거리
     let diff = index - currentIndex;
-    
+
     // 순환 처리
     if (diff > totalPhotos / 2) diff -= totalPhotos;
     if (diff < -totalPhotos / 2) diff += totalPhotos;
-    
+
     const angle = startAngle + diff * angleStep;
     const x = circleCenterX + Math.cos(angle) * circleRadius;
     const y = circleCenterY + Math.sin(angle) * circleRadius;
-    
+
     // 현재 사진과의 거리에 따른 스타일
     const distance = Math.abs(diff);
     const isCurrent = distance === 0;
     const isNear = distance <= 2;
-    
+
     // 크기: 현재 = 1, 가까울수록 크게
     const scale = isCurrent ? 1 : Math.max(0.4, 1 - distance * 0.15);
-    
+
     // 투명도: 현재 = 1, 멀수록 연하게
     const opacity = isCurrent ? 1 : Math.max(0.3, 1 - distance * 0.2);
-    
+
     // 사진 크기
     const baseSize = Math.min(dimensions.width * 0.35, 400);
     const size = baseSize * scale;
-    
+
     // 화면 밖이면 숨김
     const isVisible = x > -size && x < dimensions.width + size;
-    
+
     return {
       x,
       y,
@@ -506,14 +507,14 @@ function CircularSlideshow({
           </svg>
           <span className="text-sm font-medium">Map</span>
         </button>
-        
+
         <h2 className="text-lg font-semibold text-gray-900">
           {city.city}, {city.country}
           <span className="ml-2 text-sm font-normal text-gray-500">
             ({totalPhotos} photos)
           </span>
         </h2>
-        
+
         <div className="w-20" /> {/* 균형용 */}
       </div>
 
@@ -521,13 +522,13 @@ function CircularSlideshow({
       <div className="absolute inset-0">
         {photos.map((photo, index) => {
           const style = getPhotoStyle(index);
-          
+
           if (!style.isVisible) return null;
-          
+
           const src = import.meta.env.DEV
             ? `http://localhost:3001${photo.assets.thumb}`
             : photo.assets.thumb;
-          
+
           return (
             <motion.div
               key={photo.id}
@@ -561,7 +562,7 @@ function CircularSlideshow({
                   filter: style.isCurrent ? 'none' : 'grayscale(30%)',
                 }}
               />
-              
+
               {/* 현재 사진 테두리 */}
               {style.isCurrent && (
                 <div className="absolute inset-0 ring-4 ring-gray-900 ring-opacity-20" />
@@ -581,11 +582,11 @@ function CircularSlideshow({
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
         </button>
-        
+
         <span className="text-sm text-gray-500 min-w-[60px] text-center">
           {currentIndex + 1} / {totalPhotos}
         </span>
-        
+
         <button
           onClick={() => onRotate('next')}
           className="w-12 h-12 rounded-full bg-white shadow-lg flex items-center justify-center hover:bg-gray-50 transition-colors"

@@ -8,8 +8,9 @@ import type {
   Photo,
   Location,
   BatchUpdateResponse,
+  BatchUpdateRatingResponse,
   StatsResponse,
-  AutocompleteResponse,
+  TextSearchResponse,
   PlaceDetails,
   SortOption,
 } from './types';
@@ -50,9 +51,10 @@ export async function fetchPhotos(params?: {
   unlocatedOnly?: boolean;
   search?: string;
   sortBy?: SortOption;
+  limit?: number;
 }): Promise<ApiResponse<PhotosResponse>> {
   const searchParams = new URLSearchParams();
-  
+
   if (params?.unlocatedOnly) {
     searchParams.set('unlocatedOnly', 'true');
   }
@@ -61,6 +63,9 @@ export async function fetchPhotos(params?: {
   }
   if (params?.sortBy) {
     searchParams.set('sortBy', params.sortBy);
+  }
+  if (params?.limit) {
+    searchParams.set('limit', params.limit.toString());
   }
 
   const query = searchParams.toString();
@@ -91,11 +96,48 @@ export async function batchUpdateLocation(
   });
 }
 
+export async function updatePhotoRating(
+  id: string,
+  rating: number
+): Promise<ApiResponse<Photo>> {
+  return fetchApi<Photo>(`/photos/${id}/rating`, {
+    method: 'PUT',
+    body: JSON.stringify({ rating }),
+  });
+}
+
+export async function batchUpdateRating(
+  photoIds: string[],
+  rating: number
+): Promise<ApiResponse<BatchUpdateRatingResponse>> {
+  return fetchApi<BatchUpdateRatingResponse>('/photos/batch/rating', {
+    method: 'PUT',
+    body: JSON.stringify({ photoIds, rating }),
+  });
+}
+
 export async function removePhotoLocation(
   id: string
 ): Promise<ApiResponse<Photo>> {
   return fetchApi<Photo>(`/photos/${id}/location`, {
     method: 'DELETE',
+  });
+}
+
+export async function deletePhoto(
+  id: string
+): Promise<ApiResponse<{ deletedId: string; filesDeleted: number; filesTotal: number }>> {
+  return fetchApi<{ deletedId: string; filesDeleted: number; filesTotal: number }>(`/photos/${id}`, {
+    method: 'DELETE',
+  });
+}
+
+export async function batchDeletePhotos(
+  photoIds: string[]
+): Promise<ApiResponse<{ deletedCount: number; requestedCount: number; filesDeleted: number; filesTotal: number }>> {
+  return fetchApi<{ deletedCount: number; requestedCount: number; filesDeleted: number; filesTotal: number }>('/photos/batch/delete', {
+    method: 'POST',
+    body: JSON.stringify({ photoIds }),
   });
 }
 
@@ -108,15 +150,13 @@ export async function fetchStats(): Promise<ApiResponse<StatsResponse>> {
 // ============================================
 
 export async function searchPlaces(
-  input: string,
-  sessionToken: string,
+  query: string,
   types?: string[]
-): Promise<ApiResponse<AutocompleteResponse>> {
-  return fetchApi<AutocompleteResponse>('/places/autocomplete', {
+): Promise<ApiResponse<TextSearchResponse>> {
+  return fetchApi<TextSearchResponse>('/places/search', {
     method: 'POST',
     body: JSON.stringify({
-      input,
-      sessionToken,
+      query,
       types,
     }),
   });

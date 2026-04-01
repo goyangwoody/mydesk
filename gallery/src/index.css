@@ -18,6 +18,7 @@ html {
 body {
   @apply bg-white text-gray-900;
   min-height: 100vh;
+  overflow-x: hidden;
 }
 
 /* Scrollbar styling */
@@ -87,4 +88,13 @@ body {
 
 .tab.active {
   @apply text-gray-900 border-gray-900;
+}
+
+/* Hide scrollbar but keep scrolling */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
 }

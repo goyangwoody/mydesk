@@ -1,0 +1,3 @@
+# SPA fallback — 모든 HTML 요청을 index.html로 리다이렉트
+# /images/* 요청은 Pages Functions가 처리 (R2 프록시)
+/* /index.html 200

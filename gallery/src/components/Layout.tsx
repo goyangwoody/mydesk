@@ -10,7 +10,7 @@ import { usePhotosStore } from '../store';
 export function Layout() {
   const location = useLocation();
   const fetchPhotos = usePhotosStore((state) => state.fetchPhotos);
-  
+
   // Fetch photos on mount
   useEffect(() => {
     fetchPhotos();
@@ -19,7 +19,12 @@ export function Layout() {
   // Determine active tab based on path
   const isArchive = location.pathname.startsWith('/archive') || location.pathname === '/';
   const isMap = location.pathname === '/archive/map';
-  const isCalendar = location.pathname === '/archive/calendar';
+  const isDestinations = location.pathname === '/destinations';
+  const isClusters = location.pathname === '/clusters';
+  const isGalleryCluster = location.pathname === '/gallery3d-clusters';
+  const isJourney = location.pathname === '/journey';
+  const isSmartGrid = location.pathname === '/smart-grid';
+  const isMobile = location.pathname === '/mobile';
 
   return (
     <div className="min-h-screen bg-white">
@@ -40,7 +45,7 @@ export function Layout() {
                     to="/archive"
                     end
                     className={({ isActive }) =>
-                      `text-sm ${isActive && !isMap && !isCalendar ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                      `text-sm ${isActive && !isMap ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
                     }
                   >
                     Grid
@@ -53,24 +58,72 @@ export function Layout() {
                   >
                     Map
                   </NavLink>
-                  <NavLink
-                    to="/archive/calendar"
-                    className={({ isActive }) =>
-                      `text-sm ${isActive ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
-                    }
-                  >
-                    Calendar
-                  </NavLink>
                   <span className="text-gray-300">|</span>
                 </>
               )}
               <NavLink
                 to="/archive"
                 className={({ isActive }) =>
-                  `text-sm ${isActive || isArchive ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                  `text-sm ${(isActive || isArchive) && !isDestinations ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
                 }
               >
                 Archive
+              </NavLink>
+              <NavLink
+                to="/destinations"
+                className={({ isActive }) =>
+                  `text-sm ${isActive ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Destinations
+              </NavLink>
+              <NavLink
+                to="/clusters"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isClusters ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Clusters
+              </NavLink>
+              <NavLink
+                to="/gallery3d"
+                className={({ isActive }) =>
+                  `text-sm ${isActive ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                3D Gallery
+              </NavLink>
+              <NavLink
+                to="/gallery3d-clusters"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isGalleryCluster ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                3D Clusters
+              </NavLink>
+              <NavLink
+                to="/journey"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isJourney ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Journey
+              </NavLink>
+              <NavLink
+                to="/smart-grid"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isSmartGrid ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Smart Grid
+              </NavLink>
+              <NavLink
+                to="/mobile"
+                className={({ isActive }) =>
+                  `text-sm ${isActive || isMobile ? 'font-bold text-gray-900' : 'text-gray-500 hover:text-gray-900'}`
+                }
+              >
+                Mobile
               </NavLink>
               <NavLink
                 to="/about"
@@ -89,6 +142,11 @@ export function Layout() {
       <main style={{ paddingTop: '4rem' }}>
         <Outlet />
       </main>
+
+      {/* Footer */}
+      <footer className="py-6 text-center text-xs text-gray-400">
+        © {new Date().getFullYear()} Seungjae. All rights reserved.
+      </footer>
     </div>
   );
 }

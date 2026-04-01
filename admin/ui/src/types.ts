@@ -23,7 +23,7 @@ export interface GeoPoint {
   lon: number;
 }
 
-export type LocationSource = 
+export type LocationSource =
   | 'exif'
   | 'manual_places'
   | 'manual_text'
@@ -65,6 +65,7 @@ export interface Photo {
     shutterSpeed?: string;
     iso?: number;
   };
+  rating?: number;
 }
 
 export interface PhotosData {
@@ -91,6 +92,7 @@ export interface PhotosMeta {
   located: number;
   unlocated: number;
   filtered: number;
+  returned: number;
 }
 
 export interface PhotosResponse {
@@ -99,6 +101,12 @@ export interface PhotosResponse {
 }
 
 export interface BatchUpdateResponse {
+  updated: string[];
+  notFound: string[];
+  totalUpdated: number;
+}
+
+export interface BatchUpdateRatingResponse {
   updated: string[];
   notFound: string[];
   totalUpdated: number;
@@ -116,23 +124,23 @@ export interface StatsResponse {
 // Google Places Types
 // ============================================
 
-export interface PlacePrediction {
-  placePrediction: {
-    placeId: string;
-    text: {
-      text: string;
-      matches?: Array<{ startOffset: number; endOffset: number }>;
-    };
-    structuredFormat?: {
-      mainText: { text: string };
-      secondaryText?: { text: string };
-    };
-    types: string[];
+export interface PlaceSearchResult {
+  id: string;
+  displayName: {
+    text: string;
+    languageCode: string;
   };
+  formattedAddress?: string;
+  location: {
+    latitude: number;
+    longitude: number;
+  };
+  addressComponents?: AddressComponent[];
+  types: string[];
 }
 
-export interface AutocompleteResponse {
-  suggestions: PlacePrediction[];
+export interface TextSearchResponse {
+  places: PlaceSearchResult[];
 }
 
 export interface AddressComponent {
@@ -160,7 +168,7 @@ export interface PlaceDetails {
 // UI State Types
 // ============================================
 
-export type SortOption = 
+export type SortOption =
   | 'date-newest'
   | 'date-oldest'
   | 'unlocated-first'

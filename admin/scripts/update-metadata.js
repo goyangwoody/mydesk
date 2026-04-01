@@ -11,6 +11,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import exifr from 'exifr';
 import sharp from 'sharp';
+import { extractColorInfo } from './color-extractor.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '../..');
@@ -47,13 +48,13 @@ const CAMERA_NORMALIZATION = {
 function normalizeCameraModel(make, model) {
   if (!model) return null;
   if (CAMERA_NORMALIZATION[model]) return CAMERA_NORMALIZATION[model];
-  
+
   let normalized = model;
   const makeUpper = (make || '').toUpperCase();
   if (makeUpper && normalized.toUpperCase().startsWith(makeUpper)) {
     normalized = normalized.substring(makeUpper.length).trim();
   }
-  
+
   const makeNormalized = {
     'SONY': 'Sony',
     'CANON': 'Canon',
@@ -62,7 +63,7 @@ function normalizeCameraModel(make, model) {
     'FUJIFILM': 'Fujifilm',
     'APPLE': 'Apple',
   }[makeUpper] || make;
-  
+
   if (makeNormalized && !normalized.toLowerCase().includes(makeNormalized.toLowerCase())) {
     return `${makeNormalized} ${normalized}`;
   }
@@ -90,9 +91,9 @@ async function extractExif(filePath) {
     const exif = await exifr.parse(filePath, {
       pick: ['Make', 'Model', 'LensModel', 'FNumber', 'ExposureTime', 'ISO', 'ISOSpeedRatings', 'FocalLength', 'DateTimeOriginal', 'CreateDate']
     });
-    
+
     if (!exif) return { exif: null, captureDate: null };
-    
+
     const exifData = {
       camera: normalizeCameraModel(exif.Make, exif.Model),
       lens: exif.LensModel || null,
@@ -101,14 +102,14 @@ async function extractExif(filePath) {
       iso: exif.ISO || exif.ISOSpeedRatings || null,
       focalLength: formatFocalLength(exif.FocalLength),
     };
-    
+
     Object.keys(exifData).forEach(key => {
       if (exifData[key] === null) delete exifData[key];
     });
-    
+
     const captureDate = exif.DateTimeOriginal || exif.CreateDate;
     const captureDateISO = captureDate ? new Date(captureDate).toISOString() : null;
-    
+
     return {
       exif: Object.keys(exifData).length > 0 ? exifData : null,
       captureDate: captureDateISO
@@ -123,45 +124,60 @@ async function extractExif(filePath) {
 // ============================================
 
 async function main() {
+  const args = process.argv.slice(2);
+  const forceDimensions = args.includes('--force-dimensions');
+
   console.log('\n📸 Update Photos Metadata');
   console.log('=========================');
-  
+  if (forceDimensions) console.log('⚠️  강제 크기 재계산 모드 (EXIF orientation 반영)');
+
   // photos.json 읽기
   if (!existsSync(PHOTOS_PATH)) {
     console.error('❌ photos.json not found');
     process.exit(1);
   }
-  
+
   const data = JSON.parse(await readFile(PHOTOS_PATH, 'utf-8'));
   console.log(`📋 총 ${data.photos.length}개 사진`);
-  
+
   let updatedCount = 0;
   let errorCount = 0;
-  
+
   for (const photo of data.photos) {
     // 이미지 경로 찾기
     const imagePath = path.join(PUBLIC_DIR, photo.assets.thumb.replace(/^\//, ''));
-    
+
     if (!existsSync(imagePath)) {
       console.log(`  ⚠️ 파일 없음: ${photo.id}`);
       errorCount++;
       continue;
     }
-    
+
     let needsUpdate = false;
-    
-    // width/height 없으면 추가
-    if (!photo.width || !photo.height) {
+
+    // width/height 추가/갱신 (--force-dimensions 시 전부 다시 읽기)
+    if (forceDimensions || !photo.width || !photo.height) {
       try {
-        const metadata = await sharp(imagePath).metadata();
-        photo.width = metadata.width;
-        photo.height = metadata.height;
-        needsUpdate = true;
+        // 원본 이미지에서 읽기 (EXIF orientation 반영)
+        const origPath = path.join(PUBLIC_DIR, 'images', 'original', photo.originalFilename || '');
+        const srcPath = existsSync(origPath) ? origPath : imagePath;
+        const metadata = await sharp(srcPath).metadata();
+        let w = metadata.width;
+        let h = metadata.height;
+        // EXIF orientation 5-8은 90° 회전이므로 가로세로 교체
+        if (metadata.orientation && metadata.orientation >= 5 && metadata.orientation <= 8) {
+          [w, h] = [h, w];
+        }
+        if (photo.width !== w || photo.height !== h) {
+          photo.width = w;
+          photo.height = h;
+          needsUpdate = true;
+        }
       } catch (err) {
         console.log(`  ⚠️ 크기 읽기 실패: ${photo.id}`);
       }
     }
-    
+
     // EXIF 없으면 추가
     if (!photo.exif) {
       const { exif, captureDate } = await extractExif(imagePath);
@@ -175,20 +191,30 @@ async function main() {
         needsUpdate = true;
       }
     }
-    
+
+    // 색상 정보가 없으면 추가
+    if (!photo.colorTheme || !photo.colorPalette) {
+      const colorData = await extractColorInfo(imagePath);
+      if (colorData) {
+        photo.colorTheme = colorData.theme;
+        photo.colorPalette = colorData;
+        needsUpdate = true;
+      }
+    }
+
     if (needsUpdate) {
       updatedCount++;
-      console.log(`  ✅ ${photo.id} (${photo.width}x${photo.height})`);
+      console.log(`  ✅ ${photo.id} 업데이트 됨`);
     }
   }
-  
+
   // 저장
   if (updatedCount > 0) {
     data.lastModified = new Date().toISOString();
     await writeFile(PHOTOS_PATH, JSON.stringify(data, null, 2), 'utf-8');
     console.log(`\n💾 photos.json 저장 완료`);
   }
-  
+
   console.log('\n=========================');
   console.log(`📊 결과:`);
   console.log(`  업데이트: ${updatedCount}개`);
